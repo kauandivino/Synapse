@@ -1,0 +1,2657 @@
+{
+  "context_version": "1.0.0",
+  "review_status": "rascunho_revisao_especializada_pendente",
+  "semantics": "PANORAMA: contexto em oito eixos, respondido no aprofundamento (e o vínculo também na triagem). Cada variável declara seus papéis: N (pode mudar o nível, só por regra com fonte), E (enquadramento legal), P (plano) e C (compreensão e tom). Variáveis do tipo 'fact' são fatores do FONAR e viram fatos do CORE; as demais viram átomos de contexto. Átomos de contexto têm dois valores nas regras (verdadeiro só quando ela informou; desconhecido conta como 'não se aplica ainda'), aparecem só de forma positiva e nunca elevam o nível sozinhos (SHIELD P9 e P10). Itens não marcados em listas nunca viram 'não'.",
+  "max_people": 10,
+  "axes": [
+    {
+      "id": "vinculo",
+      "order": 1,
+      "kicker": "Tema 1",
+      "title": "Quem é essa pessoa",
+      "intro": "Saber quem é essa pessoa muda quais leis valem e quais caminhos fazem sentido para você.",
+      "content_warning": null,
+      "section": "d-pessoas",
+      "people": false
+    },
+    {
+      "id": "acontecimentos",
+      "order": 2,
+      "kicker": "Tema 2",
+      "title": "O que acontece",
+      "intro": "Marque só o que já aconteceu. Não precisa contar detalhes. O que você deixar sem marcar não conta como 'não'.",
+      "content_warning": "Esta parte fala de agressões e de violência sexual. Você pode pular qualquer pergunta.",
+      "section": "d-acontece",
+      "people": false
+    },
+    {
+      "id": "tempo",
+      "order": 3,
+      "kicker": "Tema 3",
+      "title": "Como isso muda com o tempo",
+      "intro": "Entender o padrão ajuda a perceber momentos de mais risco e a se preparar para eles.",
+      "content_warning": null,
+      "section": "d-acontece",
+      "people": false
+    },
+    {
+      "id": "convivencia",
+      "order": 4,
+      "kicker": "Tema 4",
+      "title": "Onde e como vocês convivem",
+      "intro": "A casa, a rotina e o celular entram no seu plano de segurança.",
+      "content_warning": null,
+      "section": "d-pessoas",
+      "people": false
+    },
+    {
+      "id": "pessoas",
+      "order": 5,
+      "kicker": "Tema 5",
+      "title": "Quem está à sua volta",
+      "intro": "Inclua quem ajuda você, quem também sofre e quem também causa mal. Não use nomes: só o tipo de pessoa.",
+      "content_warning": null,
+      "section": "d-pessoas",
+      "people": true
+    },
+    {
+      "id": "voce",
+      "order": 6,
+      "kicker": "Tema 6",
+      "title": "Como você está",
+      "intro": "Sua idade, sua saúde e sua condição mudam os direitos e os cuidados que valem para você.",
+      "content_warning": "Há perguntas sobre saúde emocional. Pule o que não quiser responder.",
+      "section": "d-voce",
+      "people": false
+    },
+    {
+      "id": "recursos",
+      "order": 7,
+      "kicker": "Tema 7",
+      "title": "Do que você depende e com o que pode contar",
+      "intro": "Dinheiro, documentos, moradia e pessoas de confiança mudam o que é possível no seu plano.",
+      "content_warning": null,
+      "section": "d-voce",
+      "people": false
+    },
+    {
+      "id": "momento",
+      "order": 8,
+      "kicker": "Tema 8",
+      "title": "O seu momento",
+      "intro": "Não existe resposta certa. Isso só ajusta o tom e a ordem do seu plano ao que você quer agora.",
+      "content_warning": null,
+      "section": "d-plano",
+      "people": false
+    }
+  ],
+  "variables": [
+    {
+      "id": "vinculo",
+      "axis": "vinculo",
+      "kind": "single",
+      "triage": true,
+      "question": "Quem é essa pessoa para você?",
+      "label": "Quem é essa pessoa",
+      "help": "Isso muda quais leis e serviços valem no seu caso. Você pode pular.",
+      "options": [
+        {
+          "id": "parceiro_atual",
+          "label": "Namorado(a), marido, esposa ou companheiro(a)",
+          "story": "uma pessoa com quem você tem uma relação afetiva"
+        },
+        {
+          "id": "ex_parceiro",
+          "label": "Ex-namorado(a), ex-marido, ex-esposa ou ex-companheiro(a)",
+          "story": "uma pessoa com quem você já teve uma relação afetiva"
+        },
+        {
+          "id": "familia",
+          "label": "Alguém da minha família",
+          "story": "uma pessoa da sua família"
+        },
+        {
+          "id": "casa",
+          "label": "Alguém que mora ou morou comigo, sem ser da família",
+          "story": "uma pessoa que mora ou morou na mesma casa que você"
+        },
+        {
+          "id": "conhecido",
+          "label": "Amigo, vizinho, colega de trabalho ou de escola",
+          "story": "uma pessoa conhecida"
+        },
+        {
+          "id": "desconhecido",
+          "label": "Alguém desconhecido ou que conheci pela internet",
+          "story": "uma pessoa desconhecida ou que você conheceu pela internet"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "N",
+        "E",
+        "P",
+        "C"
+      ],
+      "source_ids": [
+        "S-LMP",
+        "S-STJ-SUM600"
+      ]
+    },
+    {
+      "id": "parentesco",
+      "axis": "vinculo",
+      "kind": "single",
+      "question": "Qual é o parentesco?",
+      "label": "Parentesco",
+      "show_if": "vinculo_familiar",
+      "options": [
+        {
+          "id": "pai_mae",
+          "label": "Pai, mãe, padrasto ou madrasta"
+        },
+        {
+          "id": "filho_filha",
+          "label": "Filho, filha, enteado ou enteada"
+        },
+        {
+          "id": "irmao_irma",
+          "label": "Irmão ou irmã"
+        },
+        {
+          "id": "avo",
+          "label": "Avô ou avó"
+        },
+        {
+          "id": "familia_parceiro",
+          "label": "Sogro, sogra, cunhado ou cunhada"
+        },
+        {
+          "id": "outro_parente",
+          "label": "Outro parente (tio, primo…)"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "E",
+        "P",
+        "C"
+      ],
+      "source_ids": [
+        "S-LMP"
+      ]
+    },
+    {
+      "id": "contexto_externo",
+      "axis": "vinculo",
+      "kind": "single",
+      "question": "De onde você conhece essa pessoa?",
+      "label": "De onde conhece",
+      "show_if": "vinculo_externo",
+      "options": [
+        {
+          "id": "amigo_vizinho",
+          "label": "Amigo, vizinho ou conhecido"
+        },
+        {
+          "id": "chefe",
+          "label": "Chefe ou superior no trabalho"
+        },
+        {
+          "id": "colega",
+          "label": "Colega de trabalho"
+        },
+        {
+          "id": "escola",
+          "label": "Escola ou faculdade"
+        },
+        {
+          "id": "internet",
+          "label": "Internet ou aplicativo"
+        },
+        {
+          "id": "nao_conhece",
+          "label": "Não conheço essa pessoa"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "E",
+        "P"
+      ],
+      "source_ids": [
+        "S-CP"
+      ]
+    },
+    {
+      "id": "genero_agressor",
+      "axis": "vinculo",
+      "kind": "single",
+      "question": "Essa pessoa é homem ou mulher?",
+      "label": "Gênero de quem causa mal",
+      "help": "A Lei Maria da Penha também pode valer quando quem agride é mulher.",
+      "options": [
+        {
+          "id": "homem",
+          "label": "Homem"
+        },
+        {
+          "id": "mulher",
+          "label": "Mulher"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "E"
+      ],
+      "source_ids": [
+        "S-LMP"
+      ]
+    },
+    {
+      "id": "coabitacao",
+      "axis": "vinculo",
+      "kind": "single",
+      "question": "Vocês moram juntos?",
+      "label": "Moram juntos",
+      "options": [
+        {
+          "id": "sim",
+          "label": "Sim, moramos juntos"
+        },
+        {
+          "id": "ja_morou",
+          "label": "Não, mas já moramos juntos"
+        },
+        {
+          "id": "nunca",
+          "label": "Nunca moramos juntos"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "N",
+        "E",
+        "P"
+      ],
+      "source_ids": [
+        "S-LMP",
+        "S-STJ-SUM600"
+      ]
+    },
+    {
+      "id": "filhos_em_comum",
+      "axis": "vinculo",
+      "kind": "single",
+      "question": "Vocês têm filhos juntos?",
+      "label": "Filhos em comum",
+      "show_if": "vinculo_intimo",
+      "options": [
+        {
+          "id": "sim",
+          "label": "Sim"
+        },
+        {
+          "id": "nao",
+          "label": "Não"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "E",
+        "P"
+      ],
+      "source_ids": [
+        "S-LMP"
+      ]
+    },
+    {
+      "id": "separacao_recente",
+      "axis": "vinculo",
+      "kind": "fact",
+      "concept_id": "separacao_recente",
+      "question": "Vocês se separaram recentemente, ou você está tentando se separar?",
+      "label": "Separação recente",
+      "show_if": "vinculo_intimo",
+      "roles": [
+        "N",
+        "P"
+      ],
+      "source_ids": [
+        "S-FONAR-CNJ",
+        "S-CAMPBELL2003"
+      ]
+    },
+    {
+      "id": "novo_relacionamento_aumento",
+      "axis": "vinculo",
+      "kind": "fact",
+      "concept_id": "novo_relacionamento_aumento",
+      "question": "Se você está em um novo relacionamento: as ameaças ou agressões dessa pessoa aumentaram por causa disso?",
+      "label": "Aumento por novo relacionamento",
+      "roles": [
+        "N"
+      ],
+      "source_ids": [
+        "S-FONAR-CNJ"
+      ]
+    },
+    {
+      "id": "sobre_agressor",
+      "axis": "vinculo",
+      "kind": "multi",
+      "question": "Sobre essa pessoa, marque o que é verdade",
+      "label": "Sobre essa pessoa",
+      "help": "São itens do formulário nacional de avaliação de risco, usado pela polícia e pela Justiça.",
+      "none_label": "Nada disso",
+      "options": [
+        {
+          "id": "alcool_drogas",
+          "concept_id": "alcool_drogas",
+          "label": "Faz uso abusivo de álcool ou drogas"
+        },
+        {
+          "id": "doenca_mental_sem_tratamento",
+          "concept_id": "doenca_mental_sem_tratamento",
+          "label": "Tem transtorno mental diagnosticado e está sem tratamento"
+        },
+        {
+          "id": "suicidio_agressor",
+          "concept_id": "suicidio_agressor",
+          "label": "Já tentou ou ameaçou se matar",
+          "forms": [
+            "psicologica"
+          ]
+        },
+        {
+          "id": "dificuldade_financeira_agressor",
+          "concept_id": "dificuldade_financeira_agressor",
+          "label": "Está desempregada ou com dificuldade financeira"
+        },
+        {
+          "id": "acesso_arma",
+          "concept_id": "acesso_arma",
+          "label": "Tem arma de fogo ou consegue ter acesso a uma"
+        },
+        {
+          "id": "agressao_terceiros",
+          "concept_id": "agressao_terceiros",
+          "label": "Já ameaçou ou agrediu filhos, outros familiares, outras pessoas ou animais",
+          "forms": [
+            "vicaria"
+          ]
+        }
+      ],
+      "roles": [
+        "N"
+      ],
+      "source_ids": [
+        "S-FONAR-CNJ"
+      ]
+    },
+    {
+      "id": "atos_fisicos",
+      "axis": "acontecimentos",
+      "kind": "multi",
+      "question": "Violência física: o que já aconteceu?",
+      "label": "Violência física",
+      "none_label": "Nada disso aconteceu",
+      "sensitive": true,
+      "options": [
+        {
+          "id": "agressao_fisica",
+          "concept_id": "agressao_fisica",
+          "label": "Tapas, socos, chutes, empurrões ou puxões de cabelo",
+          "forms": [
+            "fisica"
+          ]
+        },
+        {
+          "id": "estrangulamento",
+          "concept_id": "estrangulamento",
+          "label": "Tentar enforcar, sufocar ou estrangular você",
+          "forms": [
+            "fisica"
+          ]
+        },
+        {
+          "id": "agressao_grave",
+          "concept_id": "agressao_grave",
+          "label": "Machucar com queimadura, faca, tiro, paulada ou tentar afogar você",
+          "forms": [
+            "fisica"
+          ]
+        },
+        {
+          "id": "fis_objetos",
+          "label": "Jogar objetos em você ou usar alguma coisa para te machucar",
+          "forms": [
+            "fisica"
+          ]
+        }
+      ],
+      "roles": [
+        "N",
+        "C"
+      ],
+      "source_ids": [
+        "S-LMP",
+        "S-FONAR-CNJ"
+      ]
+    },
+    {
+      "id": "atos_psicologicos",
+      "axis": "acontecimentos",
+      "kind": "multi",
+      "question": "Violência psicológica: o que já aconteceu?",
+      "label": "Violência psicológica",
+      "none_label": "Nada disso aconteceu",
+      "options": [
+        {
+          "id": "ameaca",
+          "concept_id": "ameaca",
+          "label": "Ameaçar você ou alguém da sua família",
+          "forms": [
+            "psicologica"
+          ]
+        },
+        {
+          "id": "ameaca_morte",
+          "concept_id": "ameaca_morte",
+          "label": "Ameaçar matar você",
+          "forms": [
+            "psicologica"
+          ]
+        },
+        {
+          "id": "ameaca_arma",
+          "concept_id": "ameaca_arma",
+          "label": "Ameaçar você com arma de fogo ou faca",
+          "forms": [
+            "psicologica"
+          ]
+        },
+        {
+          "id": "psi_humilhar",
+          "label": "Humilhar, xingar ou fazer você se sentir sem valor",
+          "forms": [
+            "psicologica"
+          ]
+        },
+        {
+          "id": "psi_duvidar",
+          "label": "Dizer que você está louca ou fazer você duvidar da sua memória",
+          "forms": [
+            "psicologica"
+          ]
+        },
+        {
+          "id": "ciume_controle",
+          "concept_id": "ciume_controle",
+          "label": "Ciúme excessivo ou controlar aonde você vai, com quem fala e como se veste",
+          "forms": [
+            "psicologica"
+          ]
+        },
+        {
+          "id": "isolamento",
+          "concept_id": "isolamento",
+          "label": "Proibir você de ver família e amigos, de trabalhar ou de estudar",
+          "forms": [
+            "psicologica"
+          ]
+        },
+        {
+          "id": "perseguicao",
+          "concept_id": "perseguicao",
+          "label": "Perseguir, vigiar ou ligar e mandar mensagens sem parar",
+          "forms": [
+            "psicologica"
+          ]
+        },
+        {
+          "id": "psi_trancar",
+          "label": "Trancar você ou impedir que você saia de casa",
+          "forms": [
+            "psicologica"
+          ]
+        },
+        {
+          "id": "psi_ameaca_filhos",
+          "label": "Ameaçar tirar seus filhos de você",
+          "forms": [
+            "psicologica",
+            "vicaria"
+          ]
+        }
+      ],
+      "roles": [
+        "N",
+        "C"
+      ],
+      "source_ids": [
+        "S-LMP",
+        "S-FONAR-CNJ"
+      ]
+    },
+    {
+      "id": "atos_sexuais",
+      "axis": "acontecimentos",
+      "kind": "multi",
+      "question": "Violência sexual: o que já aconteceu?",
+      "label": "Violência sexual",
+      "none_label": "Nada disso aconteceu",
+      "sensitive": true,
+      "options": [
+        {
+          "id": "violencia_sexual",
+          "concept_id": "violencia_sexual",
+          "label": "Obrigar você a fazer sexo ou atos sexuais que você não queria",
+          "forms": [
+            "sexual"
+          ]
+        },
+        {
+          "id": "sex_contracepcao",
+          "label": "Impedir você de usar método para não engravidar, ou recusar camisinha à força",
+          "forms": [
+            "sexual"
+          ]
+        },
+        {
+          "id": "sex_gravidez_aborto",
+          "label": "Forçar você a engravidar ou a abortar",
+          "forms": [
+            "sexual"
+          ]
+        },
+        {
+          "id": "sex_exploracao",
+          "label": "Obrigar você a fazer algo sexual em troca de dinheiro ou de favores",
+          "forms": [
+            "sexual"
+          ]
+        }
+      ],
+      "roles": [
+        "N",
+        "C"
+      ],
+      "source_ids": [
+        "S-LMP",
+        "S-MILLER2010"
+      ]
+    },
+    {
+      "id": "atos_patrimoniais",
+      "axis": "acontecimentos",
+      "kind": "multi",
+      "question": "Dinheiro, bens e documentos: o que já aconteceu?",
+      "label": "Violência patrimonial",
+      "none_label": "Nada disso aconteceu",
+      "options": [
+        {
+          "id": "controle_financeiro",
+          "concept_id": "controle_financeiro",
+          "label": "Impedir seu acesso a dinheiro, conta bancária ou documentos",
+          "forms": [
+            "patrimonial"
+          ]
+        },
+        {
+          "id": "pat_destruir",
+          "label": "Quebrar ou destruir suas coisas, seu celular ou seus documentos",
+          "forms": [
+            "patrimonial"
+          ]
+        },
+        {
+          "id": "pat_renda",
+          "label": "Pegar seu salário, benefício ou pensão",
+          "forms": [
+            "patrimonial"
+          ]
+        },
+        {
+          "id": "pat_dividas",
+          "label": "Fazer dívidas, empréstimos ou compras no seu nome",
+          "forms": [
+            "patrimonial"
+          ]
+        }
+      ],
+      "roles": [
+        "N",
+        "C",
+        "P"
+      ],
+      "source_ids": [
+        "S-LMP",
+        "S-FONAR-CNJ"
+      ]
+    },
+    {
+      "id": "atos_morais",
+      "axis": "acontecimentos",
+      "kind": "multi",
+      "question": "Sua honra e sua imagem: o que já aconteceu?",
+      "label": "Violência moral",
+      "none_label": "Nada disso aconteceu",
+      "options": [
+        {
+          "id": "mor_mentiras",
+          "label": "Espalhar mentiras sobre você ou acusar você de coisas que você não fez",
+          "forms": [
+            "moral"
+          ]
+        },
+        {
+          "id": "mor_humilhar_publico",
+          "label": "Xingar ou humilhar você na frente de outras pessoas ou nas redes sociais",
+          "forms": [
+            "moral"
+          ]
+        }
+      ],
+      "roles": [
+        "C"
+      ],
+      "source_ids": [
+        "S-LMP"
+      ]
+    },
+    {
+      "id": "atos_digitais",
+      "axis": "acontecimentos",
+      "kind": "multi",
+      "question": "Celular e internet: o que já aconteceu?",
+      "label": "Violência pelo celular e pela internet",
+      "none_label": "Nada disso aconteceu",
+      "options": [
+        {
+          "id": "monitoramento_digital",
+          "concept_id": "monitoramento_digital",
+          "label": "Mexer no seu celular sem permissão ou exigir suas senhas",
+          "forms": [
+            "digital",
+            "psicologica"
+          ]
+        },
+        {
+          "id": "dig_localizacao",
+          "label": "Rastrear onde você está pelo celular ou por aplicativo",
+          "forms": [
+            "digital",
+            "psicologica"
+          ]
+        },
+        {
+          "id": "dig_imagens",
+          "label": "Divulgar ou ameaçar divulgar fotos ou vídeos íntimos seus",
+          "forms": [
+            "digital",
+            "sexual",
+            "moral"
+          ]
+        },
+        {
+          "id": "dig_perfis",
+          "label": "Usar perfis falsos ou outras contas para vigiar, ameaçar ou difamar você",
+          "forms": [
+            "digital",
+            "moral"
+          ]
+        }
+      ],
+      "roles": [
+        "C",
+        "P",
+        "E"
+      ],
+      "source_ids": [
+        "S-TECHSAFETY",
+        "S-CP"
+      ]
+    },
+    {
+      "id": "inicio",
+      "axis": "tempo",
+      "kind": "single",
+      "question": "Desde quando isso acontece?",
+      "label": "Desde quando",
+      "options": [
+        {
+          "id": "menos_6m",
+          "label": "Há menos de 6 meses"
+        },
+        {
+          "id": "6m_2a",
+          "label": "Entre 6 meses e 2 anos"
+        },
+        {
+          "id": "mais_2a",
+          "label": "Há mais de 2 anos"
+        },
+        {
+          "id": "nao_sei",
+          "label": "Não sei dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "C"
+      ],
+      "source_ids": [
+        "S-WHO-LIVES"
+      ]
+    },
+    {
+      "id": "frequencia",
+      "axis": "tempo",
+      "kind": "single",
+      "question": "Com que frequência acontece?",
+      "label": "Frequência",
+      "options": [
+        {
+          "id": "uma_vez",
+          "label": "Aconteceu uma vez"
+        },
+        {
+          "id": "as_vezes",
+          "label": "Algumas vezes"
+        },
+        {
+          "id": "frequente",
+          "label": "Com frequência (quase toda semana)"
+        },
+        {
+          "id": "todo_dia",
+          "label": "Quase todos os dias"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "C",
+        "P"
+      ],
+      "source_ids": [
+        "S-CAMPBELL2009"
+      ]
+    },
+    {
+      "id": "ultima_vez",
+      "axis": "tempo",
+      "kind": "single",
+      "question": "Quando foi a última vez?",
+      "label": "Última vez",
+      "help": "Se foi nos últimos dias, alguns cuidados de saúde ainda fazem diferença.",
+      "options": [
+        {
+          "id": "ate_3_dias",
+          "label": "Nos últimos 3 dias"
+        },
+        {
+          "id": "ate_1_semana",
+          "label": "Nesta semana"
+        },
+        {
+          "id": "ate_1_mes",
+          "label": "Neste mês"
+        },
+        {
+          "id": "mais_1_mes",
+          "label": "Há mais de um mês"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "P",
+        "C"
+      ],
+      "source_ids": [
+        "S-MS-VS"
+      ]
+    },
+    {
+      "id": "escalada",
+      "axis": "tempo",
+      "kind": "fact",
+      "concept_id": "escalada",
+      "question": "Nos últimos meses, as ameaças ou agressões ficaram mais frequentes ou mais graves?",
+      "label": "Piorou nos últimos meses",
+      "roles": [
+        "N"
+      ],
+      "source_ids": [
+        "S-FONAR-CNJ",
+        "S-CAMPBELL2009"
+      ]
+    },
+    {
+      "id": "ciclo",
+      "axis": "tempo",
+      "kind": "multi",
+      "question": "Alguma destas situações acontece?",
+      "label": "Como as fases se repetem",
+      "none_label": "Nada disso",
+      "options": [
+        {
+          "id": "ciclo_desculpas",
+          "label": "Depois de uma explosão, essa pessoa pede desculpas, promete mudar e, um tempo depois, tudo volta"
+        },
+        {
+          "id": "ciclo_tensao",
+          "label": "Você sente que precisa 'pisar em ovos' para evitar uma explosão"
+        },
+        {
+          "id": "ciclo_calmaria",
+          "label": "Há períodos de calma em que parece que tudo vai ficar bem"
+        }
+      ],
+      "roles": [
+        "C"
+      ],
+      "source_ids": [
+        "S-IMP-CICLO",
+        "S-WALKER1979"
+      ]
+    },
+    {
+      "id": "piora_quando",
+      "axis": "tempo",
+      "kind": "multi",
+      "question": "Existem momentos em que costuma piorar?",
+      "label": "Momentos em que piora",
+      "help": "Quem agride é responsável pelo que faz. Saber quando costuma piorar só ajuda você a se preparar.",
+      "none_label": "Não percebo um padrão",
+      "options": [
+        {
+          "id": "pior_bebida",
+          "label": "Quando essa pessoa bebe ou usa drogas"
+        },
+        {
+          "id": "pior_noite",
+          "label": "À noite ou nos fins de semana"
+        },
+        {
+          "id": "pior_dinheiro",
+          "label": "Quando falta dinheiro"
+        },
+        {
+          "id": "pior_saidas",
+          "label": "Quando você sai, trabalha ou fala com outras pessoas"
+        }
+      ],
+      "roles": [
+        "P",
+        "C"
+      ],
+      "source_ids": [
+        "S-MYPLAN"
+      ]
+    },
+    {
+      "id": "moradia",
+      "axis": "convivencia",
+      "kind": "single",
+      "question": "De quem é a casa onde vocês moram?",
+      "label": "Casa",
+      "show_if": "coabita",
+      "options": [
+        {
+          "id": "casa_dela",
+          "label": "Minha (ou da minha família)"
+        },
+        {
+          "id": "casa_dele",
+          "label": "Dessa pessoa (ou da família dela)"
+        },
+        {
+          "id": "casa_dos_dois",
+          "label": "Dos dois"
+        },
+        {
+          "id": "aluguel",
+          "label": "Moramos de aluguel"
+        },
+        {
+          "id": "outra",
+          "label": "Outra situação"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "E",
+        "P"
+      ],
+      "source_ids": [
+        "S-LMP",
+        "S-LEI-14674"
+      ]
+    },
+    {
+      "id": "local_risco",
+      "axis": "convivencia",
+      "kind": "fact",
+      "concept_id": "local_risco",
+      "question": "Você considera que mora em um lugar perigoso ou isolado?",
+      "label": "Lugar perigoso ou isolado",
+      "roles": [
+        "P"
+      ],
+      "source_ids": [
+        "S-FONAR-CNJ"
+      ]
+    },
+    {
+      "id": "rotina",
+      "axis": "convivencia",
+      "kind": "single",
+      "question": "Essa pessoa sabe sua rotina, onde você trabalha ou estuda?",
+      "label": "Conhece sua rotina",
+      "options": [
+        {
+          "id": "sim",
+          "label": "Sim"
+        },
+        {
+          "id": "nao",
+          "label": "Não"
+        },
+        {
+          "id": "nao_sei",
+          "label": "Não sei",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "P"
+      ],
+      "source_ids": [
+        "S-MYPLAN"
+      ]
+    },
+    {
+      "id": "celular",
+      "axis": "convivencia",
+      "kind": "single",
+      "question": "Você tem um celular só seu, que essa pessoa não mexe?",
+      "label": "Celular seguro",
+      "options": [
+        {
+          "id": "sim",
+          "label": "Sim, tenho um celular só meu"
+        },
+        {
+          "id": "compartilhado",
+          "label": "Uso um celular que essa pessoa também mexe"
+        },
+        {
+          "id": "nao",
+          "label": "Não tenho celular"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "P"
+      ],
+      "source_ids": [
+        "S-TECHSAFETY"
+      ]
+    },
+    {
+      "id": "pode_ir_presencial",
+      "axis": "convivencia",
+      "kind": "fact",
+      "concept_id": "pode_ir_presencial",
+      "question": "Se for preciso, você consegue ir pessoalmente a um serviço de atendimento?",
+      "label": "Consegue ir a um serviço",
+      "roles": [
+        "P"
+      ],
+      "source_ids": [
+        "S-PROTEGE"
+      ]
+    },
+    {
+      "id": "territorio",
+      "axis": "convivencia",
+      "kind": "single",
+      "question": "Onde você mora?",
+      "label": "Onde mora",
+      "options": [
+        {
+          "id": "cidade",
+          "label": "Na cidade"
+        },
+        {
+          "id": "rural",
+          "label": "Na zona rural ou em um lugar afastado"
+        },
+        {
+          "id": "comunidade",
+          "label": "Em aldeia, quilombo ou outra comunidade tradicional"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "P"
+      ],
+      "source_ids": [
+        "S-LIGUE180"
+      ]
+    },
+    {
+      "id": "filhos",
+      "axis": "pessoas",
+      "kind": "fact",
+      "concept_id": "filhos",
+      "question": "Você tem filhos?",
+      "label": "Filhos",
+      "roles": [
+        "P",
+        "E"
+      ],
+      "source_ids": [
+        "S-FONAR-CNJ"
+      ]
+    },
+    {
+      "id": "filhos_menores",
+      "axis": "pessoas",
+      "kind": "fact",
+      "concept_id": "filhos_menores",
+      "question": "Algum dos seus filhos tem menos de 18 anos?",
+      "label": "Filhos menores de 18 anos",
+      "show_if": "filhos",
+      "roles": [
+        "P",
+        "E"
+      ],
+      "source_ids": [
+        "S-FONAR-CNJ"
+      ]
+    },
+    {
+      "id": "filhos_presenciaram",
+      "axis": "pessoas",
+      "kind": "fact",
+      "concept_id": "filhos_presenciaram",
+      "question": "Seus filhos já presenciaram alguma violência dessa pessoa contra você?",
+      "label": "Filhos presenciaram",
+      "show_if": "filhos",
+      "roles": [
+        "N",
+        "E",
+        "P"
+      ],
+      "source_ids": [
+        "S-FONAR-CNJ",
+        "S-LEI-13431"
+      ]
+    },
+    {
+      "id": "conflito_guarda",
+      "axis": "pessoas",
+      "kind": "fact",
+      "concept_id": "conflito_guarda",
+      "question": "Existe conflito com essa pessoa sobre guarda, visitas ou pensão dos filhos?",
+      "label": "Conflito sobre guarda ou pensão",
+      "show_if": {
+        "all": [
+          "filhos",
+          "vinculo_intimo"
+        ]
+      },
+      "roles": [
+        "N",
+        "E"
+      ],
+      "source_ids": [
+        "S-FONAR-CNJ"
+      ]
+    },
+    {
+      "id": "filhos_outro_relacionamento",
+      "axis": "pessoas",
+      "kind": "fact",
+      "concept_id": "filhos_outro_relacionamento",
+      "question": "Você tem filhos de outro relacionamento, que não são filhos dessa pessoa?",
+      "label": "Filhos de outro relacionamento",
+      "show_if": {
+        "all": [
+          "filhos",
+          "vinculo_intimo"
+        ]
+      },
+      "roles": [
+        "N"
+      ],
+      "source_ids": [
+        "S-FONAR-CNJ",
+        "S-CAMPBELL2003"
+      ]
+    },
+    {
+      "id": "outros_sofrem",
+      "axis": "pessoas",
+      "kind": "single",
+      "question": "Mais alguém da casa também sofre com essa pessoa?",
+      "label": "Outras pessoas também sofrem",
+      "options": [
+        {
+          "id": "sim",
+          "label": "Sim"
+        },
+        {
+          "id": "nao",
+          "label": "Não"
+        },
+        {
+          "id": "nao_sei",
+          "label": "Não sei",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "P",
+        "E"
+      ],
+      "source_ids": [
+        "S-WHO-LIVES"
+      ]
+    },
+    {
+      "id": "familia_agressor",
+      "axis": "pessoas",
+      "kind": "single",
+      "question": "A família dessa pessoa apoia o que ela faz ou também pressiona você?",
+      "label": "Família dessa pessoa pressiona",
+      "show_if": "vinculo_intimo",
+      "options": [
+        {
+          "id": "sim",
+          "label": "Sim"
+        },
+        {
+          "id": "nao",
+          "label": "Não"
+        },
+        {
+          "id": "nao_sei",
+          "label": "Não sei",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "P",
+        "C"
+      ],
+      "source_ids": [
+        "S-WHO-LIVES"
+      ]
+    },
+    {
+      "id": "idade",
+      "axis": "voce",
+      "kind": "single",
+      "question": "Qual é a sua idade?",
+      "label": "Idade",
+      "help": "Menores de 18 e pessoas com 60 anos ou mais têm proteções a mais na lei.",
+      "options": [
+        {
+          "id": "menos_18",
+          "label": "Menos de 18 anos"
+        },
+        {
+          "id": "18_29",
+          "label": "De 18 a 29 anos"
+        },
+        {
+          "id": "30_59",
+          "label": "De 30 a 59 anos"
+        },
+        {
+          "id": "60_mais",
+          "label": "60 anos ou mais"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "N",
+        "E",
+        "P"
+      ],
+      "source_ids": [
+        "S-ECA",
+        "S-ESTATUTO-IDOSA"
+      ]
+    },
+    {
+      "id": "gestacao",
+      "axis": "voce",
+      "kind": "single",
+      "question": "Você está grávida ou teve bebê há pouco tempo?",
+      "label": "Gravidez ou pós-parto",
+      "options": [
+        {
+          "id": "gestante",
+          "label": "Estou grávida"
+        },
+        {
+          "id": "pos_parto",
+          "label": "Tive bebê há menos de um ano"
+        },
+        {
+          "id": "nao",
+          "label": "Não"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "P",
+        "C"
+      ],
+      "source_ids": [
+        "S-WHO-LIVES",
+        "S-CAMPBELL2003"
+      ]
+    },
+    {
+      "id": "violencia_gravidez",
+      "axis": "voce",
+      "kind": "fact",
+      "concept_id": "violencia_gravidez",
+      "question": "Você sofreu violência durante a gravidez ou nos três meses depois do parto?",
+      "label": "Violência na gravidez ou no pós-parto",
+      "sensitive": true,
+      "roles": [
+        "N"
+      ],
+      "source_ids": [
+        "S-FONAR-CNJ",
+        "S-CAMPBELL2003"
+      ]
+    },
+    {
+      "id": "deficiencia_vitima",
+      "axis": "voce",
+      "kind": "fact",
+      "concept_id": "deficiencia_vitima",
+      "question": "Você tem alguma deficiência ou doença que limite sua mobilidade, sua autonomia ou sua saúde?",
+      "label": "Deficiência ou doença limitante",
+      "roles": [
+        "E",
+        "P"
+      ],
+      "source_ids": [
+        "S-FONAR-CNJ",
+        "S-LBI"
+      ]
+    },
+    {
+      "id": "depende_cuidado",
+      "axis": "voce",
+      "kind": "single",
+      "question": "Você depende dessa pessoa para os cuidados do dia a dia, como remédios, higiene ou locomoção?",
+      "label": "Depende dessa pessoa para cuidados",
+      "options": [
+        {
+          "id": "sim",
+          "label": "Sim"
+        },
+        {
+          "id": "nao",
+          "label": "Não"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "N",
+        "E",
+        "P"
+      ],
+      "source_ids": [
+        "S-LBI",
+        "S-ESTATUTO-IDOSA"
+      ]
+    },
+    {
+      "id": "libras",
+      "axis": "voce",
+      "kind": "single",
+      "question": "Você é surda ou prefere atendimento em Libras?",
+      "label": "Atendimento em Libras",
+      "options": [
+        {
+          "id": "sim",
+          "label": "Sim"
+        },
+        {
+          "id": "nao",
+          "label": "Não"
+        }
+      ],
+      "roles": [
+        "P"
+      ],
+      "source_ids": [
+        "S-LIGUE180"
+      ]
+    },
+    {
+      "id": "mulher_trans",
+      "axis": "voce",
+      "kind": "single",
+      "question": "Você é uma mulher trans ou travesti?",
+      "label": "Mulher trans ou travesti",
+      "help": "Pergunto só para mostrar os direitos que valem para você.",
+      "sensitive": true,
+      "options": [
+        {
+          "id": "sim",
+          "label": "Sim"
+        },
+        {
+          "id": "nao",
+          "label": "Não"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "E"
+      ],
+      "source_ids": [
+        "S-STJ-TRANS"
+      ]
+    },
+    {
+      "id": "migrante",
+      "axis": "voce",
+      "kind": "single",
+      "question": "Você é de outro país?",
+      "label": "De outro país",
+      "options": [
+        {
+          "id": "sim",
+          "label": "Sim"
+        },
+        {
+          "id": "nao",
+          "label": "Não"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "E",
+        "P"
+      ],
+      "source_ids": [
+        "S-LMP"
+      ]
+    },
+    {
+      "id": "sentimentos",
+      "axis": "voce",
+      "kind": "multi",
+      "question": "Como você tem se sentido nas últimas semanas?",
+      "label": "Como você tem se sentido",
+      "help": "Essas reações são comuns em quem vive violência. Isso não muda o nível: só ajusta o cuidado que indicamos.",
+      "none_label": "Nada disso",
+      "sensitive": true,
+      "options": [
+        {
+          "id": "medo_constante",
+          "label": "Medo a maior parte do tempo",
+          "signal": "medo"
+        },
+        {
+          "id": "sono_dificil",
+          "label": "Dificuldade para dormir"
+        },
+        {
+          "id": "tristeza",
+          "label": "Tristeza ou falta de esperança",
+          "signal": "desesperanca"
+        },
+        {
+          "id": "ansiedade",
+          "label": "Crises de ansiedade ou de pânico",
+          "signal": "angustia"
+        },
+        {
+          "id": "culpa_vergonha",
+          "label": "Culpa ou vergonha",
+          "signal": "culpa"
+        },
+        {
+          "id": "pensamentos_se_machucar",
+          "label": "Pensamentos de se machucar ou de não querer viver",
+          "signal": "autolesao"
+        }
+      ],
+      "roles": [
+        "P",
+        "C"
+      ],
+      "source_ids": [
+        "S-WHO-LIVES",
+        "S-CVV"
+      ]
+    },
+    {
+      "id": "dependencia_financeira",
+      "axis": "recursos",
+      "kind": "fact",
+      "concept_id": "dependencia_financeira",
+      "question": "Você depende financeiramente dessa pessoa?",
+      "label": "Dependência financeira",
+      "roles": [
+        "P"
+      ],
+      "source_ids": [
+        "S-FONAR-CNJ"
+      ]
+    },
+    {
+      "id": "renda_propria",
+      "axis": "recursos",
+      "kind": "single",
+      "question": "Você tem renda própria?",
+      "label": "Renda própria",
+      "options": [
+        {
+          "id": "sim",
+          "label": "Sim"
+        },
+        {
+          "id": "as_vezes",
+          "label": "Às vezes, ou muito pouca"
+        },
+        {
+          "id": "nao",
+          "label": "Não"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "P"
+      ],
+      "source_ids": [
+        "S-WHO-LIVES"
+      ]
+    },
+    {
+      "id": "trabalho",
+      "axis": "recursos",
+      "kind": "single",
+      "question": "Você trabalha ou estuda?",
+      "label": "Trabalho ou estudo",
+      "options": [
+        {
+          "id": "trabalha",
+          "label": "Trabalho fora de casa"
+        },
+        {
+          "id": "trabalha_casa",
+          "label": "Trabalho em casa"
+        },
+        {
+          "id": "estuda",
+          "label": "Estudo"
+        },
+        {
+          "id": "nenhum",
+          "label": "Não trabalho nem estudo no momento"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "E",
+        "P"
+      ],
+      "source_ids": [
+        "S-LMP"
+      ]
+    },
+    {
+      "id": "beneficio",
+      "axis": "recursos",
+      "kind": "single",
+      "question": "Você recebe algum benefício social, como o Bolsa Família?",
+      "label": "Benefício social",
+      "options": [
+        {
+          "id": "sim",
+          "label": "Sim"
+        },
+        {
+          "id": "nao",
+          "label": "Não"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "P"
+      ],
+      "source_ids": [
+        "S-WHO-LIVES"
+      ]
+    },
+    {
+      "id": "agressor_depende",
+      "axis": "recursos",
+      "kind": "multi",
+      "question": "Essa pessoa depende de você para alguma coisa?",
+      "label": "Essa pessoa depende de você",
+      "none_label": "Não depende de mim",
+      "options": [
+        {
+          "id": "dep_dinheiro",
+          "label": "Do seu dinheiro"
+        },
+        {
+          "id": "dep_moradia",
+          "label": "Da sua casa"
+        },
+        {
+          "id": "dep_cuidado",
+          "label": "Dos seus cuidados"
+        }
+      ],
+      "roles": [
+        "N",
+        "C"
+      ],
+      "source_ids": [
+        "S-LACHS2015"
+      ]
+    },
+    {
+      "id": "documentos",
+      "axis": "recursos",
+      "kind": "single",
+      "question": "Seus documentos (RG, CPF, cartão do SUS) estão com você?",
+      "label": "Documentos",
+      "options": [
+        {
+          "id": "sim",
+          "label": "Sim, estão comigo"
+        },
+        {
+          "id": "retidos",
+          "label": "Não: essa pessoa guarda ou esconde"
+        },
+        {
+          "id": "outro_lugar",
+          "label": "Não: perdi ou estão em outro lugar"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "N",
+        "P"
+      ],
+      "source_ids": [
+        "S-LMP",
+        "S-FONAR-CNJ"
+      ]
+    },
+    {
+      "id": "rede_apoio",
+      "axis": "recursos",
+      "kind": "fact",
+      "concept_id": "rede_apoio",
+      "question": "Você tem alguém de confiança que sabe o que está acontecendo e pode ajudar?",
+      "label": "Alguém de confiança",
+      "roles": [
+        "P"
+      ],
+      "source_ids": [
+        "S-WHO-LIVES",
+        "S-CURITIBA"
+      ]
+    },
+    {
+      "id": "lugar_seguro",
+      "axis": "recursos",
+      "kind": "fact",
+      "concept_id": "lugar_seguro",
+      "question": "Se precisar sair de casa, você tem um lugar seguro para ir?",
+      "label": "Lugar seguro para ir",
+      "roles": [
+        "P"
+      ],
+      "source_ids": [
+        "S-WHO-LIVES"
+      ]
+    },
+    {
+      "id": "aceita_abrigo",
+      "axis": "recursos",
+      "kind": "fact",
+      "concept_id": "aceita_abrigo",
+      "question": "Se for necessário, você aceitaria ir para um acolhimento temporário seguro?",
+      "label": "Aceitaria acolhimento temporário",
+      "roles": [
+        "P"
+      ],
+      "source_ids": [
+        "S-FONAR-CNJ"
+      ]
+    },
+    {
+      "id": "percepcao_risco",
+      "axis": "momento",
+      "kind": "fact",
+      "concept_id": "percepcao_risco",
+      "question": "Você acredita que essa pessoa seria capaz de matar você?",
+      "label": "Percepção de risco de morte",
+      "sensitive": true,
+      "roles": [
+        "N"
+      ],
+      "source_ids": [
+        "S-CAMPBELL2009"
+      ]
+    },
+    {
+      "id": "reconhece",
+      "axis": "momento",
+      "kind": "single",
+      "question": "Você sente que o que vive é violência?",
+      "label": "Reconhece como violência",
+      "help": "Muitas mulheres não têm certeza. Tudo bem: isso só muda a forma como explicamos.",
+      "options": [
+        {
+          "id": "sim",
+          "label": "Sim"
+        },
+        {
+          "id": "nao_sei",
+          "label": "Não tenho certeza"
+        },
+        {
+          "id": "nao",
+          "label": "Acho que não"
+        }
+      ],
+      "roles": [
+        "C"
+      ],
+      "source_ids": [
+        "S-WHO-LIVES"
+      ]
+    },
+    {
+      "id": "sentimentos_relacao",
+      "axis": "momento",
+      "kind": "multi",
+      "question": "O que você sente sobre essa relação?",
+      "label": "O que você sente sobre a relação",
+      "help": "Sentir coisas diferentes ao mesmo tempo é comum. Nada disso é errado.",
+      "none_label": "Prefiro não marcar",
+      "options": [
+        {
+          "id": "ainda_gosta",
+          "label": "Ainda gosto dessa pessoa"
+        },
+        {
+          "id": "espera_mudanca",
+          "label": "Tenho esperança de que ela mude"
+        },
+        {
+          "id": "medo_de_sair",
+          "label": "Tenho medo do que pode acontecer se eu me afastar"
+        },
+        {
+          "id": "culpa_relacao",
+          "label": "Sinto que a culpa é minha",
+          "signal": "culpa"
+        },
+        {
+          "id": "quer_sair",
+          "label": "Quero me afastar dessa situação"
+        }
+      ],
+      "roles": [
+        "C",
+        "P"
+      ],
+      "source_ids": [
+        "S-WHO-LIVES",
+        "S-IMP-CICLO"
+      ]
+    },
+    {
+      "id": "tentativas",
+      "axis": "momento",
+      "kind": "single",
+      "question": "Você já tentou se afastar dessa pessoa?",
+      "label": "Tentativas de se afastar",
+      "options": [
+        {
+          "id": "nunca",
+          "label": "Nunca tentei"
+        },
+        {
+          "id": "tentou_reacao",
+          "label": "Tentei, e a violência piorou"
+        },
+        {
+          "id": "tentou_voltou",
+          "label": "Tentei, mas não consegui ficar longe"
+        },
+        {
+          "id": "ja_afastou",
+          "label": "Já me afastei"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não dizer",
+          "refusal": true
+        }
+      ],
+      "roles": [
+        "C",
+        "P"
+      ],
+      "source_ids": [
+        "S-CAMPBELL2003"
+      ]
+    },
+    {
+      "id": "procurou_ajuda",
+      "axis": "momento",
+      "kind": "multi",
+      "question": "Você já procurou ajuda em algum lugar?",
+      "label": "Onde já procurou ajuda",
+      "none_label": "Ainda não procurei",
+      "options": [
+        {
+          "id": "ajuda_familia",
+          "label": "Família ou amigos"
+        },
+        {
+          "id": "ajuda_policia",
+          "label": "Polícia ou delegacia"
+        },
+        {
+          "id": "ajuda_saude",
+          "label": "Serviço de saúde"
+        },
+        {
+          "id": "ajuda_social",
+          "label": "Assistência social (CRAS ou CREAS)"
+        },
+        {
+          "id": "ajuda_justica",
+          "label": "Defensoria, Ministério Público ou Justiça"
+        }
+      ],
+      "roles": [
+        "C",
+        "P"
+      ],
+      "source_ids": [
+        "S-HELPSEEKING"
+      ]
+    },
+    {
+      "id": "registro_anterior",
+      "axis": "momento",
+      "kind": "fact",
+      "concept_id": "registro_anterior",
+      "question": "Você já registrou ocorrência ou pediu medida protetiva contra essa pessoa?",
+      "label": "Ocorrência ou medida protetiva anterior",
+      "roles": [
+        "N",
+        "E"
+      ],
+      "source_ids": [
+        "S-FONAR-CNJ"
+      ]
+    },
+    {
+      "id": "descumpriu_mpu",
+      "axis": "momento",
+      "kind": "fact",
+      "concept_id": "descumpriu_mpu",
+      "question": "Essa pessoa já descumpriu uma medida protetiva?",
+      "label": "Descumprimento de medida protetiva",
+      "show_if": "registro_anterior",
+      "roles": [
+        "N",
+        "E"
+      ],
+      "source_ids": [
+        "S-FONAR-CNJ",
+        "S-LMP"
+      ]
+    },
+    {
+      "id": "objetivo",
+      "axis": "momento",
+      "kind": "multi",
+      "question": "O que você quer agora? Escolha até três.",
+      "label": "O que você quer agora",
+      "max_selected": 3,
+      "none_label": "Ainda não sei",
+      "options": [
+        {
+          "id": "obj_entender",
+          "label": "Entender melhor o que está acontecendo"
+        },
+        {
+          "id": "obj_ficar",
+          "label": "Ficar mais segura onde estou"
+        },
+        {
+          "id": "obj_sair",
+          "label": "Me afastar com segurança"
+        },
+        {
+          "id": "obj_denunciar",
+          "label": "Denunciar ou pedir medida protetiva"
+        },
+        {
+          "id": "obj_filhos",
+          "label": "Proteger meus filhos"
+        },
+        {
+          "id": "obj_saude",
+          "label": "Cuidar da minha saúde"
+        }
+      ],
+      "roles": [
+        "P"
+      ],
+      "source_ids": [
+        "S-CURITIBA",
+        "S-MYPLAN"
+      ]
+    }
+  ],
+  "atoms": [
+    {
+      "id": "vinculo_intimo",
+      "axis": "vinculo",
+      "variable": "vinculo",
+      "values": [
+        "parceiro_atual",
+        "ex_parceiro"
+      ],
+      "label": "Relação afetiva (atual ou passada)"
+    },
+    {
+      "id": "vinculo_ex",
+      "axis": "vinculo",
+      "variable": "vinculo",
+      "values": [
+        "ex_parceiro"
+      ],
+      "label": "Ex-parceiro ou ex-parceira"
+    },
+    {
+      "id": "vinculo_familiar",
+      "axis": "vinculo",
+      "variable": "vinculo",
+      "values": [
+        "familia"
+      ],
+      "label": "Alguém da família"
+    },
+    {
+      "id": "vinculo_casa",
+      "axis": "vinculo",
+      "variable": "vinculo",
+      "values": [
+        "casa"
+      ],
+      "label": "Alguém da mesma casa"
+    },
+    {
+      "id": "vinculo_domestico",
+      "axis": "vinculo",
+      "variable": "vinculo",
+      "values": [
+        "parceiro_atual",
+        "ex_parceiro",
+        "familia",
+        "casa"
+      ],
+      "label": "Relação afetiva, familiar ou de mesma casa"
+    },
+    {
+      "id": "vinculo_externo",
+      "axis": "vinculo",
+      "variable": "vinculo",
+      "values": [
+        "conhecido",
+        "desconhecido"
+      ],
+      "label": "Alguém de fora de casa e da família"
+    },
+    {
+      "id": "agressor_filho",
+      "axis": "vinculo",
+      "variable": "parentesco",
+      "values": [
+        "filho_filha"
+      ],
+      "label": "Filho, filha, enteado ou enteada"
+    },
+    {
+      "id": "agressor_pai_mae",
+      "axis": "vinculo",
+      "variable": "parentesco",
+      "values": [
+        "pai_mae"
+      ],
+      "label": "Pai, mãe, padrasto ou madrasta"
+    },
+    {
+      "id": "assedio_hierarquico",
+      "axis": "vinculo",
+      "variable": "contexto_externo",
+      "values": [
+        "chefe"
+      ],
+      "label": "Chefe ou superior"
+    },
+    {
+      "id": "contexto_trabalho_escola",
+      "axis": "vinculo",
+      "variable": "contexto_externo",
+      "values": [
+        "chefe",
+        "colega",
+        "escola"
+      ],
+      "label": "Trabalho ou escola"
+    },
+    {
+      "id": "agressora_mulher",
+      "axis": "vinculo",
+      "variable": "genero_agressor",
+      "values": [
+        "mulher"
+      ],
+      "label": "Quem causa mal é mulher"
+    },
+    {
+      "id": "coabita",
+      "axis": "vinculo",
+      "variable": "coabitacao",
+      "values": [
+        "sim"
+      ],
+      "label": "Moram juntos"
+    },
+    {
+      "id": "ja_coabitou",
+      "axis": "vinculo",
+      "variable": "coabitacao",
+      "values": [
+        "sim",
+        "ja_morou"
+      ],
+      "label": "Moram ou já moraram juntos"
+    },
+    {
+      "id": "filhos_com_agressor",
+      "axis": "vinculo",
+      "variable": "filhos_em_comum",
+      "values": [
+        "sim"
+      ],
+      "label": "Filhos em comum"
+    },
+    {
+      "id": "longa_duracao",
+      "axis": "tempo",
+      "variable": "inicio",
+      "values": [
+        "mais_2a"
+      ],
+      "label": "Acontece há mais de 2 anos"
+    },
+    {
+      "id": "frequencia_alta",
+      "axis": "tempo",
+      "variable": "frequencia",
+      "values": [
+        "frequente",
+        "todo_dia"
+      ],
+      "label": "Acontece com frequência"
+    },
+    {
+      "id": "violencia_ultimos_3_dias",
+      "axis": "tempo",
+      "variable": "ultima_vez",
+      "values": [
+        "ate_3_dias"
+      ],
+      "label": "Aconteceu nos últimos 3 dias"
+    },
+    {
+      "id": "violencia_recente",
+      "axis": "tempo",
+      "variable": "ultima_vez",
+      "values": [
+        "ate_3_dias",
+        "ate_1_semana"
+      ],
+      "label": "Aconteceu nesta semana"
+    },
+    {
+      "id": "casa_da_vitima",
+      "axis": "convivencia",
+      "variable": "moradia",
+      "values": [
+        "casa_dela"
+      ],
+      "label": "A casa é sua"
+    },
+    {
+      "id": "casa_do_agressor",
+      "axis": "convivencia",
+      "variable": "moradia",
+      "values": [
+        "casa_dele"
+      ],
+      "label": "A casa é dessa pessoa"
+    },
+    {
+      "id": "rotina_conhecida",
+      "axis": "convivencia",
+      "variable": "rotina",
+      "values": [
+        "sim"
+      ],
+      "label": "Essa pessoa conhece sua rotina"
+    },
+    {
+      "id": "celular_ok",
+      "axis": "convivencia",
+      "variable": "celular",
+      "values": [
+        "sim"
+      ],
+      "label": "Celular só seu"
+    },
+    {
+      "id": "sem_celular_seguro",
+      "axis": "convivencia",
+      "variable": "celular",
+      "values": [
+        "compartilhado",
+        "nao"
+      ],
+      "label": "Sem celular seguro"
+    },
+    {
+      "id": "territorio_afastado",
+      "axis": "convivencia",
+      "variable": "territorio",
+      "values": [
+        "rural",
+        "comunidade"
+      ],
+      "label": "Mora longe dos serviços"
+    },
+    {
+      "id": "outros_sofrem_tambem",
+      "axis": "pessoas",
+      "variable": "outros_sofrem",
+      "values": [
+        "sim"
+      ],
+      "label": "Outras pessoas da casa também sofrem"
+    },
+    {
+      "id": "familia_agressor_pressiona",
+      "axis": "pessoas",
+      "variable": "familia_agressor",
+      "values": [
+        "sim"
+      ],
+      "label": "A família dessa pessoa pressiona você"
+    },
+    {
+      "id": "rede_pessoas",
+      "axis": "pessoas",
+      "people": {
+        "roles": [
+          "ajuda"
+        ]
+      },
+      "label": "Pessoas que ajudam"
+    },
+    {
+      "id": "outras_pessoas_agressoras",
+      "axis": "pessoas",
+      "people": {
+        "roles": [
+          "machuca"
+        ]
+      },
+      "label": "Mais alguém também causa mal"
+    },
+    {
+      "id": "criancas_em_risco",
+      "axis": "pessoas",
+      "people": {
+        "roles": [
+          "em_risco"
+        ],
+        "kinds": [
+          "crianca",
+          "adolescente"
+        ]
+      },
+      "label": "Crianças ou adolescentes em risco"
+    },
+    {
+      "id": "pessoas_em_risco",
+      "axis": "pessoas",
+      "people": {
+        "roles": [
+          "em_risco"
+        ]
+      },
+      "label": "Outras pessoas em risco"
+    },
+    {
+      "id": "vitima_menor",
+      "axis": "voce",
+      "variable": "idade",
+      "values": [
+        "menos_18"
+      ],
+      "label": "Menos de 18 anos"
+    },
+    {
+      "id": "vitima_idosa",
+      "axis": "voce",
+      "variable": "idade",
+      "values": [
+        "60_mais"
+      ],
+      "label": "60 anos ou mais"
+    },
+    {
+      "id": "gestante_ou_puerpera",
+      "axis": "voce",
+      "variable": "gestacao",
+      "values": [
+        "gestante",
+        "pos_parto"
+      ],
+      "label": "Grávida ou com bebê pequeno"
+    },
+    {
+      "id": "depende_cuidado_agressor",
+      "axis": "voce",
+      "variable": "depende_cuidado",
+      "values": [
+        "sim"
+      ],
+      "label": "Depende dessa pessoa para cuidados"
+    },
+    {
+      "id": "precisa_libras",
+      "axis": "voce",
+      "variable": "libras",
+      "values": [
+        "sim"
+      ],
+      "label": "Atendimento em Libras"
+    },
+    {
+      "id": "vitima_trans",
+      "axis": "voce",
+      "variable": "mulher_trans",
+      "values": [
+        "sim"
+      ],
+      "label": "Mulher trans ou travesti"
+    },
+    {
+      "id": "vitima_migrante",
+      "axis": "voce",
+      "variable": "migrante",
+      "values": [
+        "sim"
+      ],
+      "label": "De outro país"
+    },
+    {
+      "id": "renda_ok",
+      "axis": "recursos",
+      "variable": "renda_propria",
+      "values": [
+        "sim"
+      ],
+      "label": "Renda própria"
+    },
+    {
+      "id": "sem_renda",
+      "axis": "recursos",
+      "variable": "renda_propria",
+      "values": [
+        "nao"
+      ],
+      "label": "Sem renda própria"
+    },
+    {
+      "id": "trabalha_fora",
+      "axis": "recursos",
+      "variable": "trabalho",
+      "values": [
+        "trabalha"
+      ],
+      "label": "Trabalha fora de casa"
+    },
+    {
+      "id": "trabalha_ou_estuda",
+      "axis": "recursos",
+      "variable": "trabalho",
+      "values": [
+        "trabalha",
+        "trabalha_casa",
+        "estuda"
+      ],
+      "label": "Trabalha ou estuda"
+    },
+    {
+      "id": "recebe_beneficio",
+      "axis": "recursos",
+      "variable": "beneficio",
+      "values": [
+        "sim"
+      ],
+      "label": "Recebe benefício social"
+    },
+    {
+      "id": "agressor_depende_vitima",
+      "axis": "recursos",
+      "variable": "agressor_depende",
+      "values": [
+        "dep_dinheiro",
+        "dep_moradia",
+        "dep_cuidado"
+      ],
+      "label": "Essa pessoa depende de você"
+    },
+    {
+      "id": "documentos_ok",
+      "axis": "recursos",
+      "variable": "documentos",
+      "values": [
+        "sim"
+      ],
+      "label": "Documentos com você"
+    },
+    {
+      "id": "documentos_retidos",
+      "axis": "recursos",
+      "variable": "documentos",
+      "values": [
+        "retidos"
+      ],
+      "label": "Documentos retidos por essa pessoa",
+      "forms": [
+        "patrimonial"
+      ]
+    },
+    {
+      "id": "reconhece_ok",
+      "axis": "momento",
+      "variable": "reconhece",
+      "values": [
+        "sim"
+      ],
+      "label": "Reconhece o que vive como violência"
+    },
+    {
+      "id": "nao_reconhece",
+      "axis": "momento",
+      "variable": "reconhece",
+      "values": [
+        "nao",
+        "nao_sei"
+      ],
+      "label": "Não tem certeza se é violência"
+    },
+    {
+      "id": "tentou_sair_reagiu",
+      "axis": "momento",
+      "variable": "tentativas",
+      "values": [
+        "tentou_reacao"
+      ],
+      "label": "Tentou se afastar e a violência piorou"
+    },
+    {
+      "id": "tentou_e_voltou",
+      "axis": "momento",
+      "variable": "tentativas",
+      "values": [
+        "tentou_voltou"
+      ],
+      "label": "Tentou se afastar e não conseguiu ficar longe"
+    },
+    {
+      "id": "ja_afastou",
+      "axis": "momento",
+      "variable": "tentativas",
+      "values": [
+        "ja_afastou"
+      ],
+      "label": "Já se afastou"
+    },
+    {
+      "id": "ja_procurou_ajuda",
+      "axis": "momento",
+      "variable": "procurou_ajuda",
+      "values": [
+        "ajuda_familia",
+        "ajuda_policia",
+        "ajuda_saude",
+        "ajuda_social",
+        "ajuda_justica"
+      ],
+      "label": "Já procurou ajuda"
+    }
+  ],
+  "forms": [
+    {
+      "id": "fisica",
+      "title": "Violência física",
+      "law_ref": "Lei Maria da Penha, art. 7º, I",
+      "definition": "Qualquer conduta que machuque o seu corpo ou a sua saúde.",
+      "named": "Bater, empurrar, sufocar ou jogar objetos em você tem nome: violência física.",
+      "crime_note": "Lesão corporal é crime, com pena maior quando é contra a mulher por ela ser mulher.",
+      "source_ids": [
+        "S-LMP",
+        "S-CP",
+        "S-LEI-14188"
+      ]
+    },
+    {
+      "id": "psicologica",
+      "title": "Violência psicológica",
+      "law_ref": "Lei Maria da Penha, art. 7º, II",
+      "definition": "Ameaçar, humilhar, controlar, isolar, vigiar, perseguir ou manipular, causando dano emocional ou tirando sua liberdade de decidir.",
+      "named": "Controle, ameaças, humilhações e vigilância têm nome: violência psicológica. Ela não deixa marcas no corpo, mas é violência.",
+      "crime_note": "Desde 2021, violência psicológica contra a mulher também é crime (Código Penal, art. 147-B).",
+      "source_ids": [
+        "S-LMP",
+        "S-CP",
+        "S-LEI-14188"
+      ]
+    },
+    {
+      "id": "sexual",
+      "title": "Violência sexual",
+      "law_ref": "Lei Maria da Penha, art. 7º, III",
+      "definition": "Obrigar a sexo não desejado, impedir métodos para não engravidar, forçar gravidez ou aborto, ou explorar a sua sexualidade.",
+      "named": "Sexo ou controle sobre seu corpo sem o seu consentimento tem nome: violência sexual, mesmo dentro de um relacionamento.",
+      "crime_note": null,
+      "source_ids": [
+        "S-LMP"
+      ]
+    },
+    {
+      "id": "patrimonial",
+      "title": "Violência patrimonial",
+      "law_ref": "Lei Maria da Penha, art. 7º, IV",
+      "definition": "Reter, tirar ou destruir seus objetos, documentos, dinheiro ou bens.",
+      "named": "Controlar seu dinheiro, pegar sua renda ou destruir suas coisas tem nome: violência patrimonial.",
+      "crime_note": null,
+      "source_ids": [
+        "S-LMP"
+      ]
+    },
+    {
+      "id": "moral",
+      "title": "Violência moral",
+      "law_ref": "Lei Maria da Penha, art. 7º, V",
+      "definition": "Calúnia, difamação ou injúria: mentir sobre você, manchar sua reputação ou ofender sua dignidade.",
+      "named": "Espalhar mentiras ou humilhar você em público tem nome: violência moral.",
+      "crime_note": null,
+      "source_ids": [
+        "S-LMP"
+      ]
+    },
+    {
+      "id": "digital",
+      "title": "Violência pelo celular e pela internet",
+      "law_ref": "Código Penal, arts. 147-A e 218-C",
+      "definition": "Vigiar, rastrear, controlar contas ou expor imagens íntimas usando o celular ou a internet.",
+      "named": "Vigiar seu celular, rastrear você ou expor suas imagens é uma forma de violência que acontece pela tecnologia.",
+      "crime_note": "Perseguição, inclusive pela internet, e divulgação de imagens íntimas sem consentimento são crimes.",
+      "source_ids": [
+        "S-CP",
+        "S-LEI-14132",
+        "S-TECHSAFETY"
+      ]
+    },
+    {
+      "id": "vicaria",
+      "title": "Violência vicária",
+      "law_ref": "Lei Maria da Penha, art. 7º, VI",
+      "definition": "Violência contra filhos, parentes, dependentes ou pessoas da sua rede de apoio, feita para atingir você.",
+      "named": "Ameaçar ou machucar quem você ama para atingir você tem nome: violência vicária.",
+      "crime_note": null,
+      "source_ids": [
+        "S-LMP"
+      ]
+    }
+  ],
+  "strengths": [
+    {
+      "id": "f_rede",
+      "label": "Você tem com quem contar",
+      "detail": "Pessoas de confiança fazem diferença em qualquer plano de segurança.",
+      "when": {
+        "any": [
+          "rede_apoio",
+          "rede_pessoas"
+        ]
+      }
+    },
+    {
+      "id": "f_lugar",
+      "label": "Você tem um lugar seguro para ir",
+      "detail": "Saber para onde ir torna mais fácil agir rápido, se precisar.",
+      "when": "lugar_seguro"
+    },
+    {
+      "id": "f_renda",
+      "label": "Você tem renda própria",
+      "detail": "Renda própria amplia suas escolhas.",
+      "when": "renda_ok"
+    },
+    {
+      "id": "f_celular",
+      "label": "Você tem um celular só seu",
+      "detail": "Um aparelho seguro é um canal direto para pedir ajuda.",
+      "when": "celular_ok"
+    },
+    {
+      "id": "f_documentos",
+      "label": "Seus documentos estão com você",
+      "detail": "Documentos à mão facilitam medidas protetivas, benefícios e atendimento.",
+      "when": "documentos_ok"
+    },
+    {
+      "id": "f_passos",
+      "label": "Você já deu passos para se proteger",
+      "detail": "Procurar ajuda antes mostra que você sabe pedir apoio; pode fazer isso de novo.",
+      "when": {
+        "any": [
+          "ja_procurou_ajuda",
+          "registro_anterior"
+        ]
+      }
+    },
+    {
+      "id": "f_presencial",
+      "label": "Você consegue ir a um serviço",
+      "detail": "Isso abre mais opções de atendimento perto de você.",
+      "when": "pode_ir_presencial"
+    },
+    {
+      "id": "f_clareza",
+      "label": "Você reconhece o que está vivendo",
+      "detail": "Dar nome ao que acontece é um passo importante.",
+      "when": "reconhece_ok"
+    }
+  ],
+  "person_kinds": [
+    {
+      "id": "crianca",
+      "label": "Criança",
+      "child": true
+    },
+    {
+      "id": "adolescente",
+      "label": "Adolescente",
+      "child": true
+    },
+    {
+      "id": "familia",
+      "label": "Adulto da família"
+    },
+    {
+      "id": "amizade",
+      "label": "Amiga ou amigo"
+    },
+    {
+      "id": "vizinhanca",
+      "label": "Vizinho ou vizinha"
+    },
+    {
+      "id": "trabalho",
+      "label": "Colega de trabalho ou de escola"
+    },
+    {
+      "id": "profissional",
+      "label": "Profissional de algum serviço"
+    },
+    {
+      "id": "outra",
+      "label": "Outra pessoa"
+    }
+  ],
+  "person_roles": [
+    {
+      "id": "ajuda",
+      "label": "Me ajuda",
+      "tone": "ajuda"
+    },
+    {
+      "id": "sabe",
+      "label": "Sabe o que acontece",
+      "tone": "neutro"
+    },
+    {
+      "id": "convive",
+      "label": "Mora comigo",
+      "tone": "neutro"
+    },
+    {
+      "id": "em_risco",
+      "label": "Também corre risco",
+      "tone": "risco"
+    },
+    {
+      "id": "machuca",
+      "label": "Também me faz mal",
+      "tone": "machuca"
+    }
+  ]
+}

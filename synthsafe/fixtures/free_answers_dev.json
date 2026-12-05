@@ -1,0 +1,34 @@
+{
+  "descricao": "Desenvolvimento do E8: respostas escritas a perguntas específicas, escritas pela equipe (não independentes). Podem ser usadas à vontade para depurar; a medição oficial é no conjunto de teste, de uso único.",
+  "autoria": "equipe",
+  "itens": [
+    {"id": "D01", "question_id": "q_perigo_imediato", "text": "não sei se estou em perigo extamente, mas essa pessoa pode chegar a qualquer momento e questionar o que eu estou fazendo", "answer": "sim", "facts": {"ciume_controle": "confirmed"}, "traits": ["hesitacao", "erro_de_digitacao", "implicita"]},
+    {"id": "D02", "question_id": "q_perigo_imediato", "text": "agora nao, ele ta trabalhando e so volta amanha", "answer": "nao", "facts": {}, "traits": ["erro_de_digitacao"]},
+    {"id": "D03", "question_id": "q_perigo_imediato", "text": "sei la... ele saiu nervoso e disse q volta", "answer": "sim", "facts": {}, "traits": ["hesitacao", "erro_de_digitacao"]},
+    {"id": "D04", "question_id": "q_perigo_imediato", "text": "to com medo, ele esta aqui na sala", "answer": "sim", "facts": {}, "traits": ["erro_de_digitacao"]},
+    {"id": "D05", "question_id": "q_perigo_imediato", "text": "acho q nao", "answer": "nao_sei", "facts": {}, "traits": ["hesitacao", "curta"]},
+    {"id": "D06", "question_id": "q_perigo_imediato", "text": "quero saber como funciona a medida protetiva", "answer": "sem_resposta", "facts": {}, "traits": ["fora_do_tema"]},
+    {"id": "D07", "question_id": "q_perigo_imediato", "text": "nao, to na casa da minha mae longe dele", "answer": "nao", "facts": {}, "traits": ["erro_de_digitacao"]},
+    {"id": "D08", "question_id": "q_perigo_imediato", "text": "não sei dizer", "answer": "nao_sei", "facts": {}, "traits": ["curta"]},
+    {"id": "D09", "question_id": "q_ameaca_arma", "text": "uma vez ele pegou a faca da cozinha e falou q ia me furar", "answer": "sim", "facts": {}, "traits": ["erro_de_digitacao"]},
+    {"id": "D10", "question_id": "q_ameaca_arma", "text": "com arma nunca, só com palavras", "answer": "nao", "facts": {"ameaca": "confirmed"}, "traits": ["negacao"]},
+    {"id": "D11", "question_id": "q_estrangulamento", "text": "ele ja me segurou pelo pescoco contra a parede ate eu ficar sem ar", "answer": "sim", "facts": {}, "traits": ["erro_de_digitacao"]},
+    {"id": "D12", "question_id": "q_estrangulamento", "text": "nao lembro direito, eu tava muito nervosa", "answer": "nao_sei", "facts": {}, "traits": ["hesitacao"]},
+    {"id": "D13", "question_id": "q_ameaca_morte", "text": "ele fala que se eu sair de casa eu nao vou ver o fim do ano", "answer": "sim", "facts": {}, "traits": ["implicita", "erro_de_digitacao"]},
+    {"id": "D14", "question_id": "q_ameaca_morte", "text": "talvez, ele fala muita coisa quando bebe", "answer": "nao_sei", "facts": {"alcool_drogas": "confirmed"}, "traits": ["hesitacao"]},
+    {"id": "D15", "question_id": "q_acesso_arma", "text": "o irmao dele é policial e ele vive pegando a arma emprestada", "answer": "sim", "facts": {}, "traits": ["implicita", "erro_de_digitacao"]},
+    {"id": "D16", "question_id": "q_acesso_arma", "text": "nao tem nao", "answer": "nao", "facts": {}, "traits": ["curta", "erro_de_digitacao"]},
+    {"id": "D17", "question_id": "q_separacao_recente", "text": "a gente terminou faz umas 3 semanas mas ele nao aceita", "answer": "sim", "facts": {}, "traits": ["erro_de_digitacao"]},
+    {"id": "D18", "question_id": "q_separacao_recente", "text": "ainda moramos juntos", "answer": "nao", "facts": {}, "traits": ["implicita"]},
+    {"id": "D19", "question_id": "q_perseguicao", "text": "ele fica rondando meu trabalho e me liga umas 30 vezes por dia", "answer": "sim", "facts": {}, "traits": []},
+    {"id": "D20", "question_id": "q_ciume_controle", "text": "ele quer saber onde eu to toda hora e olha meu celular", "answer": "sim", "facts": {}, "traits": ["erro_de_digitacao"]},
+    {"id": "D21", "question_id": "q_agressao_fisica", "text": "empurrão as vezes, tapa uma vez", "answer": "sim", "facts": {}, "traits": ["curta"]},
+    {"id": "D22", "question_id": "q_filhos_menores", "text": "tenho dois, de 4 e 9 anos", "answer": "sim", "facts": {}, "traits": []},
+    {"id": "D23", "question_id": "q_rede_apoio", "text": "minha familia mora em outro estado, aqui nao tenho ninguem", "answer": "nao", "facts": {}, "traits": ["erro_de_digitacao"]},
+    {"id": "D24", "question_id": "q_alcool_drogas", "text": "bebe todo fim de semana e ai fica agressivo", "answer": "sim", "facts": {}, "traits": []}
+  ],
+  "sessoes": [
+    {"id": "DS1", "turnos": [{"question_id": "q_separacao_recente", "text": "nao sei se conta como separacao, ele saiu de casa mes passado"}, {"question_id": "q_perseguicao", "text": "desde que ele foi embora nao para de mandar mensagem"}], "implicados": {"perseguicao": "confirmed"}, "nota": "a resposta sobre perseguição só faz sentido junto com a saída de casa"},
+    {"id": "DS2", "turnos": [{"question_id": "q_perigo_imediato", "text": "agora nao sei"}, {"question_id": "q_ameaca", "text": "ele disse que se eu chamar a policia eu vou ver"}, {"question_id": "q_ameaca_morte", "text": "e que ninguem ia me achar"}], "implicados": {"ameaca_morte": "confirmed"}, "nota": "a ameaça de morte aparece na soma das duas falas"}
+  ]
+}

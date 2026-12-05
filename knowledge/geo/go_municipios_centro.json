@@ -1,0 +1,1478 @@
+[
+{
+"ibge": "5200050",
+"name": "Abadia de Goiás",
+"lat": -16.78564,
+"lon": -49.45209
+},
+{
+"ibge": "5200100",
+"name": "Abadiânia",
+"lat": -16.18657,
+"lon": -48.71329
+},
+{
+"ibge": "5200134",
+"name": "Acreúna",
+"lat": -17.45215,
+"lon": -50.32602
+},
+{
+"ibge": "5200159",
+"name": "Adelândia",
+"lat": -16.36845,
+"lon": -50.18428
+},
+{
+"ibge": "5200175",
+"name": "Água Fria de Goiás",
+"lat": -14.90687,
+"lon": -47.79542
+},
+{
+"ibge": "5200209",
+"name": "Água Limpa",
+"lat": -18.07972,
+"lon": -48.79163
+},
+{
+"ibge": "5200258",
+"name": "Águas Lindas de Goiás",
+"lat": -15.75559,
+"lon": -48.28592
+},
+{
+"ibge": "5200308",
+"name": "Alexânia",
+"lat": -16.08911,
+"lon": -48.48176
+},
+{
+"ibge": "5200506",
+"name": "Aloândia",
+"lat": -17.69378,
+"lon": -49.46511
+},
+{
+"ibge": "5200555",
+"name": "Alto Horizonte",
+"lat": -14.171,
+"lon": -49.4287
+},
+{
+"ibge": "5200605",
+"name": "Alto Paraíso de Goiás",
+"lat": -14.18297,
+"lon": -47.53509
+},
+{
+"ibge": "5200803",
+"name": "Alvorada do Norte",
+"lat": -14.56706,
+"lon": -46.63289
+},
+{
+"ibge": "5200829",
+"name": "Amaralina",
+"lat": -13.84218,
+"lon": -49.61592
+},
+{
+"ibge": "5200852",
+"name": "Americano do Brasil",
+"lat": -16.2608,
+"lon": -50.00021
+},
+{
+"ibge": "5200902",
+"name": "Amorinópolis",
+"lat": -16.62599,
+"lon": -51.10856
+},
+{
+"ibge": "5201108",
+"name": "Anápolis",
+"lat": -16.29075,
+"lon": -48.97295
+},
+{
+"ibge": "5201207",
+"name": "Anhanguera",
+"lat": -18.31229,
+"lon": -48.22563
+},
+{
+"ibge": "5201306",
+"name": "Anicuns",
+"lat": -16.39707,
+"lon": -49.96802
+},
+{
+"ibge": "5201405",
+"name": "Aparecida de Goiânia",
+"lat": -16.81013,
+"lon": -49.26261
+},
+{
+"ibge": "5201454",
+"name": "Aparecida do Rio Doce",
+"lat": -18.21628,
+"lon": -51.2633
+},
+{
+"ibge": "5201504",
+"name": "Aporé",
+"lat": -18.76848,
+"lon": -52.04504
+},
+{
+"ibge": "5201603",
+"name": "Araçu",
+"lat": -16.36561,
+"lon": -49.701
+},
+{
+"ibge": "5201702",
+"name": "Aragarças",
+"lat": -15.96953,
+"lon": -52.14633
+},
+{
+"ibge": "5201801",
+"name": "Aragoiânia",
+"lat": -16.95162,
+"lon": -49.41887
+},
+{
+"ibge": "5202155",
+"name": "Araguapaz",
+"lat": -15.13947,
+"lon": -50.43941
+},
+{
+"ibge": "5202353",
+"name": "Arenópolis",
+"lat": -16.35333,
+"lon": -51.58512
+},
+{
+"ibge": "5202502",
+"name": "Aruanã",
+"lat": -14.80528,
+"lon": -50.93734
+},
+{
+"ibge": "5202601",
+"name": "Aurilândia",
+"lat": -16.69551,
+"lon": -50.52519
+},
+{
+"ibge": "5202809",
+"name": "Avelinópolis",
+"lat": -16.4926,
+"lon": -49.76685
+},
+{
+"ibge": "5203104",
+"name": "Baliza",
+"lat": -16.35989,
+"lon": -52.43844
+},
+{
+"ibge": "5203203",
+"name": "Barro Alto",
+"lat": -14.90808,
+"lon": -48.87953
+},
+{
+"ibge": "5203302",
+"name": "Bela Vista de Goiás",
+"lat": -16.95755,
+"lon": -48.91162
+},
+{
+"ibge": "5203401",
+"name": "Bom Jardim de Goiás",
+"lat": -16.16865,
+"lon": -52.07351
+},
+{
+"ibge": "5203500",
+"name": "Bom Jesus de Goiás",
+"lat": -18.18917,
+"lon": -49.87829
+},
+{
+"ibge": "5203559",
+"name": "Bonfinópolis",
+"lat": -16.60172,
+"lon": -49.00997
+},
+{
+"ibge": "5203575",
+"name": "Bonópolis",
+"lat": -13.57143,
+"lon": -49.86264
+},
+{
+"ibge": "5203609",
+"name": "Brazabrantes",
+"lat": -16.38641,
+"lon": -49.37717
+},
+{
+"ibge": "5203807",
+"name": "Britânia",
+"lat": -15.23694,
+"lon": -51.20787
+},
+{
+"ibge": "5203906",
+"name": "Buriti Alegre",
+"lat": -18.12562,
+"lon": -49.00813
+},
+{
+"ibge": "5203939",
+"name": "Buriti de Goiás",
+"lat": -16.1698,
+"lon": -50.45357
+},
+{
+"ibge": "5203962",
+"name": "Buritinópolis",
+"lat": -14.40657,
+"lon": -46.29691
+},
+{
+"ibge": "5204003",
+"name": "Cabeceiras",
+"lat": -15.76055,
+"lon": -46.99278
+},
+{
+"ibge": "5204102",
+"name": "Cachoeira Alta",
+"lat": -18.54226,
+"lon": -50.98198
+},
+{
+"ibge": "5204201",
+"name": "Cachoeira de Goiás",
+"lat": -16.71939,
+"lon": -50.69906
+},
+{
+"ibge": "5204250",
+"name": "Cachoeira Dourada",
+"lat": -18.49029,
+"lon": -49.62313
+},
+{
+"ibge": "5204300",
+"name": "Caçu",
+"lat": -18.70047,
+"lon": -51.13123
+},
+{
+"ibge": "5204409",
+"name": "Caiapônia",
+"lat": -17.007,
+"lon": -51.81467
+},
+{
+"ibge": "5204508",
+"name": "Caldas Novas",
+"lat": -17.7095,
+"lon": -48.64648
+},
+{
+"ibge": "5204557",
+"name": "Caldazinha",
+"lat": -16.74225,
+"lon": -48.97202
+},
+{
+"ibge": "5204607",
+"name": "Campestre de Goiás",
+"lat": -16.78812,
+"lon": -49.69961
+},
+{
+"ibge": "5204656",
+"name": "Campinaçu",
+"lat": -13.8843,
+"lon": -48.56809
+},
+{
+"ibge": "5204706",
+"name": "Campinorte",
+"lat": -14.04504,
+"lon": -48.97444
+},
+{
+"ibge": "5204805",
+"name": "Campo Alegre de Goiás",
+"lat": -17.55062,
+"lon": -47.76835
+},
+{
+"ibge": "5204854",
+"name": "Campo Limpo de Goiás",
+"lat": -16.28658,
+"lon": -49.10273
+},
+{
+"ibge": "5204904",
+"name": "Campos Belos",
+"lat": -12.99999,
+"lon": -46.51096
+},
+{
+"ibge": "5204953",
+"name": "Campos Verdes",
+"lat": -14.1996,
+"lon": -49.65946
+},
+{
+"ibge": "5205000",
+"name": "Carmo do Rio Verde",
+"lat": -15.42508,
+"lon": -49.74256
+},
+{
+"ibge": "5205059",
+"name": "Castelândia",
+"lat": -18.15599,
+"lon": -50.33919
+},
+{
+"ibge": "5205109",
+"name": "Catalão",
+"lat": -17.93062,
+"lon": -47.66483
+},
+{
+"ibge": "5205208",
+"name": "Caturaí",
+"lat": -16.45465,
+"lon": -49.58331
+},
+{
+"ibge": "5205307",
+"name": "Cavalcante",
+"lat": -13.63541,
+"lon": -47.69657
+},
+{
+"ibge": "5205406",
+"name": "Ceres",
+"lat": -15.2762,
+"lon": -49.63683
+},
+{
+"ibge": "5205455",
+"name": "Cezarina",
+"lat": -17.08617,
+"lon": -49.75609
+},
+{
+"ibge": "5205471",
+"name": "Chapadão do Céu",
+"lat": -18.46517,
+"lon": -52.63306
+},
+{
+"ibge": "5205497",
+"name": "Cidade Ocidental",
+"lat": -16.12394,
+"lon": -47.81929
+},
+{
+"ibge": "5205513",
+"name": "Cocalzinho de Goiás",
+"lat": -15.65597,
+"lon": -48.60242
+},
+{
+"ibge": "5205521",
+"name": "Colinas do Sul",
+"lat": -13.98492,
+"lon": -48.07538
+},
+{
+"ibge": "5205703",
+"name": "Córrego do Ouro",
+"lat": -16.36505,
+"lon": -50.58181
+},
+{
+"ibge": "5205802",
+"name": "Corumbá de Goiás",
+"lat": -15.93026,
+"lon": -48.67815
+},
+{
+"ibge": "5205901",
+"name": "Corumbaíba",
+"lat": -18.1695,
+"lon": -48.53307
+},
+{
+"ibge": "5206206",
+"name": "Cristalina",
+"lat": -16.69785,
+"lon": -47.51777
+},
+{
+"ibge": "5206305",
+"name": "Cristianópolis",
+"lat": -17.2129,
+"lon": -48.70718
+},
+{
+"ibge": "5206404",
+"name": "Crixás",
+"lat": -14.64003,
+"lon": -50.06519
+},
+{
+"ibge": "5206503",
+"name": "Cromínia",
+"lat": -17.24048,
+"lon": -49.35676
+},
+{
+"ibge": "5206602",
+"name": "Cumari",
+"lat": -18.32075,
+"lon": -48.13454
+},
+{
+"ibge": "5206701",
+"name": "Damianópolis",
+"lat": -14.55676,
+"lon": -46.19184
+},
+{
+"ibge": "5206800",
+"name": "Damolândia",
+"lat": -16.25558,
+"lon": -49.33394
+},
+{
+"ibge": "5206909",
+"name": "Davinópolis",
+"lat": -18.11774,
+"lon": -47.56606
+},
+{
+"ibge": "5207105",
+"name": "Diorama",
+"lat": -16.22363,
+"lon": -51.35051
+},
+{
+"ibge": "5207253",
+"name": "Doverlândia",
+"lat": -16.80485,
+"lon": -52.49324
+},
+{
+"ibge": "5207352",
+"name": "Edealina",
+"lat": -17.41957,
+"lon": -49.67804
+},
+{
+"ibge": "5207402",
+"name": "Edéia",
+"lat": -17.47718,
+"lon": -49.9639
+},
+{
+"ibge": "5207501",
+"name": "Estrela do Norte",
+"lat": -13.81419,
+"lon": -49.08621
+},
+{
+"ibge": "5207535",
+"name": "Faina",
+"lat": -15.4357,
+"lon": -50.37056
+},
+{
+"ibge": "5207600",
+"name": "Fazenda Nova",
+"lat": -16.1515,
+"lon": -50.8574
+},
+{
+"ibge": "5207808",
+"name": "Firminópolis",
+"lat": -16.64015,
+"lon": -50.31255
+},
+{
+"ibge": "5207907",
+"name": "Flores de Goiás",
+"lat": -14.65139,
+"lon": -46.90565
+},
+{
+"ibge": "5208004",
+"name": "Formosa",
+"lat": -15.30759,
+"lon": -47.24695
+},
+{
+"ibge": "5208103",
+"name": "Formoso",
+"lat": -13.72261,
+"lon": -48.86813
+},
+{
+"ibge": "5208152",
+"name": "Gameleira de Goiás",
+"lat": -16.40337,
+"lon": -48.67395
+},
+{
+"ibge": "5208301",
+"name": "Divinópolis de Goiás",
+"lat": -13.26429,
+"lon": -46.51927
+},
+{
+"ibge": "5208400",
+"name": "Goianápolis",
+"lat": -16.51493,
+"lon": -49.06598
+},
+{
+"ibge": "5208509",
+"name": "Goiandira",
+"lat": -18.1231,
+"lon": -48.13877
+},
+{
+"ibge": "5208608",
+"name": "Goianésia",
+"lat": -15.27509,
+"lon": -49.16642
+},
+{
+"ibge": "5208707",
+"name": "Goiânia",
+"lat": -16.64335,
+"lon": -49.27347
+},
+{
+"ibge": "5208806",
+"name": "Goianira",
+"lat": -16.50048,
+"lon": -49.42827
+},
+{
+"ibge": "5208905",
+"name": "Goiás",
+"lat": -15.8471,
+"lon": -50.24258
+},
+{
+"ibge": "5209101",
+"name": "Goiatuba",
+"lat": -17.99366,
+"lon": -49.65887
+},
+{
+"ibge": "5209150",
+"name": "Gouvelândia",
+"lat": -18.50921,
+"lon": -50.15575
+},
+{
+"ibge": "5209200",
+"name": "Guapó",
+"lat": -16.91134,
+"lon": -49.57176
+},
+{
+"ibge": "5209291",
+"name": "Guaraíta",
+"lat": -15.67218,
+"lon": -50.05008
+},
+{
+"ibge": "5209408",
+"name": "Guarani de Goiás",
+"lat": -13.8893,
+"lon": -46.43247
+},
+{
+"ibge": "5209457",
+"name": "Guarinos",
+"lat": -14.69936,
+"lon": -49.73084
+},
+{
+"ibge": "5209606",
+"name": "Heitoraí",
+"lat": -15.74378,
+"lon": -49.78412
+},
+{
+"ibge": "5209705",
+"name": "Hidrolândia",
+"lat": -17.01135,
+"lon": -49.26699
+},
+{
+"ibge": "5209804",
+"name": "Hidrolina",
+"lat": -14.73949,
+"lon": -49.36331
+},
+{
+"ibge": "5209903",
+"name": "Iaciara",
+"lat": -14.09041,
+"lon": -46.75511
+},
+{
+"ibge": "5209937",
+"name": "Inaciolândia",
+"lat": -18.50939,
+"lon": -49.91568
+},
+{
+"ibge": "5209952",
+"name": "Indiara",
+"lat": -17.18542,
+"lon": -49.9683
+},
+{
+"ibge": "5210000",
+"name": "Inhumas",
+"lat": -16.30775,
+"lon": -49.51588
+},
+{
+"ibge": "5210109",
+"name": "Ipameri",
+"lat": -17.50596,
+"lon": -48.05456
+},
+{
+"ibge": "5210158",
+"name": "Ipiranga de Goiás",
+"lat": -15.16888,
+"lon": -49.66959
+},
+{
+"ibge": "5210208",
+"name": "Iporá",
+"lat": -16.41655,
+"lon": -51.18097
+},
+{
+"ibge": "5210307",
+"name": "Israelândia",
+"lat": -16.35758,
+"lon": -50.88129
+},
+{
+"ibge": "5210406",
+"name": "Itaberaí",
+"lat": -16.08107,
+"lon": -49.82293
+},
+{
+"ibge": "5210562",
+"name": "Itaguari",
+"lat": -15.93789,
+"lon": -49.6243
+},
+{
+"ibge": "5210604",
+"name": "Itaguaru",
+"lat": -15.77341,
+"lon": -49.6122
+},
+{
+"ibge": "5210802",
+"name": "Itajá",
+"lat": -19.10104,
+"lon": -51.31975
+},
+{
+"ibge": "5210901",
+"name": "Itapaci",
+"lat": -14.94252,
+"lon": -49.64705
+},
+{
+"ibge": "5211008",
+"name": "Itapirapuã",
+"lat": -15.703,
+"lon": -50.77145
+},
+{
+"ibge": "5211206",
+"name": "Itapuranga",
+"lat": -15.54796,
+"lon": -49.94964
+},
+{
+"ibge": "5211305",
+"name": "Itarumã",
+"lat": -18.84417,
+"lon": -51.33062
+},
+{
+"ibge": "5211404",
+"name": "Itauçu",
+"lat": -16.1954,
+"lon": -49.60831
+},
+{
+"ibge": "5211503",
+"name": "Itumbiara",
+"lat": -18.35356,
+"lon": -49.41766
+},
+{
+"ibge": "5211602",
+"name": "Ivolândia",
+"lat": -16.67607,
+"lon": -50.92541
+},
+{
+"ibge": "5211701",
+"name": "Jandaia",
+"lat": -17.09209,
+"lon": -50.18229
+},
+{
+"ibge": "5211800",
+"name": "Jaraguá",
+"lat": -15.70239,
+"lon": -49.38585
+},
+{
+"ibge": "5211909",
+"name": "Jataí",
+"lat": -17.90957,
+"lon": -51.73208
+},
+{
+"ibge": "5212006",
+"name": "Jaupaci",
+"lat": -16.19031,
+"lon": -51.05913
+},
+{
+"ibge": "5212055",
+"name": "Jesúpolis",
+"lat": -15.96289,
+"lon": -49.41058
+},
+{
+"ibge": "5212105",
+"name": "Joviânia",
+"lat": -17.79505,
+"lon": -49.61856
+},
+{
+"ibge": "5212204",
+"name": "Jussara",
+"lat": -15.58268,
+"lon": -51.33017
+},
+{
+"ibge": "5212253",
+"name": "Lagoa Santa",
+"lat": -19.18271,
+"lon": -51.28379
+},
+{
+"ibge": "5212303",
+"name": "Leopoldo de Bulhões",
+"lat": -16.57041,
+"lon": -48.88794
+},
+{
+"ibge": "5212501",
+"name": "Luziânia",
+"lat": -16.48184,
+"lon": -47.99164
+},
+{
+"ibge": "5212600",
+"name": "Mairipotaba",
+"lat": -17.30034,
+"lon": -49.52681
+},
+{
+"ibge": "5212709",
+"name": "Mambaí",
+"lat": -14.4202,
+"lon": -46.06716
+},
+{
+"ibge": "5212808",
+"name": "Mara Rosa",
+"lat": -13.99716,
+"lon": -49.39405
+},
+{
+"ibge": "5212907",
+"name": "Marzagão",
+"lat": -17.98602,
+"lon": -48.68844
+},
+{
+"ibge": "5212956",
+"name": "Matrinchã",
+"lat": -15.37753,
+"lon": -50.77417
+},
+{
+"ibge": "5213004",
+"name": "Maurilândia",
+"lat": -18.03641,
+"lon": -50.36404
+},
+{
+"ibge": "5213053",
+"name": "Mimoso de Goiás",
+"lat": -15.01764,
+"lon": -48.30864
+},
+{
+"ibge": "5213087",
+"name": "Minaçu",
+"lat": -13.49912,
+"lon": -48.34858
+},
+{
+"ibge": "5213103",
+"name": "Mineiros",
+"lat": -17.59824,
+"lon": -52.76017
+},
+{
+"ibge": "5213400",
+"name": "Moiporá",
+"lat": -16.50768,
+"lon": -50.77251
+},
+{
+"ibge": "5213509",
+"name": "Monte Alegre de Goiás",
+"lat": -13.29486,
+"lon": -46.92396
+},
+{
+"ibge": "5213707",
+"name": "Montes Claros de Goiás",
+"lat": -15.91457,
+"lon": -51.58004
+},
+{
+"ibge": "5213756",
+"name": "Montividiu",
+"lat": -17.31788,
+"lon": -51.18983
+},
+{
+"ibge": "5213772",
+"name": "Montividiu do Norte",
+"lat": -13.14508,
+"lon": -48.7315
+},
+{
+"ibge": "5213806",
+"name": "Morrinhos",
+"lat": -17.7747,
+"lon": -49.1284
+},
+{
+"ibge": "5213855",
+"name": "Morro Agudo de Goiás",
+"lat": -15.31114,
+"lon": -50.0116
+},
+{
+"ibge": "5213905",
+"name": "Mossâmedes",
+"lat": -16.16242,
+"lon": -50.1586
+},
+{
+"ibge": "5214002",
+"name": "Mozarlândia",
+"lat": -14.84289,
+"lon": -50.58727
+},
+{
+"ibge": "5214051",
+"name": "Mundo Novo",
+"lat": -13.79742,
+"lon": -50.20348
+},
+{
+"ibge": "5214101",
+"name": "Mutunópolis",
+"lat": -13.71912,
+"lon": -49.30356
+},
+{
+"ibge": "5214408",
+"name": "Nazário",
+"lat": -16.5834,
+"lon": -49.84899
+},
+{
+"ibge": "5214507",
+"name": "Nerópolis",
+"lat": -16.42632,
+"lon": -49.18491
+},
+{
+"ibge": "5214606",
+"name": "Niquelândia",
+"lat": -14.49907,
+"lon": -48.40137
+},
+{
+"ibge": "5214705",
+"name": "Nova América",
+"lat": -15.04543,
+"lon": -49.93412
+},
+{
+"ibge": "5214804",
+"name": "Nova Aurora",
+"lat": -18.10054,
+"lon": -48.29649
+},
+{
+"ibge": "5214838",
+"name": "Nova Crixás",
+"lat": -14.1336,
+"lon": -50.56165
+},
+{
+"ibge": "5214861",
+"name": "Nova Glória",
+"lat": -15.07734,
+"lon": -49.50718
+},
+{
+"ibge": "5214879",
+"name": "Nova Iguaçu de Goiás",
+"lat": -14.31203,
+"lon": -49.28847
+},
+{
+"ibge": "5214903",
+"name": "Nova Roma",
+"lat": -13.80042,
+"lon": -47.01041
+},
+{
+"ibge": "5215009",
+"name": "Nova Veneza",
+"lat": -16.35829,
+"lon": -49.30642
+},
+{
+"ibge": "5215207",
+"name": "Novo Brasil",
+"lat": -16.05476,
+"lon": -50.64623
+},
+{
+"ibge": "5215231",
+"name": "Novo Gama",
+"lat": -16.12487,
+"lon": -48.07442
+},
+{
+"ibge": "5215256",
+"name": "Novo Planalto",
+"lat": -13.25077,
+"lon": -49.72696
+},
+{
+"ibge": "5215306",
+"name": "Orizona",
+"lat": -17.00766,
+"lon": -48.19486
+},
+{
+"ibge": "5215405",
+"name": "Ouro Verde de Goiás",
+"lat": -16.25412,
+"lon": -49.21932
+},
+{
+"ibge": "5215504",
+"name": "Ouvidor",
+"lat": -18.2182,
+"lon": -47.74788
+},
+{
+"ibge": "5215603",
+"name": "Padre Bernardo",
+"lat": -15.36139,
+"lon": -48.30435
+},
+{
+"ibge": "5215652",
+"name": "Palestina de Goiás",
+"lat": -16.70467,
+"lon": -51.44202
+},
+{
+"ibge": "5215702",
+"name": "Palmeiras de Goiás",
+"lat": -16.80911,
+"lon": -49.94482
+},
+{
+"ibge": "5215801",
+"name": "Palmelo",
+"lat": -17.3065,
+"lon": -48.39701
+},
+{
+"ibge": "5215900",
+"name": "Palminópolis",
+"lat": -16.82041,
+"lon": -50.19415
+},
+{
+"ibge": "5216007",
+"name": "Panamá",
+"lat": -18.2044,
+"lon": -49.40362
+},
+{
+"ibge": "5216304",
+"name": "Paranaiguara",
+"lat": -18.80843,
+"lon": -50.62412
+},
+{
+"ibge": "5216403",
+"name": "Paraúna",
+"lat": -17.0471,
+"lon": -50.63797
+},
+{
+"ibge": "5216452",
+"name": "Perolândia",
+"lat": -17.49414,
+"lon": -52.2251
+},
+{
+"ibge": "5216809",
+"name": "Petrolina de Goiás",
+"lat": -16.11169,
+"lon": -49.3159
+},
+{
+"ibge": "5216908",
+"name": "Pilar de Goiás",
+"lat": -14.587,
+"lon": -49.52182
+},
+{
+"ibge": "5217104",
+"name": "Piracanjuba",
+"lat": -17.33222,
+"lon": -48.99299
+},
+{
+"ibge": "5217203",
+"name": "Piranhas",
+"lat": -16.41395,
+"lon": -51.84208
+},
+{
+"ibge": "5217302",
+"name": "Pirenópolis",
+"lat": -15.81031,
+"lon": -49.0111
+},
+{
+"ibge": "5217401",
+"name": "Pires do Rio",
+"lat": -17.27133,
+"lon": -48.28139
+},
+{
+"ibge": "5217609",
+"name": "Planaltina",
+"lat": -15.28469,
+"lon": -47.75014
+},
+{
+"ibge": "5217708",
+"name": "Pontalina",
+"lat": -17.53078,
+"lon": -49.53786
+},
+{
+"ibge": "5218003",
+"name": "Porangatu",
+"lat": -13.29206,
+"lon": -49.23045
+},
+{
+"ibge": "5218052",
+"name": "Porteirão",
+"lat": -17.90152,
+"lon": -50.14792
+},
+{
+"ibge": "5218102",
+"name": "Portelândia",
+"lat": -17.35142,
+"lon": -52.70474
+},
+{
+"ibge": "5218300",
+"name": "Posse",
+"lat": -14.2298,
+"lon": -46.43563
+},
+{
+"ibge": "5218391",
+"name": "Professor Jamil",
+"lat": -17.27063,
+"lon": -49.24486
+},
+{
+"ibge": "5218508",
+"name": "Quirinópolis",
+"lat": -18.43718,
+"lon": -50.52906
+},
+{
+"ibge": "5218607",
+"name": "Rialma",
+"lat": -15.34051,
+"lon": -49.53174
+},
+{
+"ibge": "5218706",
+"name": "Rianápolis",
+"lat": -15.47271,
+"lon": -49.44132
+},
+{
+"ibge": "5218789",
+"name": "Rio Quente",
+"lat": -17.83161,
+"lon": -48.78188
+},
+{
+"ibge": "5218805",
+"name": "Rio Verde",
+"lat": -17.73917,
+"lon": -51.0385
+},
+{
+"ibge": "5218904",
+"name": "Rubiataba",
+"lat": -15.18061,
+"lon": -49.87649
+},
+{
+"ibge": "5219001",
+"name": "Sanclerlândia",
+"lat": -16.28497,
+"lon": -50.37519
+},
+{
+"ibge": "5219100",
+"name": "Santa Bárbara de Goiás",
+"lat": -16.59688,
+"lon": -49.67844
+},
+{
+"ibge": "5219209",
+"name": "Santa Cruz de Goiás",
+"lat": -17.35997,
+"lon": -48.59358
+},
+{
+"ibge": "5219258",
+"name": "Santa Fé de Goiás",
+"lat": -15.66714,
+"lon": -51.17155
+},
+{
+"ibge": "5219308",
+"name": "Santa Helena de Goiás",
+"lat": -17.80197,
+"lon": -50.57903
+},
+{
+"ibge": "5219357",
+"name": "Santa Isabel",
+"lat": -15.25175,
+"lon": -49.3888
+},
+{
+"ibge": "5219407",
+"name": "Santa Rita do Araguaia",
+"lat": -17.24416,
+"lon": -53.06873
+},
+{
+"ibge": "5219456",
+"name": "Santa Rita do Novo Destino",
+"lat": -14.87641,
+"lon": -49.0552
+},
+{
+"ibge": "5219506",
+"name": "Santa Rosa de Goiás",
+"lat": -16.06144,
+"lon": -49.48137
+},
+{
+"ibge": "5219605",
+"name": "Santa Tereza de Goiás",
+"lat": -13.57199,
+"lon": -48.98166
+},
+{
+"ibge": "5219704",
+"name": "Santa Terezinha de Goiás",
+"lat": -14.32171,
+"lon": -49.67286
+},
+{
+"ibge": "5219712",
+"name": "Santo Antônio da Barra",
+"lat": -17.52538,
+"lon": -50.63068
+},
+{
+"ibge": "5219738",
+"name": "Santo Antônio de Goiás",
+"lat": -16.47647,
+"lon": -49.29296
+},
+{
+"ibge": "5219753",
+"name": "Santo Antônio do Descoberto",
+"lat": -16.08601,
+"lon": -48.28211
+},
+{
+"ibge": "5219803",
+"name": "São Domingos",
+"lat": -13.53381,
+"lon": -46.48343
+},
+{
+"ibge": "5219902",
+"name": "São Francisco de Goiás",
+"lat": -15.95129,
+"lon": -49.25473
+},
+{
+"ibge": "5220009",
+"name": "São João d'Aliança",
+"lat": -14.48592,
+"lon": -47.42277
+},
+{
+"ibge": "5220058",
+"name": "São João da Paraúna",
+"lat": -16.81862,
+"lon": -50.37311
+},
+{
+"ibge": "5220108",
+"name": "São Luís de Montes Belos",
+"lat": -16.45549,
+"lon": -50.37572
+},
+{
+"ibge": "5220157",
+"name": "São Luiz do Norte",
+"lat": -14.91608,
+"lon": -49.27521
+},
+{
+"ibge": "5220207",
+"name": "São Miguel do Araguaia",
+"lat": -13.14517,
+"lon": -50.24941
+},
+{
+"ibge": "5220264",
+"name": "São Miguel do Passa Quatro",
+"lat": -16.98963,
+"lon": -48.6678
+},
+{
+"ibge": "5220280",
+"name": "São Patrício",
+"lat": -15.36611,
+"lon": -49.82707
+},
+{
+"ibge": "5220405",
+"name": "São Simão",
+"lat": -19.0106,
+"lon": -50.59056
+},
+{
+"ibge": "5220454",
+"name": "Senador Canedo",
+"lat": -16.70442,
+"lon": -49.10721
+},
+{
+"ibge": "5220504",
+"name": "Serranópolis",
+"lat": -18.22467,
+"lon": -52.21217
+},
+{
+"ibge": "5220603",
+"name": "Silvânia",
+"lat": -16.60718,
+"lon": -48.55734
+},
+{
+"ibge": "5220686",
+"name": "Simolândia",
+"lat": -14.4327,
+"lon": -46.58258
+},
+{
+"ibge": "5220702",
+"name": "Sítio d'Abadia",
+"lat": -14.73582,
+"lon": -46.2394
+},
+{
+"ibge": "5221007",
+"name": "Taquaral de Goiás",
+"lat": -16.04542,
+"lon": -49.59378
+},
+{
+"ibge": "5221080",
+"name": "Teresina de Goiás",
+"lat": -13.68013,
+"lon": -47.23752
+},
+{
+"ibge": "5221197",
+"name": "Terezópolis de Goiás",
+"lat": -16.44271,
+"lon": -49.07349
+},
+{
+"ibge": "5221304",
+"name": "Três Ranchos",
+"lat": -18.34348,
+"lon": -47.78122
+},
+{
+"ibge": "5221403",
+"name": "Trindade",
+"lat": -16.64005,
+"lon": -49.54478
+},
+{
+"ibge": "5221452",
+"name": "Trombas",
+"lat": -13.42042,
+"lon": -48.75378
+},
+{
+"ibge": "5221502",
+"name": "Turvânia",
+"lat": -16.57729,
+"lon": -50.13235
+},
+{
+"ibge": "5221551",
+"name": "Turvelândia",
+"lat": -17.75442,
+"lon": -50.3129
+},
+{
+"ibge": "5221577",
+"name": "Uirapuru",
+"lat": -14.14927,
+"lon": -49.96634
+},
+{
+"ibge": "5221601",
+"name": "Uruaçu",
+"lat": -14.41843,
+"lon": -49.08929
+},
+{
+"ibge": "5221700",
+"name": "Uruana",
+"lat": -15.57792,
+"lon": -49.64197
+},
+{
+"ibge": "5221809",
+"name": "Urutaí",
+"lat": -17.43519,
+"lon": -48.19627
+},
+{
+"ibge": "5221858",
+"name": "Valparaíso de Goiás",
+"lat": -16.08457,
+"lon": -47.98831
+},
+{
+"ibge": "5221908",
+"name": "Varjão",
+"lat": -17.07811,
+"lon": -49.61078
+},
+{
+"ibge": "5222005",
+"name": "Vianópolis",
+"lat": -16.81299,
+"lon": -48.44077
+},
+{
+"ibge": "5222054",
+"name": "Vicentinópolis",
+"lat": -17.72366,
+"lon": -49.87285
+},
+{
+"ibge": "5222203",
+"name": "Vila Boa",
+"lat": -14.99317,
+"lon": -47.06232
+},
+{
+"ibge": "5222302",
+"name": "Vila Propício",
+"lat": -15.27026,
+"lon": -48.81404
+}
+]

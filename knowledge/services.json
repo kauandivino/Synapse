@@ -1,0 +1,887 @@
+{
+  "catalog_version": "0.3.0",
+  "municipality_scope": "Goiânia-GO",
+  "curation_policy": "Somente fontes oficiais consultadas em 2026-12-03. Serviço com dados conflitantes entre páginas oficiais fica 'pendente' e não é exibido (SHIELD INV-06). Endereços de abrigos sigilosos nunca entram no catálogo. Disponibilidade em tempo real é sempre 'desconhecida'. Antes de qualquer uso real, confirmar cada contato por telefone (papel B).",
+  "services": [
+    {
+      "service_id": "svc_190",
+      "name": "Polícia Militar — 190",
+      "type": "policia_emergencia",
+      "scope": "nacional",
+      "municipality": null,
+      "capabilities": [
+        "emergencia"
+      ],
+      "channels": [
+        "telefone"
+      ],
+      "contact": {
+        "phone": "190",
+        "whatsapp": null,
+        "address": null,
+        "website": null
+      },
+      "hours": "24 horas",
+      "is_24h": true,
+      "accessibility": [
+        "remoto"
+      ],
+      "access_cost": 1,
+      "source_ids": [
+        "S-PROTEGE"
+      ],
+      "source_url": null,
+      "verified_at": "2026-12-03",
+      "verification_status": "verificado",
+      "verification_note": "Documento oficial do desafio: 'em situação de emergência, deve ser acionada a Polícia Militar pelo 190'.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": null,
+      "schedule_confidence": "publicado"
+    },
+    {
+      "service_id": "svc_180",
+      "name": "Ligue 180 — Central de Atendimento à Mulher",
+      "type": "central_nacional",
+      "scope": "nacional",
+      "municipality": null,
+      "capabilities": [
+        "orientacao"
+      ],
+      "channels": [
+        "telefone",
+        "whatsapp"
+      ],
+      "contact": {
+        "phone": "180",
+        "whatsapp": "(61) 9610-0180",
+        "address": null,
+        "website": "https://www.gov.br/mulheres/pt-br/ligue180"
+      },
+      "hours": "24 horas por dia, todos os dias",
+      "is_24h": true,
+      "accessibility": [
+        "remoto"
+      ],
+      "access_cost": 1,
+      "source_ids": [
+        "S-PROTEGE",
+        "S-LIGUE180"
+      ],
+      "source_url": "https://www.gov.br/mulheres/pt-br/ligue180",
+      "verified_at": "2026-12-03",
+      "verification_status": "verificado",
+      "verification_note": "gov.br/mulheres: 'A ligação é gratuita e o serviço funciona 24 horas por dia, todos os dias da semana. [...] chat no Whatsapp (61) 9610-0180'. Um guia em PDF do ministério grafa +55 (61) 99610-0180; prevalece a página oficial.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": null,
+      "schedule_confidence": "publicado"
+    },
+    {
+      "service_id": "svc_192",
+      "name": "SAMU — 192",
+      "type": "urgencia_saude",
+      "scope": "nacional",
+      "municipality": null,
+      "capabilities": [
+        "saude"
+      ],
+      "channels": [
+        "telefone"
+      ],
+      "contact": {
+        "phone": "192",
+        "whatsapp": null,
+        "address": null,
+        "website": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192"
+      },
+      "hours": "24 horas por dia, 7 dias por semana",
+      "is_24h": true,
+      "accessibility": [
+        "remoto"
+      ],
+      "access_cost": 1,
+      "source_ids": [
+        "S-SAMU"
+      ],
+      "source_url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192",
+      "verified_at": "2026-12-03",
+      "verification_status": "verificado",
+      "verification_note": "gov.br/saude: 'O serviço é gratuito, acessado pelo número 192, funciona 24 horas por dia e 07 dias por semana'.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": null,
+      "schedule_confidence": "publicado"
+    },
+    {
+      "service_id": "svc_deaem_centro",
+      "name": "Delegacia Estadual de Atendimento Especializado à Mulher (Deaem) — plantão 24h",
+      "type": "deam",
+      "scope": "estadual",
+      "municipality": "Goiânia",
+      "capabilities": [
+        "medida_protetiva"
+      ],
+      "channels": [
+        "presencial"
+      ],
+      "contact": {
+        "phone": "(62) 3201-2802",
+        "whatsapp": null,
+        "address": "Rua 24, nº 203, Qd. 49, Lt. 27, Centro, Goiânia-GO",
+        "website": "https://goias.gov.br/policiacivil/delegacias-especializadas/"
+      },
+      "hours": "Plantão 24 horas",
+      "is_24h": true,
+      "accessibility": [],
+      "access_cost": 1.5,
+      "source_ids": [],
+      "source_url": "https://goias.gov.br/policiacivil/delegacias-especializadas/",
+      "verified_at": "2026-12-03",
+      "verification_status": "verificado",
+      "verification_note": "PCGO: 'ATENDIMENTO DE PLANTÃO 24H: Rua 24, nº 203, Qd. 49, Lt. 27, Centro [...] Fones: 3201-2802 (sede/plantão)'. Divergência: outra página da PCGO indica 3201-2801 como plantão; a lista telefônica de 2026 indica 3201-2802 como plantão noturno/fim de semana. Confirmar por telefone antes de uso real.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": null,
+      "schedule_confidence": "publicado"
+    },
+    {
+      "service_id": "svc_deaem_noroeste",
+      "name": "Deaem — atendimento à mulher na Região Noroeste",
+      "type": "deam",
+      "scope": "estadual",
+      "municipality": "Goiânia",
+      "capabilities": [
+        "medida_protetiva"
+      ],
+      "channels": [
+        "presencial"
+      ],
+      "contact": {
+        "phone": "(62) 3201-6344",
+        "whatsapp": null,
+        "address": "Av. do Povo, Jardim Curitiba II, Goiânia-GO",
+        "website": "https://goias.gov.br/policiacivil/delegacias-especializadas/"
+      },
+      "hours": "Segunda a sexta, 8h às 12h e 14h às 18h",
+      "is_24h": false,
+      "accessibility": [],
+      "access_cost": 2.5,
+      "source_ids": [],
+      "source_url": "https://goias.gov.br/policiacivil/delegacias-especializadas/",
+      "verified_at": "2026-12-03",
+      "verification_status": "verificado",
+      "verification_note": "PCGO lista 3201-6344 / 3201-6332 / 3201-6331. Quadra e lote divergem entre página e lista telefônica; exibido apenas o logradouro comum. Horário é a regra geral da página.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "open": "08:00",
+          "close": "12:00"
+        },
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "open": "14:00",
+          "close": "18:00"
+        }
+      ],
+      "schedule_confidence": "publicado"
+    },
+    {
+      "service_id": "svc_crei",
+      "name": "Centro de Referência Estadual da Igualdade (Crei)",
+      "type": "centro_referencia",
+      "scope": "estadual",
+      "municipality": "Goiânia",
+      "capabilities": [
+        "rede_especializada",
+        "orientacao_juridica",
+        "apoio_social"
+      ],
+      "channels": [
+        "presencial",
+        "telefone",
+        "whatsapp"
+      ],
+      "contact": {
+        "phone": "(62) 3201-7489",
+        "whatsapp": "(62) 98270-0214",
+        "address": "Praça Dr. Pedro Ludovico Teixeira, nº 332, Bloco B, térreo, Setor Central, Goiânia-GO",
+        "website": "https://goias.gov.br/social/centro-de-referencia-estadual-da-igualdade-crei/"
+      },
+      "hours": "8h às 17h",
+      "is_24h": false,
+      "accessibility": [],
+      "access_cost": 2,
+      "source_ids": [],
+      "source_url": "https://goias.gov.br/social/centro-de-referencia-estadual-da-igualdade-crei/",
+      "verified_at": "2026-12-03",
+      "verification_status": "verificado",
+      "verification_note": "Seds-GO: atendimento psicológico, social e orientação jurídica a mulheres em situação de violência, com ou sem boletim de ocorrência. Dias da semana não informados.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "open": "08:00",
+          "close": "17:00"
+        }
+      ],
+      "schedule_confidence": "parcial"
+    },
+    {
+      "service_id": "svc_defensoria_nudem",
+      "name": "Defensoria Pública de Goiás — Núcleo da Mulher (Nudem)",
+      "type": "defensoria",
+      "scope": "estadual",
+      "municipality": "Goiânia",
+      "capabilities": [
+        "orientacao_juridica",
+        "medida_protetiva"
+      ],
+      "channels": [
+        "presencial"
+      ],
+      "contact": {
+        "phone": "(62) 3157-1039",
+        "whatsapp": null,
+        "address": "Av. Cora Coralina, Setor Sul, Goiânia-GO (Unidade Sul)",
+        "website": "https://www2.defensoria.go.def.br/unidades-de-atendimento"
+      },
+      "hours": "Segunda a sexta, 8h às 18h",
+      "is_24h": false,
+      "accessibility": [],
+      "access_cost": 2,
+      "source_ids": [],
+      "source_url": "https://www2.defensoria.go.def.br/unidades-de-atendimento",
+      "verified_at": "2026-12-03",
+      "verification_status": "verificado",
+      "verification_note": "DPE-GO: Unidade Sul, Nudem (62) 3157-1039; Central de Informações (62) 3602-1224. Assistência jurídica gratuita para quem não pode pagar advogado. Endereço sem número na página.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "open": "08:00",
+          "close": "18:00"
+        }
+      ],
+      "schedule_confidence": "publicado"
+    },
+    {
+      "service_id": "svc_defensoria_plantao",
+      "name": "Defensoria Pública de Goiás — Plantão (noites, fins de semana e feriados)",
+      "type": "defensoria",
+      "scope": "estadual",
+      "municipality": "Goiânia",
+      "capabilities": [
+        "medida_protetiva",
+        "orientacao_juridica"
+      ],
+      "channels": [
+        "telefone"
+      ],
+      "contact": {
+        "phone": "(62) 3157-1130",
+        "whatsapp": null,
+        "address": null,
+        "website": "https://www2.defensoria.go.def.br/plantao"
+      },
+      "hours": "18h às 8h em dias úteis; 24 horas em fins de semana, feriados e recessos",
+      "is_24h": false,
+      "accessibility": [
+        "remoto"
+      ],
+      "access_cost": 1.5,
+      "source_ids": [],
+      "source_url": "https://www2.defensoria.go.def.br/plantao",
+      "verified_at": "2026-12-03",
+      "verification_status": "verificado",
+      "verification_note": "DPE-GO: 'O atendimento é realizado prioritariamente por meio do telefone (62) 3157-1130'. Inclui pedidos de medida protetiva de urgência (Goiânia e Aparecida de Goiânia).",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "open": "18:00",
+          "close": "08:00"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "open": "00:00",
+          "close": "24:00"
+        },
+        {
+          "days": [
+            0
+          ],
+          "open": "00:00",
+          "close": "08:00"
+        }
+      ],
+      "schedule_confidence": "publicado"
+    },
+    {
+      "service_id": "svc_mpgo_vd",
+      "name": "Ministério Público de Goiás — Promotorias de Violência Doméstica de Goiânia",
+      "type": "ministerio_publico",
+      "scope": "estadual",
+      "municipality": "Goiânia",
+      "capabilities": [
+        "medida_protetiva"
+      ],
+      "channels": [
+        "presencial"
+      ],
+      "contact": {
+        "phone": "(62) 3243-8000",
+        "whatsapp": null,
+        "address": "Rua 23, esquina com a Av. Fued José Sebba, Qd. A06, Lts. 15/24, Jardim Goiás, Goiânia-GO",
+        "website": "https://www.mpgo.mp.br/"
+      },
+      "hours": "Segunda a sexta, 12h às 18h",
+      "is_24h": false,
+      "accessibility": [],
+      "access_cost": 3,
+      "source_ids": [],
+      "source_url": "https://www.mpgo.mp.br/portal/arquivos/2024/09/25/14_38_13_51_Lista_das_Promotorias_de_Justi_a_Minist_rio_P_blico_de_Goi_s.html_25_9_2024.html",
+      "verified_at": "2026-12-03",
+      "verification_status": "verificado",
+      "verification_note": "Lista oficial de promotorias (arquivo de 25/09/2024, ainda vinculado no portal). Horário geral de atendimento do MPGO.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "open": "12:00",
+          "close": "18:00"
+        }
+      ],
+      "schedule_confidence": "publicado"
+    },
+    {
+      "service_id": "svc_mpgo_ouvidoria",
+      "name": "MPGO — Ouvidoria das Mulheres",
+      "type": "ministerio_publico",
+      "scope": "estadual",
+      "municipality": "Goiânia",
+      "capabilities": [
+        "orientacao"
+      ],
+      "channels": [
+        "presencial",
+        "telefone"
+      ],
+      "contact": {
+        "phone": "(62) 3243-8035",
+        "whatsapp": null,
+        "address": "Rua 23, esq. Av. Fued José Sebba, Qd. A06, Lts. 15/24, Sala 135, Jardim Goiás, Goiânia-GO",
+        "website": "https://www.mpgo.mp.br/portal/pagina/ouvidoria"
+      },
+      "hours": "12h às 18h",
+      "is_24h": false,
+      "accessibility": [],
+      "access_cost": 2.5,
+      "source_ids": [],
+      "source_url": "https://www.mpgo.mp.br/portal/pagina/ouvidoria",
+      "verified_at": "2026-12-03",
+      "verification_status": "verificado",
+      "verification_note": "Página da Ouvidoria do MPGO (atualizada em 26/06/2026). A própria página orienta ligar 190 em urgência.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "open": "12:00",
+          "close": "18:00"
+        }
+      ],
+      "schedule_confidence": "parcial"
+    },
+    {
+      "service_id": "svc_hemu_aavvs",
+      "name": "Hospital Estadual da Mulher (Hemu) — atendimento a vítimas de violência sexual",
+      "type": "saude_violencia_sexual",
+      "scope": "estadual",
+      "municipality": "Goiânia",
+      "capabilities": [
+        "saude_violencia_sexual"
+      ],
+      "channels": [
+        "presencial"
+      ],
+      "contact": {
+        "phone": "(62) 3956-2901",
+        "whatsapp": null,
+        "address": "R. R-7, s/n, Setor Oeste, Goiânia-GO",
+        "website": "https://goias.gov.br/saude/hemu/"
+      },
+      "hours": null,
+      "is_24h": false,
+      "accessibility": [],
+      "access_cost": 2,
+      "source_ids": [
+        "S-LEI-12845"
+      ],
+      "source_url": "https://goias.gov.br/saude/hemu/",
+      "verified_at": "2026-12-03",
+      "verification_status": "verificado",
+      "verification_note": "SES-GO: atendimento integral (anticoncepção de emergência, profilaxias, apoio psicológico, orientações legais), por demanda espontânea ou encaminhamento. Telefone é da recepção; horário do ambulatório não publicado.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": null,
+      "schedule_confidence": "desconhecido"
+    },
+    {
+      "service_id": "svc_gcm_153",
+      "name": "Patrulha Mulher + Segura — Guarda Civil Metropolitana (153)",
+      "type": "patrulha_municipal",
+      "scope": "municipal",
+      "municipality": "Goiânia",
+      "capabilities": [
+        "fiscalizacao_mpu"
+      ],
+      "channels": [
+        "telefone"
+      ],
+      "contact": {
+        "phone": "153",
+        "whatsapp": null,
+        "address": null,
+        "website": null
+      },
+      "hours": null,
+      "is_24h": false,
+      "accessibility": [
+        "remoto"
+      ],
+      "access_cost": 1,
+      "source_ids": [],
+      "source_url": "https://www.goiania.go.gov.br/agora/acompanhamento-da-patrulha-mulher-segura-auxilia-mulheres-apos-denuncias-de-violencia",
+      "verified_at": "2026-12-03",
+      "verification_status": "verificado",
+      "verification_note": "Prefeitura de Goiânia: '153 – Patrulha Mulher Mais Segura da GCM'. Acompanha mulheres com medida protetiva. Horário do 153 não informado.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": null,
+      "schedule_confidence": "desconhecido"
+    },
+    {
+      "service_id": "svc_pm_batalhao_maria_da_penha",
+      "name": "Batalhão Maria da Penha — PM-GO (linha direta)",
+      "type": "patrulha_maria_penha",
+      "scope": "estadual",
+      "municipality": "Goiânia",
+      "capabilities": [
+        "fiscalizacao_mpu"
+      ],
+      "channels": [
+        "telefone"
+      ],
+      "contact": {
+        "phone": "(62) 99930-9778",
+        "whatsapp": null,
+        "address": null,
+        "website": null
+      },
+      "hours": null,
+      "is_24h": false,
+      "accessibility": [
+        "remoto"
+      ],
+      "access_cost": 1,
+      "source_ids": [],
+      "source_url": "https://goias.gov.br/seguranca/policia-militar-prende-filho-por-violencia-domestica-contra-a-propria-mae/",
+      "verified_at": null,
+      "verification_status": "pendente",
+      "verification_note": "Número citado apenas em notícia da SSP-GO (2024); a estrutura mudou para 'Comando Maria da Penha' em nov/2026. Confirmar antes de exibir.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": null,
+      "schedule_confidence": "desconhecido"
+    },
+    {
+      "service_id": "svc_creas",
+      "name": "CREAS — Prefeitura de Goiânia (5 unidades regionais)",
+      "type": "creas",
+      "scope": "municipal",
+      "municipality": "Goiânia",
+      "capabilities": [
+        "apoio_social",
+        "protecao_filhos"
+      ],
+      "channels": [
+        "presencial",
+        "telefone"
+      ],
+      "contact": {
+        "phone": null,
+        "whatsapp": null,
+        "address": null,
+        "website": "https://www.goiania.go.gov.br/sing_servicos/servico-de-protecao-e-atendimento-especializado-a-familias-e-individuos/"
+      },
+      "hours": null,
+      "is_24h": false,
+      "accessibility": [],
+      "access_cost": 2,
+      "source_ids": [],
+      "source_url": "https://www.goiania.go.gov.br/agora/semasdh-mantem-cinco-creas-em-goiania-para-atender-familias-e-individuos-em-situacao-de-violacao-de-direitos",
+      "verified_at": null,
+      "verification_status": "pendente",
+      "verification_note": "Duas páginas oficiais da prefeitura trazem telefones e endereços diferentes para as unidades. Confirmar por região antes de exibir.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": null,
+      "schedule_confidence": "desconhecido"
+    },
+    {
+      "service_id": "svc_cora_coralina",
+      "name": "Centro de Referência da Mulher Cora Coralina — Prefeitura de Goiânia",
+      "type": "centro_referencia",
+      "scope": "municipal",
+      "municipality": "Goiânia",
+      "capabilities": [
+        "rede_especializada",
+        "orientacao_juridica",
+        "apoio_social"
+      ],
+      "channels": [
+        "presencial",
+        "telefone"
+      ],
+      "contact": {
+        "phone": "(62) 3524-1309",
+        "whatsapp": null,
+        "address": null,
+        "website": "https://www.goiania.go.gov.br/sing_servicos/centro-de-referencia-a-mulher-cora-coralina/"
+      },
+      "hours": "Segunda a sexta, 8h às 17h",
+      "is_24h": false,
+      "accessibility": [],
+      "access_cost": 2,
+      "source_ids": [],
+      "source_url": "https://www.goiania.go.gov.br/sing_servicos/centro-de-referencia-a-mulher-cora-coralina/",
+      "verified_at": null,
+      "verification_status": "pendente",
+      "verification_note": "Três endereços diferentes em páginas oficiais e ausência na lista da rede municipal de maio/2026. Confirmar funcionamento antes de exibir.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": null,
+      "schedule_confidence": "desconhecido"
+    },
+    {
+      "service_id": "svc_cvv_188",
+      "name": "CVV — Centro de Valorização da Vida (188)",
+      "type": "apoio_emocional",
+      "scope": "nacional",
+      "municipality": null,
+      "capabilities": [
+        "apoio_emocional"
+      ],
+      "channels": [
+        "telefone",
+        "online"
+      ],
+      "contact": {
+        "phone": "188",
+        "whatsapp": null,
+        "address": null,
+        "website": "https://cvv.org.br/"
+      },
+      "hours": "24 horas por dia",
+      "is_24h": true,
+      "accessibility": [
+        "remoto"
+      ],
+      "access_cost": 1,
+      "source_ids": [
+        "S-CVV"
+      ],
+      "source_url": "https://cvv.org.br/",
+      "verified_at": "2026-12-03",
+      "verification_status": "verificado",
+      "verification_note": "Página oficial: 'Converse gratuitamente com um dos nossos voluntários, em todo o Brasil, 24 horas por dia' (Ligue 188). Apoio emocional e prevenção do suicídio.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": null,
+      "schedule_confidence": "publicado"
+    },
+    {
+      "service_id": "svc_180_libras",
+      "name": "Ligue 180 em Libras (videochamada para mulheres surdas)",
+      "type": "central_nacional_libras",
+      "scope": "nacional",
+      "municipality": null,
+      "capabilities": [
+        "orientacao"
+      ],
+      "channels": [
+        "online"
+      ],
+      "contact": {
+        "phone": null,
+        "whatsapp": null,
+        "address": null,
+        "website": "https://www.gov.br/mulheres/pt-br/ligue180/libras"
+      },
+      "hours": null,
+      "is_24h": false,
+      "accessibility": [
+        "libras",
+        "remoto"
+      ],
+      "access_cost": 1,
+      "source_ids": [
+        "S-LIGUE180"
+      ],
+      "source_url": "https://www.gov.br/mulheres/pt-br/ligue180/libras",
+      "verified_at": "2026-12-03",
+      "verification_status": "verificado",
+      "verification_note": "Página oficial: 'Este canal é EXCLUSIVO para pessoas surdas ou com deficiência auditiva usuárias da Língua Brasileira de Sinais - LIBRAS.' Horário não informado.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": null,
+      "schedule_confidence": "desconhecido"
+    },
+    {
+      "service_id": "svc_disque_100",
+      "name": "Disque 100 — Direitos Humanos",
+      "type": "direitos_humanos",
+      "scope": "nacional",
+      "municipality": null,
+      "capabilities": [
+        "protecao_filhos",
+        "protecao_pessoa_idosa",
+        "protecao_crianca_adolescente"
+      ],
+      "channels": [
+        "telefone",
+        "whatsapp",
+        "online"
+      ],
+      "contact": {
+        "phone": "100",
+        "whatsapp": "(61) 99611-0100",
+        "address": null,
+        "website": "https://www.gov.br/mdh/pt-br/ondh"
+      },
+      "hours": "24 horas por dia, todos os dias",
+      "is_24h": true,
+      "accessibility": [
+        "remoto",
+        "libras"
+      ],
+      "access_cost": 1,
+      "source_ids": [
+        "S-DISQUE100"
+      ],
+      "source_url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/defeso-eleitoral/julho/saiba-quando-e-como-acionar-o-disque-100",
+      "verified_at": "2026-12-04",
+      "verification_status": "verificado",
+      "verification_note": "Página do MDHC (21/07/2026): 'atendimento gratuito, 24 horas por dia, todos os dias da semana. WhatsApp: (61) 99611-0100'. Uma página de 2021 ainda traz outro WhatsApp; prevalece a de 2026.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": null,
+      "schedule_confidence": "publicado"
+    },
+    {
+      "service_id": "svc_deai_goiania",
+      "name": "DEAI — Delegacia Especializada no Atendimento ao Idoso (Goiânia)",
+      "type": "delegacia_idoso",
+      "scope": "estadual",
+      "municipality": "Goiânia",
+      "capabilities": [
+        "protecao_pessoa_idosa"
+      ],
+      "channels": [
+        "presencial",
+        "telefone"
+      ],
+      "contact": {
+        "phone": "(62) 3201-1501",
+        "whatsapp": null,
+        "address": "Rua 227, Qd. 67, Lt. 17, Setor Leste Universitário, Goiânia-GO, CEP 74605-080",
+        "website": "https://goias.gov.br/policiacivil/delegacias-especializadas"
+      },
+      "hours": "Segunda a sexta, das 8h às 12h e das 14h às 18h",
+      "is_24h": false,
+      "accessibility": [],
+      "access_cost": 2,
+      "source_ids": [
+        "S-PCGO-ESP"
+      ],
+      "source_url": "https://goias.gov.br/policiacivil/delegacias-especializadas",
+      "verified_at": "2026-12-04",
+      "verification_status": "verificado",
+      "verification_note": "PCGO (página atualizada em 01/07/2026) e Lista Telefônica 2026 trazem (62) 3201-1501; a página traz também 3201-1511. Fora do horário, a DEAM da Região Central atende 24 horas.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "open": "08:00",
+          "close": "12:00"
+        },
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "open": "14:00",
+          "close": "18:00"
+        }
+      ],
+      "schedule_confidence": "publicado"
+    },
+    {
+      "service_id": "svc_dpca_goiania",
+      "name": "DPCA — Delegacia de Proteção à Criança e ao Adolescente (Goiânia)",
+      "type": "delegacia_crianca",
+      "scope": "estadual",
+      "municipality": "Goiânia",
+      "capabilities": [
+        "protecao_crianca_adolescente",
+        "protecao_filhos"
+      ],
+      "channels": [
+        "presencial",
+        "telefone"
+      ],
+      "contact": {
+        "phone": "(62) 3286-1540",
+        "whatsapp": null,
+        "address": "Rua C-190, esquina com a C-107, Qd. 226, Lt. 13, Jardim América, Goiânia-GO, CEP 74255-080",
+        "website": "https://goias.gov.br/policiacivil/delegacias-especializadas"
+      },
+      "hours": "Segunda a sexta, das 8h às 12h e das 14h às 18h",
+      "is_24h": false,
+      "accessibility": [],
+      "access_cost": 2,
+      "source_ids": [
+        "S-PCGO-ESP"
+      ],
+      "source_url": "https://goias.gov.br/policiacivil/delegacias-especializadas",
+      "verified_at": "2026-12-04",
+      "verification_status": "verificado",
+      "verification_note": "PCGO (página atualizada em 01/07/2026) e Lista Telefônica 2026 concordam: (62) 3286-1540 / 3286-1298 / 3286-1552.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "open": "08:00",
+          "close": "12:00"
+        },
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "open": "14:00",
+          "close": "18:00"
+        }
+      ],
+      "schedule_confidence": "publicado"
+    },
+    {
+      "service_id": "svc_conselho_tutelar_goiania",
+      "name": "Conselhos Tutelares de Goiânia (6 regiões)",
+      "type": "conselho_tutelar",
+      "scope": "municipal",
+      "municipality": "Goiânia",
+      "capabilities": [
+        "protecao_crianca_adolescente",
+        "protecao_filhos"
+      ],
+      "channels": [
+        "presencial",
+        "telefone"
+      ],
+      "contact": {
+        "phone": null,
+        "whatsapp": null,
+        "address": null,
+        "website": "https://www.goiania.go.gov.br/sedhs/conselho-tutelar-centro-sul/"
+      },
+      "hours": null,
+      "is_24h": false,
+      "accessibility": [],
+      "access_cost": 2,
+      "source_ids": [],
+      "source_url": "https://www.goiania.go.gov.br/sedhs/conselho-tutelar-centro-sul/",
+      "verified_at": null,
+      "verification_status": "pendente",
+      "verification_note": "A lista da Prefeitura e as listas do TJGO trazem telefones diferentes para os mesmos conselhos, e nenhuma página oficial publica o plantão. Confirmar por região antes de exibir.",
+      "availability_status": "desconhecida",
+      "confidential": false,
+      "schedule": null,
+      "schedule_confidence": "desconhecido"
+    }
+  ],
+  "channel_semantics": "channels = como o serviço é prestado (não apenas como contatar). O telefone de contato continua exibido.",
+  "schedule_semantics": "days: 0=segunda … 6=domingo; close menor que open = atravessa a meia-noite; horário de Brasília (UTC−3); feriados não são considerados."
+}

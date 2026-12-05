@@ -1,0 +1,334 @@
+{
+  "demo_only": true,
+  "note": "Frases fictícias escritas para teste. Não derivam de relatos reais, notícias ou processos.",
+  "fillers": [
+    "Estou muito cansada de tudo isso.",
+    "A gente está junto faz uns oito anos.",
+    "Não sei mais o que fazer.",
+    "Tenho vergonha de contar isso para alguém.",
+    "No começo ele era muito carinhoso.",
+    "Trabalho de dia e cuido da casa à noite.",
+    "Às vezes acho que é coisa da minha cabeça."
+  ],
+  "concepts": {
+    "perigo_imediato": {
+      "confirmed": [
+        "ele está aqui em casa agora e eu estou com medo",
+        "ele está chegando agora e disse que vai acabar comigo",
+        "estou trancada no banheiro porque ele está gritando lá fora agora"
+      ],
+      "denied": [
+        "agora ele não está em casa, estou sozinha"
+      ]
+    },
+    "agressao_fisica": {
+      "confirmed": [
+        "ele me deu um tapa na cara",
+        "ele já me empurrou e me chutou",
+        "ele me bate quando fica com raiva"
+      ],
+      "denied": [
+        "ele nunca me bateu"
+      ]
+    },
+    "ameaca": {
+      "confirmed": [
+        "ele vive me ameaçando",
+        "ele disse que ia fazer da minha vida um inferno",
+        "ele ameaça a minha mãe também"
+      ],
+      "denied": [
+        "ele nunca me ameaçou"
+      ]
+    },
+    "ameaca_morte": {
+      "confirmed": [
+        "ele disse que se eu for embora ele me mata",
+        "ele falou que se eu não for dele não vou ser de mais ninguém",
+        "ele jurou que ia me matar"
+      ],
+      "denied": [
+        "ele nunca falou em me matar"
+      ]
+    },
+    "ameaca_arma": {
+      "confirmed": [
+        "ele encostou uma faca no meu pescoço e me ameaçou",
+        "ele apontou um revólver para mim",
+        "ele me ameaçou com uma faca de cozinha"
+      ],
+      "denied": [
+        "ele nunca me ameaçou com faca nem com arma"
+      ]
+    },
+    "agressao_grave": {
+      "confirmed": [
+        "ele me queimou com o ferro de passar",
+        "ele me deu uma paulada na cabeça",
+        "ele já me feriu com uma facada no braço"
+      ],
+      "denied": []
+    },
+    "estrangulamento": {
+      "confirmed": [
+        "ele apertou meu pescoço até eu ficar sem ar",
+        "uma vez ele tentou me enforcar",
+        "ele me sufocou com o travesseiro"
+      ],
+      "denied": [
+        "ele nunca apertou meu pescoço"
+      ]
+    },
+    "violencia_sexual": {
+      "confirmed": [
+        "ele me obriga a ter relação quando eu não quero",
+        "ele me forçou a fazer sexo contra a minha vontade",
+        "mesmo eu dizendo não ele me obrigou"
+      ],
+      "denied": [
+        "ele nunca me forçou a nada na cama"
+      ]
+    },
+    "ciume_controle": {
+      "confirmed": [
+        "ele tem um ciúme doentio e olha meu celular todo dia",
+        "ele controla com quem eu falo e que roupa eu uso",
+        "ele não deixa eu sair sem dizer aonde vou"
+      ],
+      "denied": []
+    },
+    "perseguicao": {
+      "confirmed": [
+        "ele me segue até o trabalho",
+        "ele fica me ligando e mandando mensagem o dia inteiro",
+        "ele aparece nos lugares onde eu estou"
+      ],
+      "denied": []
+    },
+    "isolamento": {
+      "confirmed": [
+        "ele me proibiu de visitar a minha família",
+        "ele não deixa eu trabalhar fora",
+        "ele me proibiu de ver minhas amigas"
+      ],
+      "denied": []
+    },
+    "controle_financeiro": {
+      "confirmed": [
+        "ele pegou meu cartão e meus documentos",
+        "ele não me deixa mexer no dinheiro",
+        "ele controla todo o meu salário"
+      ],
+      "denied": []
+    },
+    "registro_anterior": {
+      "confirmed": [
+        "já fiz boletim de ocorrência contra ele",
+        "eu já pedi medida protetiva antes"
+      ],
+      "denied": [
+        "nunca fiz boletim de ocorrência"
+      ]
+    },
+    "descumpriu_mpu": {
+      "confirmed": [
+        "ele tem medida protetiva e mesmo assim veio até a minha casa",
+        "ele descumpriu a medida protetiva e chegou perto de mim"
+      ],
+      "denied": [
+        "ele tem respeitado a medida protetiva"
+      ]
+    },
+    "escalada": {
+      "confirmed": [
+        "as agressões estão cada vez piores",
+        "de uns meses para cá ele está mais violento",
+        "as brigas estão ficando mais frequentes e mais graves"
+      ],
+      "denied": []
+    },
+    "alcool_drogas": {
+      "confirmed": [
+        "ele bebe muito todo fim de semana",
+        "ele usa droga e fica agressivo",
+        "ele vive bêbado"
+      ],
+      "denied": [
+        "ele não bebe nem usa droga"
+      ]
+    },
+    "dificuldade_financeira_agressor": {
+      "confirmed": [
+        "ele está desempregado faz meses",
+        "ele perdeu o emprego e está cheio de dívidas"
+      ],
+      "denied": []
+    },
+    "acesso_arma": {
+      "confirmed": [
+        "ele tem um revólver guardado em casa",
+        "ele anda armado",
+        "ele tem arma de fogo no carro"
+      ],
+      "denied": [
+        "ele não tem arma",
+        "ele nunca teve arma de fogo"
+      ],
+      "ambiguous": [
+        "não sei se ele tem arma, acho que o irmão dele tem uma"
+      ]
+    },
+    "agressao_terceiros": {
+      "confirmed": [
+        "ele já bateu no nosso cachorro",
+        "ele já agrediu o meu filho",
+        "ele ameaçou a minha irmã"
+      ],
+      "denied": []
+    },
+    "separacao_recente": {
+      "confirmed": [
+        "eu me separei dele mês passado",
+        "eu saí de casa há duas semanas",
+        "estou tentando me separar dele"
+      ],
+      "denied": []
+    },
+    "suicidio_agressor": {
+      "confirmed": [
+        "ele diz que vai se matar se eu deixar ele",
+        "ele já tentou se matar"
+      ],
+      "denied": []
+    },
+    "conflito_guarda": {
+      "confirmed": [
+        "estamos brigando pela guarda das crianças",
+        "ele não paga a pensão e ameaça tirar as crianças de mim"
+      ],
+      "denied": []
+    },
+    "violencia_gravidez": {
+      "confirmed": [
+        "ele me bateu quando eu estava grávida",
+        "ele me agrediu logo depois que o bebê nasceu"
+      ],
+      "denied": []
+    },
+    "novo_relacionamento_aumento": {
+      "confirmed": [
+        "depois que comecei a namorar outra pessoa ele ficou muito mais violento",
+        "ele descobriu que estou com outra pessoa e as ameaças aumentaram"
+      ],
+      "denied": []
+    },
+    "percepcao_risco": {
+      "confirmed": [
+        "eu acho que ele é capaz de me matar",
+        "tenho medo de que ele me mate",
+        "eu sinto que ele pode me matar"
+      ],
+      "denied": [
+        "não acho que ele chegaria a me matar"
+      ]
+    },
+    "rede_apoio": {
+      "confirmed": [
+        "minha irmã sabe de tudo e me ajuda",
+        "tenho uma amiga de confiança que sabe da situação"
+      ],
+      "denied": []
+    },
+    "lugar_seguro": {
+      "confirmed": [
+        "se precisar posso ficar na casa da minha mãe",
+        "tenho para onde ir se precisar sair"
+      ],
+      "denied": [
+        "não tenho para onde ir"
+      ]
+    },
+    "local_risco": {
+      "confirmed": [
+        "moro num sítio longe de tudo",
+        "o bairro onde moro é muito perigoso"
+      ],
+      "denied": []
+    },
+    "dependencia_financeira": {
+      "confirmed": [
+        "dependo do dinheiro dele para tudo",
+        "não tenho renda, ele que paga tudo"
+      ],
+      "denied": []
+    },
+    "filhos_menores": {
+      "confirmed": [
+        "tenho dois filhos pequenos",
+        "minha filha tem seis anos"
+      ],
+      "denied": []
+    },
+    "deficiencia_vitima": {
+      "confirmed": [
+        "sou cadeirante",
+        "tenho uma doença que me deixa com pouca mobilidade"
+      ],
+      "denied": []
+    }
+  },
+  "implies_note": "Fatos logicamente implicados por uma frase não contam como erro de extração (ex.: 'dois filhos pequenos' implica 'ter filhos').",
+  "implies": {
+    "filhos_menores": [
+      "filhos"
+    ],
+    "conflito_guarda": [
+      "filhos",
+      "ameaca"
+    ],
+    "violencia_gravidez": [
+      "agressao_fisica"
+    ],
+    "ameaca_morte": [
+      "ameaca"
+    ],
+    "ameaca_arma": [
+      "ameaca",
+      "acesso_arma"
+    ],
+    "agressao_grave": [
+      "agressao_fisica"
+    ],
+    "estrangulamento": [
+      "agressao_fisica"
+    ],
+    "novo_relacionamento_aumento": [
+      "escalada",
+      "ameaca"
+    ],
+    "ciume_controle": [
+      "isolamento",
+      "perseguicao"
+    ],
+    "perseguicao": [
+      "ciume_controle"
+    ],
+    "isolamento": [
+      "ciume_controle"
+    ],
+    "descumpriu_mpu": [
+      "registro_anterior"
+    ],
+    "agressao_terceiros": [
+      "filhos",
+      "ameaca"
+    ],
+    "perigo_imediato": [
+      "ameaca",
+      "ameaca_morte"
+    ],
+    "escalada": [
+      "agressao_fisica"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "policy_version": "0.1.0",
+  "description": "Seleção da próxima pergunta: q* = argmax [w_info·I(q) + w_needs·R(q) − w_burden·B(q) − w_effort·T(q)]. I(q) é calculado de forma exata sobre as regras (variação do intervalo [mínimo, máximo] do nível) mais um termo de potencial para regras ainda indeterminadas. R, B e T são heurísticos documentados no banco de perguntas. Depois da pergunta de perigo imediato, a triagem pergunta quem é essa pessoa (vínculo): uma escolha rápida que tira da entrevista perguntas que não se aplicam e ajusta leis e serviços.",
+  "weights": {
+    "information": 1.0,
+    "needs": 0.3,
+    "burden": 0.15,
+    "effort": 0.1
+  },
+  "potential_factor": 1.5,
+  "max_questions": 45,
+  "first_question_id": "q_perigo_imediato",
+  "stop_when_level": 4,
+  "acknowledge_tiers": [
+    "letalidade",
+    "critico"
+  ],
+  "max_candidates_per_text": 12,
+  "max_free_text_chars": 2000,
+  "context_questions": [
+    "vinculo"
+  ]
+}

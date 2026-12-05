@@ -1,0 +1,601 @@
+[
+  {
+    "id": "perigo_imediato",
+    "label": "Perigo imediato",
+    "label_simple": "Perigo neste momento",
+    "why": "Quando há perigo agora, a prioridade é a segurança imediata: ir para um lugar seguro e ligar 190.",
+    "tier": "critico",
+    "domain": "seguranca",
+    "fonar_ref": null,
+    "complementary": true,
+    "source_ids": [
+      "S-PROTEGE"
+    ],
+    "extraction_hint": "perigo neste momento: a pessoa que agride está presente, chegando ou pode chegar a qualquer momento, ou está ameaçando ou agredindo agora",
+    "sensitive": false
+  },
+  {
+    "id": "ameaca",
+    "label": "Ameaça à mulher ou à família",
+    "label_simple": "Ameaças a você ou à sua família",
+    "why": "Ameaças são violência psicológica prevista na Lei Maria da Penha e indicam necessidade de proteção.",
+    "tier": "violencia",
+    "domain": "historico",
+    "fonar_ref": "FONAR Parte I · Bloco I · item 1",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-LMP"
+    ],
+    "extraction_hint": "a pessoa que agride ameaçou a mulher ou alguém da família dela, de qualquer forma",
+    "sensitive": false
+  },
+  {
+    "id": "ameaca_arma",
+    "label": "Ameaça com arma de fogo ou faca",
+    "label_simple": "Ameaça com arma de fogo ou faca",
+    "why": "Ameaças com arma estão entre os fatores mais associados a feminicídio em estudos científicos.",
+    "tier": "letalidade",
+    "domain": "historico",
+    "fonar_ref": "FONAR Parte I · Bloco I · item 1 (arma de fogo, faca)",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-CAMPBELL2003",
+      "S-SPENCER2020"
+    ],
+    "extraction_hint": "ameaçou usando arma de fogo, revólver, faca ou outra arma",
+    "sensitive": true
+  },
+  {
+    "id": "ameaca_morte",
+    "label": "Ameaça de morte ou frase de posse",
+    "label_simple": "Ameaça de morte ou frase como \"se não for minha, não será de mais ninguém\"",
+    "why": "Ameaças de morte e frases de posse indicam risco de violência grave.",
+    "tier": "letalidade",
+    "domain": "historico",
+    "fonar_ref": "FONAR Parte I · Bloco I · item 6 (frase \"se não for minha, não será de mais ninguém\")",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-SPENCER2020",
+      "S-CAMPBELL2009"
+    ],
+    "extraction_hint": "ameaçou matar a mulher, disse que vai matá-la, ou disse 'se não for minha não será de ninguém'",
+    "sensitive": true
+  },
+  {
+    "id": "agressao_grave",
+    "label": "Agressão grave",
+    "label_simple": "Agressão grave (queimadura, facada, tiro, paulada ou tentativa de afogamento)",
+    "why": "Agressões desse tipo indicam alto potencial de dano à vida.",
+    "tier": "letalidade",
+    "domain": "historico",
+    "fonar_ref": "FONAR Parte I · Bloco I · item 2 (queimadura, tiro, afogamento, facada, paulada)",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ"
+    ],
+    "extraction_hint": "agrediu com queimadura, facada, tiro, paulada ou tentou afogar",
+    "sensitive": true
+  },
+  {
+    "id": "estrangulamento",
+    "label": "Tentativa de estrangulamento ou sufocamento",
+    "label_simple": "Tentativa de enforcar, sufocar ou estrangular você",
+    "why": "Tentativas de estrangulamento estão entre os sinais mais fortemente associados a feminicídio em estudos científicos.",
+    "tier": "letalidade",
+    "domain": "historico",
+    "fonar_ref": "FONAR Parte I · Bloco I · item 2 (enforcamento, sufocamento)",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-GLASS2008",
+      "S-SPENCER2020"
+    ],
+    "extraction_hint": "tentou enforcar, estrangular ou sufocar; apertou o pescoço; impediu a respiração",
+    "sensitive": true
+  },
+  {
+    "id": "agressao_fisica",
+    "label": "Agressão física",
+    "label_simple": "Agressões físicas (socos, chutes, tapas, empurrões ou puxões de cabelo)",
+    "why": "Agressão física é violência e justifica um plano de proteção.",
+    "tier": "violencia",
+    "domain": "historico",
+    "fonar_ref": "FONAR Parte I · Bloco I · item 3",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-LMP"
+    ],
+    "extraction_hint": "bateu, deu socos, chutes, tapas, empurrões ou puxões de cabelo",
+    "sensitive": false
+  },
+  {
+    "id": "violencia_sexual",
+    "label": "Violência sexual",
+    "label_simple": "Ser obrigada a fazer sexo ou atos sexuais contra a sua vontade",
+    "why": "A violência sexual pelo parceiro está entre os fatores mais associados a feminicídio em estudos científicos e também exige cuidado de saúde.",
+    "tier": "letalidade",
+    "domain": "historico",
+    "fonar_ref": "FONAR Parte I · Bloco I · item 4",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-SPENCER2020",
+      "S-CAMPBELL2003"
+    ],
+    "extraction_hint": "obrigou a fazer sexo ou atos sexuais contra a vontade; estupro; forçou relação",
+    "sensitive": true
+  },
+  {
+    "id": "ciume_controle",
+    "label": "Ciúme excessivo e comportamento controlador",
+    "label_simple": "Ciúme excessivo e controle sobre a sua vida",
+    "why": "Comportamento controlador está entre os fatores associados a violência grave, principalmente quando há separação.",
+    "tier": "agravante",
+    "domain": "historico",
+    "fonar_ref": "FONAR Parte I · Bloco I · item 5",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-SPENCER2020",
+      "S-CAMPBELL2003"
+    ],
+    "extraction_hint": "ciúme excessivo; controla aonde vai, com quem fala, que roupa usa; olha o celular dela",
+    "sensitive": false
+  },
+  {
+    "id": "perseguicao",
+    "label": "Perseguição ou vigilância",
+    "label_simple": "Perseguição, vigilância ou ligações e mensagens insistentes",
+    "why": "A perseguição (stalking) é associada a maior risco de violência grave.",
+    "tier": "agravante",
+    "domain": "historico",
+    "fonar_ref": "FONAR Parte I · Bloco I · item 6 (perseguiu ou vigiou; telefonemas e mensagens insistentes)",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-CAMPBELL2003"
+    ],
+    "extraction_hint": "persegue, vigia, segue, aparece nos lugares que ela frequenta, liga ou manda mensagens sem parar",
+    "sensitive": false
+  },
+  {
+    "id": "monitoramento_digital",
+    "label": "Monitoramento pelo celular ou pelas redes",
+    "label_simple": "Mexer no seu celular sem permissão, saber sempre onde você está ou controlar suas redes sociais",
+    "why": "O controle pelo celular expõe pedidos de ajuda e localização; o plano de segurança precisa considerar isso.",
+    "tier": "contextual",
+    "domain": "historico",
+    "fonar_ref": null,
+    "complementary": true,
+    "source_ids": [
+      "S-TECHSAFETY",
+      "S-FONAR-CNJ"
+    ],
+    "extraction_hint": "a pessoa que agride mexe no celular dela sem permissão, rastreia a localização, instalou aplicativo espião ou controla senhas e redes sociais",
+    "sensitive": false
+  },
+  {
+    "id": "isolamento",
+    "label": "Isolamento social imposto",
+    "label_simple": "Proibir você de ver família e amigos, trabalhar ou estudar",
+    "why": "Isolar a mulher de pessoas e atividades é uma forma de controle que aumenta a vulnerabilidade.",
+    "tier": "agravante",
+    "domain": "historico",
+    "fonar_ref": "FONAR Parte I · Bloco I · item 6 (proibiu visitar familiares ou amigos; proibiu trabalhar ou estudar)",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-SPENCER2020"
+    ],
+    "extraction_hint": "proíbe ver família ou amigos, proíbe trabalhar ou estudar",
+    "sensitive": false
+  },
+  {
+    "id": "controle_financeiro",
+    "label": "Controle de dinheiro e documentos",
+    "label_simple": "Impedir seu acesso a dinheiro, conta bancária ou documentos",
+    "why": "Controlar dinheiro e documentos é violência patrimonial e dificulta buscar proteção.",
+    "tier": "agravante",
+    "domain": "historico",
+    "fonar_ref": "FONAR Parte I · Bloco I · item 6 (impediu acesso a dinheiro, conta bancária ou bens)",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-LMP"
+    ],
+    "extraction_hint": "impede acesso a dinheiro, cartão, conta bancária, documentos ou bens; pegou os documentos dela",
+    "sensitive": false
+  },
+  {
+    "id": "registro_anterior",
+    "label": "Ocorrência ou pedido de medida protetiva anterior",
+    "label_simple": "Ocorrência ou pedido de medida protetiva anterior contra essa pessoa",
+    "why": "Ajuda a entender o histórico e os caminhos já percorridos.",
+    "tier": "contextual",
+    "domain": "historico",
+    "fonar_ref": "FONAR Parte I · Bloco I · item 7",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ"
+    ],
+    "extraction_hint": "já registrou boletim de ocorrência ou pediu medida protetiva contra essa pessoa",
+    "sensitive": false
+  },
+  {
+    "id": "escalada",
+    "label": "Escalada da violência",
+    "label_simple": "Ameaças ou agressões mais frequentes ou mais graves nos últimos meses",
+    "why": "Quando a violência aumenta em frequência ou gravidade, o risco de violência grave também aumenta.",
+    "tier": "letalidade",
+    "domain": "historico",
+    "fonar_ref": "FONAR Parte I · Bloco I · item 8",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-CAMPBELL2009"
+    ],
+    "extraction_hint": "as agressões ou ameaças estão piorando, ficando mais frequentes ou mais graves",
+    "sensitive": false
+  },
+  {
+    "id": "alcool_drogas",
+    "label": "Uso abusivo de álcool ou drogas pelo agressor",
+    "label_simple": "Uso abusivo de álcool ou drogas pela pessoa que agride",
+    "why": "O uso abusivo de álcool ou drogas pelo agressor é fator de risco considerado no formulário nacional de avaliação de risco. Isso não justifica a violência.",
+    "tier": "agravante",
+    "domain": "agressor",
+    "fonar_ref": "FONAR Parte I · Bloco II · item 9",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-CAMPBELL2009"
+    ],
+    "extraction_hint": "a pessoa que agride bebe demais, usa drogas, fica violenta quando bebe",
+    "sensitive": false
+  },
+  {
+    "id": "doenca_mental_sem_tratamento",
+    "label": "Transtorno mental diagnosticado, sem tratamento (agressor)",
+    "label_simple": "Transtorno mental diagnosticado, sem tratamento, da pessoa que agride",
+    "why": "É fator considerado no formulário nacional de avaliação de risco. Isso não explica nem justifica a violência.",
+    "tier": "agravante",
+    "domain": "agressor",
+    "fonar_ref": "FONAR Parte I · Bloco II · item 10",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ"
+    ],
+    "extraction_hint": "a pessoa que agride tem doença mental diagnosticada e não faz tratamento",
+    "sensitive": false
+  },
+  {
+    "id": "descumpriu_mpu",
+    "label": "Descumprimento de medida protetiva",
+    "label_simple": "Descumprimento de medida protetiva",
+    "why": "Descumprir medida protetiva é crime e mostra que a pessoa ignora limites legais, o que aumenta o risco.",
+    "tier": "letalidade",
+    "domain": "agressor",
+    "fonar_ref": "FONAR Parte I · Bloco II · item 11",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-LMP"
+    ],
+    "extraction_hint": "descumpriu medida protetiva, se aproximou mesmo proibido pela justiça",
+    "sensitive": false
+  },
+  {
+    "id": "suicidio_agressor",
+    "label": "Tentativa ou ameaça de suicídio do agressor",
+    "label_simple": "A pessoa que agride já tentou ou ameaçou se matar",
+    "why": "Ameaças ou tentativas de suicídio do agressor são consideradas fator de risco no formulário nacional de avaliação de risco e em instrumentos internacionais.",
+    "tier": "agravante",
+    "domain": "agressor",
+    "fonar_ref": "FONAR Parte I · Bloco II · item 12",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-CAMPBELL2009"
+    ],
+    "extraction_hint": "a pessoa que agride ameaçou se matar ou tentou suicídio",
+    "sensitive": false
+  },
+  {
+    "id": "dificuldade_financeira_agressor",
+    "label": "Desemprego ou dificuldade financeira do agressor",
+    "label_simple": "Desemprego ou dificuldade financeira da pessoa que agride",
+    "why": "É fator de risco considerado no formulário nacional de avaliação de risco e em estudos sobre feminicídio.",
+    "tier": "agravante",
+    "domain": "agressor",
+    "fonar_ref": "FONAR Parte I · Bloco II · item 13",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-CAMPBELL2009"
+    ],
+    "extraction_hint": "a pessoa que agride está desempregada ou com dificuldade financeira",
+    "sensitive": false
+  },
+  {
+    "id": "acesso_arma",
+    "label": "Acesso a arma de fogo pelo agressor",
+    "label_simple": "Acesso a arma de fogo pela pessoa que agride",
+    "why": "O acesso a arma de fogo é um dos fatores mais fortemente associados a feminicídio em estudos científicos.",
+    "tier": "letalidade",
+    "domain": "agressor",
+    "fonar_ref": "FONAR Parte I · Bloco II · item 14",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-CAMPBELL2003",
+      "S-SPENCER2020"
+    ],
+    "extraction_hint": "a pessoa que agride tem arma de fogo, revólver, pistola ou consegue acesso a uma",
+    "sensitive": false
+  },
+  {
+    "id": "agressao_terceiros",
+    "label": "Violência contra filhos, outras pessoas ou animais",
+    "label_simple": "Ameaças ou agressões contra filhos, familiares, outras pessoas ou animais",
+    "why": "Violência contra outras pessoas ou animais indica maior potencial de violência.",
+    "tier": "agravante",
+    "domain": "agressor",
+    "fonar_ref": "FONAR Parte I · Bloco II · item 15",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ"
+    ],
+    "extraction_hint": "ameaçou ou agrediu os filhos, familiares, outras pessoas ou animais de estimação",
+    "sensitive": false
+  },
+  {
+    "id": "separacao_recente",
+    "label": "Separação recente ou em curso",
+    "label_simple": "Separação recente ou tentativa de separação",
+    "why": "O período de separação pode aumentar o risco, especialmente quando a pessoa é controladora.",
+    "tier": "agravante",
+    "domain": "vitima",
+    "fonar_ref": "FONAR Parte I · Bloco III · item 16",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-CAMPBELL2003"
+    ],
+    "extraction_hint": "a mulher se separou recentemente, terminou o relacionamento, saiu de casa ou está tentando se separar (ex.: 'me separei', 'saí de casa', 'estou me separando')",
+    "sensitive": false
+  },
+  {
+    "id": "filhos",
+    "label": "Tem filhos",
+    "label_simple": "Ter filhos",
+    "why": "Ajuda a incluir as crianças no plano de proteção.",
+    "tier": "contextual",
+    "domain": "vitima",
+    "fonar_ref": "FONAR Parte I · Bloco III · item 17",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ"
+    ],
+    "extraction_hint": "a mulher tem filhos",
+    "sensitive": false
+  },
+  {
+    "id": "filhos_menores",
+    "label": "Filhos menores de 18 anos",
+    "label_simple": "Filhos menores de 18 anos",
+    "why": "Crianças e adolescentes precisam entrar no plano de proteção.",
+    "tier": "contextual",
+    "domain": "vitima",
+    "fonar_ref": "FONAR Parte I · Bloco III · item 17.1",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ"
+    ],
+    "extraction_hint": "tem filhos crianças ou adolescentes (menores de 18 anos)",
+    "sensitive": false
+  },
+  {
+    "id": "filhos_outro_relacionamento",
+    "label": "Filhos de outro relacionamento",
+    "label_simple": "Filhos de outro relacionamento",
+    "why": "Estudos indicam maior risco quando há na casa filhos que não são do agressor.",
+    "tier": "agravante",
+    "domain": "vitima",
+    "fonar_ref": "FONAR Parte I · Bloco III · item 17 (filhos de outro relacionamento)",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-CAMPBELL2003"
+    ],
+    "extraction_hint": "tem filhos de outro relacionamento, que não são filhos da pessoa que agride",
+    "sensitive": false
+  },
+  {
+    "id": "conflito_guarda",
+    "label": "Conflito sobre guarda, visitas ou pensão",
+    "label_simple": "Conflito sobre guarda, visitas ou pensão dos filhos",
+    "why": "Conflitos sobre guarda e pensão podem gerar novos contatos e situações de risco.",
+    "tier": "agravante",
+    "domain": "vitima",
+    "fonar_ref": "FONAR Parte I · Bloco III · item 18",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ"
+    ],
+    "extraction_hint": "briga ou conflito sobre guarda, visitas ou pensão dos filhos",
+    "sensitive": false
+  },
+  {
+    "id": "filhos_presenciaram",
+    "label": "Filhos presenciaram violência",
+    "label_simple": "Filhos presenciaram a violência",
+    "why": "Crianças que presenciam violência também precisam de proteção e cuidado.",
+    "tier": "agravante",
+    "domain": "vitima",
+    "fonar_ref": "FONAR Parte I · Bloco III · item 19",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ"
+    ],
+    "extraction_hint": "os filhos viram ou presenciaram as agressões",
+    "sensitive": false
+  },
+  {
+    "id": "violencia_gravidez",
+    "label": "Violência na gravidez ou no pós-parto",
+    "label_simple": "Violência durante a gravidez ou logo após o parto",
+    "why": "A violência na gravidez é associada a maior risco de violência grave.",
+    "tier": "agravante",
+    "domain": "vitima",
+    "fonar_ref": "FONAR Parte I · Bloco III · item 20",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-CAMPBELL2003"
+    ],
+    "extraction_hint": "sofreu violência quando estava grávida ou nos meses depois do parto",
+    "sensitive": true
+  },
+  {
+    "id": "novo_relacionamento_aumento",
+    "label": "Aumento da violência após novo relacionamento",
+    "label_simple": "Aumento da violência por causa de um novo relacionamento seu",
+    "why": "Reações a um novo relacionamento da mulher podem desencadear episódios graves.",
+    "tier": "agravante",
+    "domain": "vitima",
+    "fonar_ref": "FONAR Parte I · Bloco III · item 21",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-CAMPBELL2003"
+    ],
+    "extraction_hint": "as ameaças ou agressões aumentaram porque a mulher está em um novo relacionamento",
+    "sensitive": false
+  },
+  {
+    "id": "deficiencia_vitima",
+    "label": "Deficiência ou doença limitante da mulher",
+    "label_simple": "Deficiência ou doença que limita sua mobilidade ou autonomia",
+    "why": "Pode tornar mais difícil buscar ajuda; o plano deve considerar acessibilidade.",
+    "tier": "vulnerabilidade",
+    "domain": "vitima",
+    "fonar_ref": "FONAR Parte I · Bloco III · item 22",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ"
+    ],
+    "extraction_hint": "a mulher tem deficiência ou doença que limita mobilidade ou autonomia",
+    "sensitive": false
+  },
+  {
+    "id": "local_risco",
+    "label": "Mora em local perigoso ou isolado",
+    "label_simple": "Morar em um lugar que você considera perigoso ou isolado",
+    "why": "O lugar onde você mora pode dificultar pedir ajuda; isso entra no plano.",
+    "tier": "vulnerabilidade",
+    "domain": "contexto",
+    "fonar_ref": "FONAR Parte I · Bloco IV · item 24",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ"
+    ],
+    "extraction_hint": "mora em lugar perigoso, isolado, área rural distante",
+    "sensitive": false
+  },
+  {
+    "id": "dependencia_financeira",
+    "label": "Dependência financeira do agressor",
+    "label_simple": "Dependência financeira da pessoa que agride",
+    "why": "Dificulta sair da situação; apoio social e direitos sobre bens e pensão podem ajudar.",
+    "tier": "vulnerabilidade",
+    "domain": "contexto",
+    "fonar_ref": "FONAR Parte I · Bloco IV · item 26",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ",
+      "S-LMP"
+    ],
+    "extraction_hint": "a mulher depende financeiramente da pessoa que agride",
+    "sensitive": false
+  },
+  {
+    "id": "aceita_abrigo",
+    "label": "Aceita acolhimento temporário",
+    "label_simple": "Aceitaria acolhimento temporário, se necessário",
+    "why": "Preferência usada para planejar opções de local seguro.",
+    "tier": "contextual",
+    "domain": "contexto",
+    "fonar_ref": "FONAR Parte I · Bloco IV · item 27",
+    "complementary": false,
+    "source_ids": [
+      "S-FONAR-CNJ"
+    ],
+    "extraction_hint": null,
+    "sensitive": false
+  },
+  {
+    "id": "rede_apoio",
+    "label": "Rede de apoio",
+    "label_simple": "Ter alguém de confiança que pode ajudar",
+    "why": "Ter com quem contar ajuda a planejar a segurança.",
+    "tier": "protecao",
+    "domain": "contexto",
+    "fonar_ref": null,
+    "complementary": true,
+    "source_ids": [
+      "S-WHO-LIVES",
+      "S-CURITIBA"
+    ],
+    "extraction_hint": "tem familiar, amiga ou pessoa de confiança que sabe da situação e pode ajudar",
+    "sensitive": false
+  },
+  {
+    "id": "lugar_seguro",
+    "label": "Lugar seguro disponível",
+    "label_simple": "Ter um lugar seguro para ir, se precisar",
+    "why": "Saber para onde ir é parte central de um plano de segurança.",
+    "tier": "protecao",
+    "domain": "contexto",
+    "fonar_ref": null,
+    "complementary": true,
+    "source_ids": [
+      "S-WHO-LIVES"
+    ],
+    "extraction_hint": "tem um lugar seguro para ir, casa de familiar ou amiga onde pode ficar",
+    "sensitive": false
+  },
+  {
+    "id": "percepcao_risco",
+    "label": "Percepção da mulher sobre risco de morte",
+    "label_simple": "Você acredita que essa pessoa seria capaz de matar você",
+    "why": "A percepção da própria mulher sobre o perigo é considerada em instrumentos de avaliação de risco.",
+    "tier": "agravante",
+    "domain": "vitima",
+    "fonar_ref": null,
+    "complementary": true,
+    "source_ids": [
+      "S-CAMPBELL2009"
+    ],
+    "extraction_hint": "a própria mulher afirma acreditar ou ter medo de que a pessoa que agride seja capaz de matá-la (uma ameaça feita por ele, sozinha, NÃO é isso)",
+    "sensitive": true
+  },
+  {
+    "id": "pode_ir_presencial",
+    "label": "Consegue ir pessoalmente a um serviço",
+    "label_simple": "Conseguir ir pessoalmente a um serviço de atendimento",
+    "why": "Usado para escolher serviços que você consegue acessar.",
+    "tier": "contextual",
+    "domain": "contexto",
+    "fonar_ref": null,
+    "complementary": true,
+    "source_ids": [
+      "S-PROTEGE"
+    ],
+    "extraction_hint": null,
+    "sensitive": false
+  }
+]

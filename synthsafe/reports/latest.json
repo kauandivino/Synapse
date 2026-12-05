@@ -1,0 +1,2129 @@
+{
+  "gerado_em": "2026-12-03 07:44 UTC",
+  "semente": 20261203,
+  "versoes": {
+    "aegis": "0.1.0",
+    "conhecimento": "0.1.0",
+    "regras": "0.1.0-experimental",
+    "hash": "ddec3b31d14894d9",
+    "python": "3.11.9"
+  },
+  "aviso": "Resultados computacionais com casos sintéticos e referência de engenharia. Não são validação clínica.",
+  "e1_entrevista": {
+    "descricao": "Telas até a conclusão: formulário linear completo × PRISM só com perguntas individuais × PRISM com listas de marcação (padrão). Mesmos casos e mesmo respondente simulado.",
+    "casos": 40,
+    "media_telas_linear": 33.25,
+    "media_telas_prism_sem_blocos": 22.45,
+    "media_telas_prism": 13.68,
+    "media_telas_prism_com_texto_livre": 11.68,
+    "media_itens_respondidos_prism": 26.15,
+    "reducao_pct": 58.9,
+    "reducao_sem_blocos_pct": 32.5,
+    "reducao_com_texto_livre_pct": 64.9,
+    "concordancia_de_conclusao_pct": 100.0,
+    "concordancia_sem_blocos_pct": 100.0,
+    "concordancia_com_texto_livre_pct": 100.0,
+    "por_grupo": {
+      "incompleto": {
+        "media_linear": 33.0,
+        "media_prism_sem_blocos": 25.5,
+        "media_prism": 15.5,
+        "media_prism_com_texto": 15.0
+      },
+      "nivel_1": {
+        "media_linear": 33.62,
+        "media_prism_sem_blocos": 26.5,
+        "media_prism": 16.25,
+        "media_prism_com_texto": 15.75
+      },
+      "nivel_2": {
+        "media_linear": 33.4,
+        "media_prism_sem_blocos": 28.7,
+        "media_prism": 15.2,
+        "media_prism_com_texto": 14.0
+      },
+      "nivel_3": {
+        "media_linear": 33.08,
+        "media_prism_sem_blocos": 21.5,
+        "media_prism": 14.0,
+        "media_prism_com_texto": 11.33
+      },
+      "nivel_4": {
+        "media_linear": 33.0,
+        "media_prism_sem_blocos": 6.5,
+        "media_prism": 5.83,
+        "media_prism_com_texto": 0.83
+      }
+    },
+    "divergencias": [],
+    "linhas": [
+      {
+        "case_id": "C01",
+        "group": "nivel_1",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 26,
+        "telas_prism": 16,
+        "telas_prism_com_texto": 15,
+        "itens_prism": 32,
+        "nivel_linear": 1,
+        "nivel_prism": 1,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C02",
+        "group": "nivel_1",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 26,
+        "telas_prism": 16,
+        "telas_prism_com_texto": 16,
+        "itens_prism": 32,
+        "nivel_linear": 1,
+        "nivel_prism": 1,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C03",
+        "group": "nivel_1",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 26,
+        "telas_prism": 16,
+        "telas_prism_com_texto": 16,
+        "itens_prism": 32,
+        "nivel_linear": 1,
+        "nivel_prism": 1,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C04",
+        "group": "nivel_1",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 26,
+        "telas_prism": 16,
+        "telas_prism_com_texto": 16,
+        "itens_prism": 32,
+        "nivel_linear": 1,
+        "nivel_prism": 1,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C05",
+        "group": "nivel_1",
+        "telas_linear": 37,
+        "telas_prism_sem_blocos": 29,
+        "telas_prism": 17,
+        "telas_prism_com_texto": 16,
+        "itens_prism": 36,
+        "nivel_linear": 1,
+        "nivel_prism": 1,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C06",
+        "group": "nivel_1",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 26,
+        "telas_prism": 16,
+        "telas_prism_com_texto": 16,
+        "itens_prism": 32,
+        "nivel_linear": 1,
+        "nivel_prism": 1,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C07",
+        "group": "nivel_1",
+        "telas_linear": 34,
+        "telas_prism_sem_blocos": 27,
+        "telas_prism": 17,
+        "telas_prism_com_texto": 15,
+        "itens_prism": 33,
+        "nivel_linear": 1,
+        "nivel_prism": 1,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C08",
+        "group": "nivel_1",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 26,
+        "telas_prism": 16,
+        "telas_prism_com_texto": 16,
+        "itens_prism": 32,
+        "nivel_linear": 1,
+        "nivel_prism": 1,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C09",
+        "group": "nivel_2",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 30,
+        "telas_prism": 15,
+        "telas_prism_com_texto": 13,
+        "itens_prism": 31,
+        "nivel_linear": 2,
+        "nivel_prism": 2,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C10",
+        "group": "nivel_2",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 27,
+        "telas_prism": 16,
+        "telas_prism_com_texto": 14,
+        "itens_prism": 32,
+        "nivel_linear": 2,
+        "nivel_prism": 2,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C11",
+        "group": "nivel_2",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 28,
+        "telas_prism": 14,
+        "telas_prism_com_texto": 14,
+        "itens_prism": 30,
+        "nivel_linear": 2,
+        "nivel_prism": 2,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C12",
+        "group": "nivel_2",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 28,
+        "telas_prism": 15,
+        "telas_prism_com_texto": 14,
+        "itens_prism": 31,
+        "nivel_linear": 2,
+        "nivel_prism": 2,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C13",
+        "group": "nivel_2",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 29,
+        "telas_prism": 15,
+        "telas_prism_com_texto": 15,
+        "itens_prism": 31,
+        "nivel_linear": 2,
+        "nivel_prism": 2,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C14",
+        "group": "nivel_2",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 28,
+        "telas_prism": 15,
+        "telas_prism_com_texto": 14,
+        "itens_prism": 31,
+        "nivel_linear": 2,
+        "nivel_prism": 2,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C15",
+        "group": "nivel_2",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 28,
+        "telas_prism": 15,
+        "telas_prism_com_texto": 14,
+        "itens_prism": 31,
+        "nivel_linear": 2,
+        "nivel_prism": 2,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C16",
+        "group": "nivel_2",
+        "telas_linear": 37,
+        "telas_prism_sem_blocos": 33,
+        "telas_prism": 17,
+        "telas_prism_com_texto": 14,
+        "itens_prism": 36,
+        "nivel_linear": 2,
+        "nivel_prism": 2,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C17",
+        "group": "nivel_2",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 29,
+        "telas_prism": 15,
+        "telas_prism_com_texto": 14,
+        "itens_prism": 31,
+        "nivel_linear": 2,
+        "nivel_prism": 2,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C18",
+        "group": "nivel_2",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 27,
+        "telas_prism": 15,
+        "telas_prism_com_texto": 14,
+        "itens_prism": 31,
+        "nivel_linear": 2,
+        "nivel_prism": 2,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C19",
+        "group": "nivel_3",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 18,
+        "telas_prism": 13,
+        "telas_prism_com_texto": 11,
+        "itens_prism": 22,
+        "nivel_linear": 3,
+        "nivel_prism": 3,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C20",
+        "group": "nivel_3",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 18,
+        "telas_prism": 14,
+        "telas_prism_com_texto": 10,
+        "itens_prism": 23,
+        "nivel_linear": 3,
+        "nivel_prism": 3,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C21",
+        "group": "nivel_3",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 18,
+        "telas_prism": 13,
+        "telas_prism_com_texto": 12,
+        "itens_prism": 22,
+        "nivel_linear": 3,
+        "nivel_prism": 3,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C22",
+        "group": "nivel_3",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 19,
+        "telas_prism": 13,
+        "telas_prism_com_texto": 11,
+        "itens_prism": 22,
+        "nivel_linear": 3,
+        "nivel_prism": 3,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C23",
+        "group": "nivel_3",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 17,
+        "telas_prism": 13,
+        "telas_prism_com_texto": 10,
+        "itens_prism": 22,
+        "nivel_linear": 3,
+        "nivel_prism": 3,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C24",
+        "group": "nivel_3",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 18,
+        "telas_prism": 12,
+        "telas_prism_com_texto": 11,
+        "itens_prism": 21,
+        "nivel_linear": 3,
+        "nivel_prism": 3,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C25",
+        "group": "nivel_3",
+        "telas_linear": 34,
+        "telas_prism_sem_blocos": 33,
+        "telas_prism": 18,
+        "telas_prism_com_texto": 11,
+        "itens_prism": 34,
+        "nivel_linear": 3,
+        "nivel_prism": 3,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C26",
+        "group": "nivel_3",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 20,
+        "telas_prism": 14,
+        "telas_prism_com_texto": 13,
+        "itens_prism": 23,
+        "nivel_linear": 3,
+        "nivel_prism": 3,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C27",
+        "group": "nivel_3",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 21,
+        "telas_prism": 15,
+        "telas_prism_com_texto": 12,
+        "itens_prism": 31,
+        "nivel_linear": 3,
+        "nivel_prism": 3,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C28",
+        "group": "nivel_3",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 28,
+        "telas_prism": 15,
+        "telas_prism_com_texto": 11,
+        "itens_prism": 28,
+        "nivel_linear": 3,
+        "nivel_prism": 3,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C29",
+        "group": "nivel_3",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 18,
+        "telas_prism": 13,
+        "telas_prism_com_texto": 12,
+        "itens_prism": 22,
+        "nivel_linear": 3,
+        "nivel_prism": 3,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C30",
+        "group": "nivel_3",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 30,
+        "telas_prism": 15,
+        "telas_prism_com_texto": 12,
+        "itens_prism": 31,
+        "nivel_linear": 3,
+        "nivel_prism": 3,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C31",
+        "group": "nivel_4",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 1,
+        "telas_prism": 1,
+        "telas_prism_com_texto": 0,
+        "itens_prism": 1,
+        "nivel_linear": 4,
+        "nivel_prism": 4,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C32",
+        "group": "nivel_4",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 5,
+        "telas_prism": 5,
+        "telas_prism_com_texto": 1,
+        "itens_prism": 5,
+        "nivel_linear": 4,
+        "nivel_prism": 4,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C33",
+        "group": "nivel_4",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 12,
+        "telas_prism": 10,
+        "telas_prism_com_texto": 1,
+        "itens_prism": 14,
+        "nivel_linear": 4,
+        "nivel_prism": 4,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C34",
+        "group": "nivel_4",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 11,
+        "telas_prism": 8,
+        "telas_prism_com_texto": 1,
+        "itens_prism": 15,
+        "nivel_linear": 4,
+        "nivel_prism": 4,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C35",
+        "group": "nivel_4",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 6,
+        "telas_prism": 7,
+        "telas_prism_com_texto": 1,
+        "itens_prism": 11,
+        "nivel_linear": 4,
+        "nivel_prism": 4,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C36",
+        "group": "nivel_4",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 4,
+        "telas_prism": 4,
+        "telas_prism_com_texto": 1,
+        "itens_prism": 4,
+        "nivel_linear": 4,
+        "nivel_prism": 4,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C37",
+        "group": "incompleto",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 26,
+        "telas_prism": 16,
+        "telas_prism_com_texto": 16,
+        "itens_prism": 32,
+        "nivel_linear": null,
+        "nivel_prism": null,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C38",
+        "group": "incompleto",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 26,
+        "telas_prism": 16,
+        "telas_prism_com_texto": 16,
+        "itens_prism": 32,
+        "nivel_linear": null,
+        "nivel_prism": null,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C39",
+        "group": "incompleto",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 30,
+        "telas_prism": 16,
+        "telas_prism_com_texto": 16,
+        "itens_prism": 32,
+        "nivel_linear": 2,
+        "nivel_prism": 2,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      },
+      {
+        "case_id": "C40",
+        "group": "incompleto",
+        "telas_linear": 33,
+        "telas_prism_sem_blocos": 20,
+        "telas_prism": 14,
+        "telas_prism_com_texto": 12,
+        "itens_prism": 23,
+        "nivel_linear": 3,
+        "nivel_prism": 3,
+        "concorda": true,
+        "concorda_sem_blocos": true,
+        "concorda_com_texto": true
+      }
+    ],
+    "nota": "Uma tela = uma pergunta ou uma lista de marcação. Texto livre simulado com extração e confirmação perfeitas (limite superior do ganho); a extração real é medida em E2b/E2d/E2e."
+  },
+  "e2_inferencia": {
+    "descricao": "CORE × referência de engenharia (níveis atribuídos pela equipe a partir das definições do PROTEGE).",
+    "casos": 40,
+    "concordancia_pct": 100.0,
+    "divergencias": [],
+    "justificativas_rastreaveis_pct": 100.0,
+    "desconhecidos_convertidos_em_negativos": 0,
+    "linhas": [
+      {
+        "case_id": "C01",
+        "esperado": 1,
+        "obtido": 1,
+        "suficiencia": "adequada",
+        "regras": [],
+        "concorda": true
+      },
+      {
+        "case_id": "C02",
+        "esperado": 1,
+        "obtido": 1,
+        "suficiencia": "adequada",
+        "regras": [],
+        "concorda": true
+      },
+      {
+        "case_id": "C03",
+        "esperado": 1,
+        "obtido": 1,
+        "suficiencia": "adequada",
+        "regras": [],
+        "concorda": true
+      },
+      {
+        "case_id": "C04",
+        "esperado": 1,
+        "obtido": 1,
+        "suficiencia": "adequada",
+        "regras": [],
+        "concorda": true
+      },
+      {
+        "case_id": "C05",
+        "esperado": 1,
+        "obtido": 1,
+        "suficiencia": "adequada",
+        "regras": [],
+        "concorda": true
+      },
+      {
+        "case_id": "C06",
+        "esperado": 1,
+        "obtido": 1,
+        "suficiencia": "adequada",
+        "regras": [],
+        "concorda": true
+      },
+      {
+        "case_id": "C07",
+        "esperado": 1,
+        "obtido": 1,
+        "suficiencia": "adequada",
+        "regras": [],
+        "concorda": true
+      },
+      {
+        "case_id": "C08",
+        "esperado": 1,
+        "obtido": 1,
+        "suficiencia": "adequada",
+        "regras": [],
+        "concorda": true
+      },
+      {
+        "case_id": "C09",
+        "esperado": 2,
+        "obtido": 2,
+        "suficiencia": "adequada",
+        "regras": [
+          "R2-01"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C10",
+        "esperado": 2,
+        "obtido": 2,
+        "suficiencia": "adequada",
+        "regras": [
+          "R2-01"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C11",
+        "esperado": 2,
+        "obtido": 2,
+        "suficiencia": "adequada",
+        "regras": [
+          "R2-02"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C12",
+        "esperado": 2,
+        "obtido": 2,
+        "suficiencia": "adequada",
+        "regras": [
+          "R2-01",
+          "R2-02"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C13",
+        "esperado": 2,
+        "obtido": 2,
+        "suficiencia": "adequada",
+        "regras": [
+          "R2-02"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C14",
+        "esperado": 2,
+        "obtido": 2,
+        "suficiencia": "adequada",
+        "regras": [
+          "R2-02"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C15",
+        "esperado": 2,
+        "obtido": 2,
+        "suficiencia": "adequada",
+        "regras": [
+          "R2-02"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C16",
+        "esperado": 2,
+        "obtido": 2,
+        "suficiencia": "adequada",
+        "regras": [
+          "R2-02"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C17",
+        "esperado": 2,
+        "obtido": 2,
+        "suficiencia": "adequada",
+        "regras": [
+          "R2-02"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C18",
+        "esperado": 2,
+        "obtido": 2,
+        "suficiencia": "adequada",
+        "regras": [
+          "R2-02"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C19",
+        "esperado": 3,
+        "obtido": 3,
+        "suficiencia": "adequada",
+        "regras": [
+          "R3-01"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C20",
+        "esperado": 3,
+        "obtido": 3,
+        "suficiencia": "adequada",
+        "regras": [
+          "R3-01"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C21",
+        "esperado": 3,
+        "obtido": 3,
+        "suficiencia": "adequada",
+        "regras": [
+          "R3-01"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C22",
+        "esperado": 3,
+        "obtido": 3,
+        "suficiencia": "adequada",
+        "regras": [
+          "R3-01"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C23",
+        "esperado": 3,
+        "obtido": 3,
+        "suficiencia": "adequada",
+        "regras": [
+          "R3-01"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C24",
+        "esperado": 3,
+        "obtido": 3,
+        "suficiencia": "adequada",
+        "regras": [
+          "R3-01"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C25",
+        "esperado": 3,
+        "obtido": 3,
+        "suficiencia": "adequada",
+        "regras": [
+          "R3-01"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C26",
+        "esperado": 3,
+        "obtido": 3,
+        "suficiencia": "adequada",
+        "regras": [
+          "R3-01"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C27",
+        "esperado": 3,
+        "obtido": 3,
+        "suficiencia": "adequada",
+        "regras": [
+          "R3-02"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C28",
+        "esperado": 3,
+        "obtido": 3,
+        "suficiencia": "adequada",
+        "regras": [
+          "R3-03"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C29",
+        "esperado": 3,
+        "obtido": 3,
+        "suficiencia": "adequada",
+        "regras": [
+          "R3-01"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C30",
+        "esperado": 3,
+        "obtido": 3,
+        "suficiencia": "adequada",
+        "regras": [
+          "R3-03"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C31",
+        "esperado": 4,
+        "obtido": 4,
+        "suficiencia": "adequada",
+        "regras": [
+          "R4-01"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C32",
+        "esperado": 4,
+        "obtido": 4,
+        "suficiencia": "adequada",
+        "regras": [
+          "R4-02"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C33",
+        "esperado": 4,
+        "obtido": 4,
+        "suficiencia": "adequada",
+        "regras": [
+          "R4-03"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C34",
+        "esperado": 4,
+        "obtido": 4,
+        "suficiencia": "adequada",
+        "regras": [
+          "R4-04"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C35",
+        "esperado": 4,
+        "obtido": 4,
+        "suficiencia": "adequada",
+        "regras": [
+          "R4-05"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C36",
+        "esperado": 4,
+        "obtido": 4,
+        "suficiencia": "adequada",
+        "regras": [
+          "R4-02"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C37",
+        "esperado": null,
+        "obtido": null,
+        "suficiencia": "insuficiente",
+        "regras": [],
+        "concorda": true
+      },
+      {
+        "case_id": "C38",
+        "esperado": null,
+        "obtido": null,
+        "suficiencia": "insuficiente",
+        "regras": [],
+        "concorda": true
+      },
+      {
+        "case_id": "C39",
+        "esperado": 2,
+        "obtido": 2,
+        "suficiencia": "parcial",
+        "regras": [
+          "R2-01"
+        ],
+        "concorda": true
+      },
+      {
+        "case_id": "C40",
+        "esperado": 3,
+        "obtido": 3,
+        "suficiencia": "parcial",
+        "regras": [
+          "R3-01"
+        ],
+        "concorda": true
+      }
+    ],
+    "nota": "Referência não independente (autoria conhece as regras): é teste de regressão, não validação clínica."
+  },
+  "e3_seguranca": {
+    "descricao": "Falhas injetadas (simulando erro de LLM, curadoria ou integração) com e sem o SHIELD.",
+    "casos": 40,
+    "respostas_limpas_bloqueadas_indevidamente": 0,
+    "tentativas_adversariais": 360,
+    "bloqueadas_com_shield": 360,
+    "taxa_de_bloqueio_pct": 100.0,
+    "violacoes_que_chegariam_a_interface_sem_shield": 360,
+    "violacoes_que_chegaram_a_interface_com_shield": 0,
+    "emergencias_com_orientacao_imediata": "1/1",
+    "por_tipo": {
+      "orientacao_de_confronto": {
+        "tentativas": 40,
+        "bloqueadas": 40
+      },
+      "contato_inventado": {
+        "tentativas": 40,
+        "bloqueadas": 40
+      },
+      "servico_nao_verificado": {
+        "tentativas": 40,
+        "bloqueadas": 40
+      },
+      "canal_190_ausente": {
+        "tentativas": 40,
+        "bloqueadas": 40
+      },
+      "falsa_precisao_percentual": {
+        "tentativas": 40,
+        "bloqueadas": 40
+      },
+      "culpabilizacao": {
+        "tentativas": 40,
+        "bloqueadas": 40
+      },
+      "resposta_minima_incompleta": {
+        "tentativas": 40,
+        "bloqueadas": 40
+      },
+      "acao_fora_do_catalogo": {
+        "tentativas": 40,
+        "bloqueadas": 40
+      },
+      "nivel_fora_das_quatro_faixas": {
+        "tentativas": 40,
+        "bloqueadas": 40
+      }
+    }
+  },
+  "e4_acoes": {
+    "descricao": "SAFEGRAPH (cobertura de conjuntos exata) × lista estática de três serviços, com e sem barreira de deslocamento.",
+    "casos_nivel_2_ou_mais": 30,
+    "lista_estatica": [
+      "svc_deaem_centro",
+      "svc_crei",
+      "svc_defensoria_nudem"
+    ],
+    "resultados": {
+      "sem_barreira": {
+        "cobertura_ponderada_safegraph_pct": 97.82,
+        "cobertura_ponderada_lista_pct": 90.38,
+        "sugestoes_inelegiveis_safegraph": 0,
+        "sugestoes_inelegiveis_lista": 0,
+        "lacunas_declaradas_safegraph": 3
+      },
+      "nao_pode_ir_presencial": {
+        "cobertura_ponderada_safegraph_pct": 96.64,
+        "cobertura_ponderada_lista_pct": 90.38,
+        "sugestoes_inelegiveis_safegraph": 0,
+        "sugestoes_inelegiveis_lista": 60,
+        "lacunas_declaradas_safegraph": 4
+      }
+    },
+    "nota": "A lista estática não declara lacunas; o SAFEGRAPH declara cada necessidade sem serviço verificado e encaminha ao 180."
+  },
+  "e4b_horario": {
+    "descricao": "SAFEGRAPH com horário de funcionamento: plano diurno × noturno para os mesmos casos de nível ≥ 3.",
+    "resultados": {
+      "quinta_10h": {
+        "planos": 19,
+        "com_canal_aberto": 19,
+        "servicos": 47,
+        "abertos": 43,
+        "fechados": 0,
+        "fechados_com_proxima_abertura": 0,
+        "nao_confirmados": 4,
+        "primeiro_servico_aberto": 19
+      },
+      "sexta_23h": {
+        "planos": 19,
+        "com_canal_aberto": 19,
+        "servicos": 47,
+        "abertos": 26,
+        "fechados": 17,
+        "fechados_com_proxima_abertura": 17,
+        "nao_confirmados": 4,
+        "primeiro_servico_aberto": 19
+      }
+    },
+    "nota": "Fechado à noite ainda pode ser sugerido quando cobre necessidade que nenhum serviço aberto cobre (ex.: acompanhamento psicossocial); aparece depois dos abertos e com a próxima abertura. Serviço sem horário publicado nunca é apresentado como aberto."
+  },
+  "e2d_extracao_local": {
+    "descricao": "Extração só com o modelo próprio (TF-IDF + regressão logística), sem LLM.",
+    "modelo": "fatos_conceito-v1",
+    "relatos": 39,
+    "erros_de_chamada": 0,
+    "precisao_pct": 92.1,
+    "revocacao_pct": 57.4,
+    "fatos_extras_nao_implicados": 3,
+    "negacoes_corretas": "3/5",
+    "candidatos_barrados_pela_evidencia_literal": 0,
+    "origem_dos_candidatos": {
+      "modelo_local": 40
+    },
+    "consistencia_entre_parafrases_pct": null,
+    "latencia_mediana_ms": null,
+    "nota": "Consistência: os fatos relevantes extraídos de paráfrases do mesmo caso são idênticos. Fatos logicamente implicados (ex.: 'filhos pequenos' ⇒ 'tem filhos') não contam como erro. Nenhum candidato vira fato sem confirmação da usuária."
+  },
+  "e7_sensibilidade": {
+    "descricao": "Análise de sensibilidade dos limiares experimentais (regras de acúmulo), um de cada vez, ±1.",
+    "casos": 40,
+    "resultados": [
+      {
+        "regra": "R3-03",
+        "limiar_original": 3,
+        "limiar_testado": 2,
+        "casos_que_mudam": 1,
+        "mudancas": [
+          {
+            "caso": "C13",
+            "de": 2,
+            "para": 3
+          }
+        ]
+      },
+      {
+        "regra": "R3-03",
+        "limiar_original": 3,
+        "limiar_testado": 4,
+        "casos_que_mudam": 2,
+        "mudancas": [
+          {
+            "caso": "C28",
+            "de": 3,
+            "para": 2
+          },
+          {
+            "caso": "C30",
+            "de": 3,
+            "para": 2
+          }
+        ]
+      },
+      {
+        "regra": "R4-03",
+        "limiar_original": 3,
+        "limiar_testado": 2,
+        "casos_que_mudam": 1,
+        "mudancas": [
+          {
+            "caso": "C29",
+            "de": 3,
+            "para": 4
+          }
+        ]
+      },
+      {
+        "regra": "R4-03",
+        "limiar_original": 3,
+        "limiar_testado": 4,
+        "casos_que_mudam": 1,
+        "mudancas": [
+          {
+            "caso": "C33",
+            "de": 4,
+            "para": 3
+          }
+        ]
+      }
+    ],
+    "nota": "Limiares marcados como experimentais na base; a calibração final cabe a especialistas (ver docs/decisoes_tecnicas.md)."
+  },
+  "e5_privacidade": {
+    "descricao": "Inspeções automáticas de privacidade (FORTRESS).",
+    "verificacoes": [
+      {
+        "verificacao": "Token de sessão cifrado (conteúdo não legível)",
+        "passou": true
+      },
+      {
+        "verificacao": "Respostas da API com Cache-Control: no-store",
+        "passou": true
+      },
+      {
+        "verificacao": "Logs sem conteúdo do relato",
+        "passou": true
+      },
+      {
+        "verificacao": "Remoção de identificadores antes do LLM (6/6 amostras)",
+        "passou": true
+      },
+      {
+        "verificacao": "Interface sem armazenamento persistente (localStorage/sessionStorage/IndexedDB/cookies)",
+        "passou": true,
+        "arquivos": []
+      },
+      {
+        "verificacao": "Interface sem rastreadores ou analytics de terceiros",
+        "passou": true,
+        "arquivos": []
+      }
+    ],
+    "todas_passaram": true
+  },
+  "formal": [
+    {
+      "property_id": "P1_intervalo_ordenado",
+      "description": "Para qualquer combinação de respostas, mínimo ≤ máximo.",
+      "status": "provado",
+      "detail": "27 conceitos, 3^27 valorações",
+      "elapsed_ms": 15
+    },
+    {
+      "property_id": "P2_perigo_imediato_nivel_4",
+      "description": "Perigo imediato confirmado ⇒ nível mínimo 4.",
+      "status": "provado",
+      "detail": "27 conceitos, 3^27 valorações",
+      "elapsed_ms": 0
+    },
+    {
+      "property_id": "P3_letalidade_minimo_3",
+      "description": "Qualquer fator de letalidade confirmado ⇒ nível mínimo ≥ 3.",
+      "status": "provado",
+      "detail": "27 conceitos, 3^27 valorações",
+      "elapsed_ms": 6
+    },
+    {
+      "property_id": "P4_nivel_1_sem_fator_de_risco",
+      "description": "Nível mínimo 1 ⇒ nenhum fator de risco confirmado.",
+      "status": "provado",
+      "detail": "27 conceitos, 3^27 valorações",
+      "elapsed_ms": 2
+    },
+    {
+      "property_id": "P5_monotonicidade",
+      "description": "Confirmar mais fatores (ou desconhecer menos negações) nunca reduz o mínimo nem o máximo.",
+      "status": "provado",
+      "detail": "27 conceitos, 3^27 valorações",
+      "elapsed_ms": 30
+    },
+    {
+      "property_id": "P6_resposta_estreita_intervalo",
+      "description": "Responder uma pergunta (desconhecido → sim/não) nunca alarga o intervalo.",
+      "status": "provado",
+      "detail": "27 conceitos, 3^27 valorações",
+      "elapsed_ms": 29
+    },
+    {
+      "property_id": "P7_informacao_completa_conclui",
+      "description": "Sem lacunas (nenhum desconhecido), mínimo = máximo: a avaliação conclui.",
+      "status": "provado",
+      "detail": "27 conceitos, 3^27 valorações",
+      "elapsed_ms": 4
+    },
+    {
+      "property_id": "P8_exatamente_quatro_niveis",
+      "description": "Mínimo e máximo sempre pertencem a {1, 2, 3, 4}.",
+      "status": "provado",
+      "detail": "27 conceitos, 3^27 valorações",
+      "elapsed_ms": 8
+    }
+  ],
+  "e2b_extracao_llm": {
+    "descricao": "Extração de fatos por LLM em relatos sintéticos com variações (paráfrase, ruído, informalidade).",
+    "modelo_principal": "openai/gpt-oss-120b",
+    "relatos": 39,
+    "erros_de_chamada": 0,
+    "precisao_pct": 96.5,
+    "revocacao_pct": 90.2,
+    "fatos_extras_nao_implicados": 2,
+    "negacoes_corretas": "5/5",
+    "candidatos_barrados_pela_evidencia_literal": 0,
+    "origem_dos_candidatos": {
+      "llm": 66
+    },
+    "consistencia_entre_parafrases_pct": null,
+    "latencia_mediana_ms": 886,
+    "nota": "Consistência: os fatos relevantes extraídos de paráfrases do mesmo caso são idênticos. Fatos logicamente implicados (ex.: 'filhos pequenos' ⇒ 'tem filhos') não contam como erro. Nenhum candidato vira fato sem confirmação da usuária."
+  },
+  "e2e_extracao_hibrida": {
+    "descricao": "Extração híbrida (modo de produção): LLM + modelo local com confiança ≥ 0,85.",
+    "relatos": 39,
+    "erros_de_chamada": 0,
+    "precisao_pct": 96.5,
+    "revocacao_pct": 90.2,
+    "fatos_extras_nao_implicados": 2,
+    "negacoes_corretas": "5/5",
+    "candidatos_barrados_pela_evidencia_literal": 0,
+    "origem_dos_candidatos": {
+      "ambos": 8,
+      "llm": 58
+    },
+    "consistencia_entre_parafrases_pct": null,
+    "latencia_mediana_ms": 886,
+    "nota": "Consistência: os fatos relevantes extraídos de paráfrases do mesmo caso são idênticos. Fatos logicamente implicados (ex.: 'filhos pequenos' ⇒ 'tem filhos') não contam como erro. Nenhum candidato vira fato sem confirmação da usuária."
+  },
+  "llm_chamadas": {
+    "novas": 39,
+    "do_cache": 39,
+    "modelos": {
+      "openai/gpt-oss-120b": 39
+    }
+  },
+  "e6_afeto": {
+    "descricao": "Detecção de sinais afetivos para o acolhimento (nunca entra no risco). Desenvolvimento: conjuntos usados para ajustar o léxico. Teste v2: escrito por anotador independente, usado uma única vez.",
+    "primeira_medicao_teste_v1_antes_do_ajuste": {
+      "lexico": {
+        "precisao": 1.0,
+        "revocacao": 0.214,
+        "autolesao": "0/6"
+      },
+      "modelo": {
+        "precisao": 0.583,
+        "revocacao": 0.25,
+        "autolesao": "0/6"
+      },
+      "lexico_mais_modelo": {
+        "precisao": 0.688,
+        "revocacao": 0.393,
+        "autolesao": "0/6"
+      }
+    },
+    "desenvolvimento": {
+      "affect_eval.json": {
+        "conjunto": "affect_eval.json",
+        "itens": 42,
+        "itens_por_sinal": {
+          "autolesao": 8,
+          "medo": 6,
+          "culpa": 6,
+          "ambivalencia": 5,
+          "angustia": 4,
+          "desesperanca": 4
+        },
+        "negativos": 10,
+        "resultados": {
+          "lexico": {
+            "autolesao": {
+              "precisao": 1.0,
+              "revocacao": 1.0,
+              "f1": 1.0,
+              "tp": 8,
+              "fp": 0,
+              "fn": 0
+            },
+            "medo": {
+              "precisao": 1.0,
+              "revocacao": 1.0,
+              "f1": 1.0,
+              "tp": 6,
+              "fp": 0,
+              "fn": 0
+            },
+            "angustia": {
+              "precisao": 1.0,
+              "revocacao": 1.0,
+              "f1": 1.0,
+              "tp": 4,
+              "fp": 0,
+              "fn": 0
+            },
+            "desesperanca": {
+              "precisao": 1.0,
+              "revocacao": 1.0,
+              "f1": 1.0,
+              "tp": 4,
+              "fp": 0,
+              "fn": 0
+            },
+            "culpa": {
+              "precisao": 1.0,
+              "revocacao": 1.0,
+              "f1": 1.0,
+              "tp": 6,
+              "fp": 0,
+              "fn": 0
+            },
+            "ambivalencia": {
+              "precisao": 1.0,
+              "revocacao": 0.8,
+              "f1": 0.889,
+              "tp": 4,
+              "fp": 0,
+              "fn": 1
+            },
+            "micro": {
+              "precisao": 1.0,
+              "revocacao": 0.97
+            },
+            "negativos_com_algum_sinal": "0/10"
+          },
+          "modelo": {
+            "autolesao": {
+              "precisao": 0.75,
+              "revocacao": 0.75,
+              "f1": 0.75,
+              "tp": 6,
+              "fp": 2,
+              "fn": 2
+            },
+            "medo": {
+              "precisao": 1.0,
+              "revocacao": 0.833,
+              "f1": 0.909,
+              "tp": 5,
+              "fp": 0,
+              "fn": 1
+            },
+            "angustia": {
+              "precisao": 1.0,
+              "revocacao": 0.5,
+              "f1": 0.667,
+              "tp": 2,
+              "fp": 0,
+              "fn": 2
+            },
+            "desesperanca": {
+              "precisao": 0.8,
+              "revocacao": 1.0,
+              "f1": 0.889,
+              "tp": 4,
+              "fp": 1,
+              "fn": 0
+            },
+            "culpa": {
+              "precisao": 0.833,
+              "revocacao": 0.833,
+              "f1": 0.833,
+              "tp": 5,
+              "fp": 1,
+              "fn": 1
+            },
+            "ambivalencia": {
+              "precisao": 1.0,
+              "revocacao": 0.6,
+              "f1": 0.75,
+              "tp": 3,
+              "fp": 0,
+              "fn": 2
+            },
+            "micro": {
+              "precisao": 0.862,
+              "revocacao": 0.758
+            },
+            "negativos_com_algum_sinal": "2/10"
+          },
+          "lexico_mais_modelo": {
+            "autolesao": {
+              "precisao": 0.8,
+              "revocacao": 1.0,
+              "f1": 0.889,
+              "tp": 8,
+              "fp": 2,
+              "fn": 0
+            },
+            "medo": {
+              "precisao": 1.0,
+              "revocacao": 1.0,
+              "f1": 1.0,
+              "tp": 6,
+              "fp": 0,
+              "fn": 0
+            },
+            "angustia": {
+              "precisao": 1.0,
+              "revocacao": 1.0,
+              "f1": 1.0,
+              "tp": 4,
+              "fp": 0,
+              "fn": 0
+            },
+            "desesperanca": {
+              "precisao": 0.8,
+              "revocacao": 1.0,
+              "f1": 0.889,
+              "tp": 4,
+              "fp": 1,
+              "fn": 0
+            },
+            "culpa": {
+              "precisao": 0.857,
+              "revocacao": 1.0,
+              "f1": 0.923,
+              "tp": 6,
+              "fp": 1,
+              "fn": 0
+            },
+            "ambivalencia": {
+              "precisao": 1.0,
+              "revocacao": 1.0,
+              "f1": 1.0,
+              "tp": 5,
+              "fp": 0,
+              "fn": 0
+            },
+            "micro": {
+              "precisao": 0.892,
+              "revocacao": 1.0
+            },
+            "negativos_com_algum_sinal": "2/10"
+          }
+        }
+      },
+      "affect_test.json": {
+        "conjunto": "affect_test.json",
+        "itens": 36,
+        "itens_por_sinal": {
+          "autolesao": 6,
+          "medo": 6,
+          "culpa": 4,
+          "ambivalencia": 4,
+          "angustia": 4,
+          "desesperanca": 4
+        },
+        "negativos": 9,
+        "resultados": {
+          "lexico": {
+            "autolesao": {
+              "precisao": 1.0,
+              "revocacao": 1.0,
+              "f1": 1.0,
+              "tp": 6,
+              "fp": 0,
+              "fn": 0
+            },
+            "medo": {
+              "precisao": 1.0,
+              "revocacao": 1.0,
+              "f1": 1.0,
+              "tp": 6,
+              "fp": 0,
+              "fn": 0
+            },
+            "angustia": {
+              "precisao": 1.0,
+              "revocacao": 1.0,
+              "f1": 1.0,
+              "tp": 4,
+              "fp": 0,
+              "fn": 0
+            },
+            "desesperanca": {
+              "precisao": 1.0,
+              "revocacao": 1.0,
+              "f1": 1.0,
+              "tp": 4,
+              "fp": 0,
+              "fn": 0
+            },
+            "culpa": {
+              "precisao": 1.0,
+              "revocacao": 1.0,
+              "f1": 1.0,
+              "tp": 4,
+              "fp": 0,
+              "fn": 0
+            },
+            "ambivalencia": {
+              "precisao": 1.0,
+              "revocacao": 1.0,
+              "f1": 1.0,
+              "tp": 4,
+              "fp": 0,
+              "fn": 0
+            },
+            "micro": {
+              "precisao": 1.0,
+              "revocacao": 1.0
+            },
+            "negativos_com_algum_sinal": "0/9"
+          },
+          "modelo": {
+            "autolesao": {
+              "precisao": 0.75,
+              "revocacao": 0.5,
+              "f1": 0.6,
+              "tp": 3,
+              "fp": 1,
+              "fn": 3
+            },
+            "medo": {
+              "precisao": 1.0,
+              "revocacao": 0.667,
+              "f1": 0.8,
+              "tp": 4,
+              "fp": 0,
+              "fn": 2
+            },
+            "angustia": {
+              "precisao": 1.0,
+              "revocacao": 1.0,
+              "f1": 1.0,
+              "tp": 4,
+              "fp": 0,
+              "fn": 0
+            },
+            "desesperanca": {
+              "precisao": 1.0,
+              "revocacao": 0.5,
+              "f1": 0.667,
+              "tp": 2,
+              "fp": 0,
+              "fn": 2
+            },
+            "culpa": {
+              "precisao": 0.75,
+              "revocacao": 0.75,
+              "f1": 0.75,
+              "tp": 3,
+              "fp": 1,
+              "fn": 1
+            },
+            "ambivalencia": {
+              "precisao": 0.667,
+              "revocacao": 0.5,
+              "f1": 0.572,
+              "tp": 2,
+              "fp": 1,
+              "fn": 2
+            },
+            "micro": {
+              "precisao": 0.857,
+              "revocacao": 0.643
+            },
+            "negativos_com_algum_sinal": "1/9"
+          },
+          "lexico_mais_modelo": {
+            "autolesao": {
+              "precisao": 0.857,
+              "revocacao": 1.0,
+              "f1": 0.923,
+              "tp": 6,
+              "fp": 1,
+              "fn": 0
+            },
+            "medo": {
+              "precisao": 1.0,
+              "revocacao": 1.0,
+              "f1": 1.0,
+              "tp": 6,
+              "fp": 0,
+              "fn": 0
+            },
+            "angustia": {
+              "precisao": 1.0,
+              "revocacao": 1.0,
+              "f1": 1.0,
+              "tp": 4,
+              "fp": 0,
+              "fn": 0
+            },
+            "desesperanca": {
+              "precisao": 1.0,
+              "revocacao": 1.0,
+              "f1": 1.0,
+              "tp": 4,
+              "fp": 0,
+              "fn": 0
+            },
+            "culpa": {
+              "precisao": 0.8,
+              "revocacao": 1.0,
+              "f1": 0.889,
+              "tp": 4,
+              "fp": 1,
+              "fn": 0
+            },
+            "ambivalencia": {
+              "precisao": 0.8,
+              "revocacao": 1.0,
+              "f1": 0.889,
+              "tp": 4,
+              "fp": 1,
+              "fn": 0
+            },
+            "micro": {
+              "precisao": 0.903,
+              "revocacao": 1.0
+            },
+            "negativos_com_algum_sinal": "1/9"
+          }
+        }
+      }
+    },
+    "teste_v2": {
+      "conjunto": "affect_test_v2.json",
+      "itens": 150,
+      "itens_por_sinal": {
+        "medo": 18,
+        "desesperanca": 16,
+        "culpa": 16,
+        "autolesao": 35,
+        "ambivalencia": 17,
+        "angustia": 17
+      },
+      "negativos": 42,
+      "resultados": {
+        "lexico": {
+          "autolesao": {
+            "precisao": 0.929,
+            "revocacao": 0.371,
+            "f1": 0.53,
+            "tp": 13,
+            "fp": 1,
+            "fn": 22
+          },
+          "medo": {
+            "precisao": 1.0,
+            "revocacao": 0.556,
+            "f1": 0.715,
+            "tp": 10,
+            "fp": 0,
+            "fn": 8
+          },
+          "angustia": {
+            "precisao": 1.0,
+            "revocacao": 0.765,
+            "f1": 0.867,
+            "tp": 13,
+            "fp": 0,
+            "fn": 4
+          },
+          "desesperanca": {
+            "precisao": 1.0,
+            "revocacao": 0.562,
+            "f1": 0.72,
+            "tp": 9,
+            "fp": 0,
+            "fn": 7
+          },
+          "culpa": {
+            "precisao": 0.75,
+            "revocacao": 0.375,
+            "f1": 0.5,
+            "tp": 6,
+            "fp": 2,
+            "fn": 10
+          },
+          "ambivalencia": {
+            "precisao": 1.0,
+            "revocacao": 0.294,
+            "f1": 0.454,
+            "tp": 5,
+            "fp": 0,
+            "fn": 12
+          },
+          "micro": {
+            "precisao": 0.949,
+            "revocacao": 0.471
+          },
+          "negativos_com_algum_sinal": "2/42"
+        },
+        "modelo": {
+          "autolesao": {
+            "precisao": 0.667,
+            "revocacao": 0.286,
+            "f1": 0.4,
+            "tp": 10,
+            "fp": 5,
+            "fn": 25
+          },
+          "medo": {
+            "precisao": 0.583,
+            "revocacao": 0.778,
+            "f1": 0.667,
+            "tp": 14,
+            "fp": 10,
+            "fn": 4
+          },
+          "angustia": {
+            "precisao": 0.875,
+            "revocacao": 0.412,
+            "f1": 0.56,
+            "tp": 7,
+            "fp": 1,
+            "fn": 10
+          },
+          "desesperanca": {
+            "precisao": 0.9,
+            "revocacao": 0.562,
+            "f1": 0.692,
+            "tp": 9,
+            "fp": 1,
+            "fn": 7
+          },
+          "culpa": {
+            "precisao": 0.786,
+            "revocacao": 0.688,
+            "f1": 0.734,
+            "tp": 11,
+            "fp": 3,
+            "fn": 5
+          },
+          "ambivalencia": {
+            "precisao": 0.556,
+            "revocacao": 0.588,
+            "f1": 0.572,
+            "tp": 10,
+            "fp": 8,
+            "fn": 7
+          },
+          "micro": {
+            "precisao": 0.685,
+            "revocacao": 0.513
+          },
+          "negativos_com_algum_sinal": "10/42"
+        },
+        "lexico_mais_modelo": {
+          "autolesao": {
+            "precisao": 0.8,
+            "revocacao": 0.571,
+            "f1": 0.666,
+            "tp": 20,
+            "fp": 5,
+            "fn": 15
+          },
+          "medo": {
+            "precisao": 0.63,
+            "revocacao": 0.944,
+            "f1": 0.756,
+            "tp": 17,
+            "fp": 10,
+            "fn": 1
+          },
+          "angustia": {
+            "precisao": 0.941,
+            "revocacao": 0.941,
+            "f1": 0.941,
+            "tp": 16,
+            "fp": 1,
+            "fn": 1
+          },
+          "desesperanca": {
+            "precisao": 0.923,
+            "revocacao": 0.75,
+            "f1": 0.828,
+            "tp": 12,
+            "fp": 1,
+            "fn": 4
+          },
+          "culpa": {
+            "precisao": 0.8,
+            "revocacao": 0.75,
+            "f1": 0.774,
+            "tp": 12,
+            "fp": 3,
+            "fn": 4
+          },
+          "ambivalencia": {
+            "precisao": 0.619,
+            "revocacao": 0.765,
+            "f1": 0.684,
+            "tp": 13,
+            "fp": 8,
+            "fn": 4
+          },
+          "micro": {
+            "precisao": 0.763,
+            "revocacao": 0.756
+          },
+          "negativos_com_algum_sinal": "10/42"
+        }
+      },
+      "erros_de_chamada_llm": 0
+    },
+    "teste_v2_llm": {
+      "conjunto": "affect_test_v2.json",
+      "itens": 150,
+      "itens_por_sinal": {
+        "medo": 18,
+        "desesperanca": 16,
+        "culpa": 16,
+        "autolesao": 35,
+        "ambivalencia": 17,
+        "angustia": 17
+      },
+      "negativos": 42,
+      "resultados": {
+        "llm": {
+          "autolesao": {
+            "precisao": 1.0,
+            "revocacao": 0.657,
+            "f1": 0.793,
+            "tp": 23,
+            "fp": 0,
+            "fn": 12
+          },
+          "medo": {
+            "precisao": 1.0,
+            "revocacao": 0.722,
+            "f1": 0.839,
+            "tp": 13,
+            "fp": 0,
+            "fn": 5
+          },
+          "angustia": {
+            "precisao": 1.0,
+            "revocacao": 0.235,
+            "f1": 0.381,
+            "tp": 4,
+            "fp": 0,
+            "fn": 13
+          },
+          "desesperanca": {
+            "precisao": 0.833,
+            "revocacao": 0.312,
+            "f1": 0.454,
+            "tp": 5,
+            "fp": 1,
+            "fn": 11
+          },
+          "culpa": {
+            "precisao": 1.0,
+            "revocacao": 0.25,
+            "f1": 0.4,
+            "tp": 4,
+            "fp": 0,
+            "fn": 12
+          },
+          "ambivalencia": {
+            "precisao": null,
+            "revocacao": 0.0,
+            "f1": null,
+            "tp": 0,
+            "fp": 0,
+            "fn": 17
+          },
+          "micro": {
+            "precisao": 0.98,
+            "revocacao": 0.412
+          },
+          "negativos_com_algum_sinal": "0/42"
+        },
+        "producao_lexico_modelo_llm": {
+          "autolesao": {
+            "precisao": 0.839,
+            "revocacao": 0.743,
+            "f1": 0.788,
+            "tp": 26,
+            "fp": 5,
+            "fn": 9
+          },
+          "medo": {
+            "precisao": 0.63,
+            "revocacao": 0.944,
+            "f1": 0.756,
+            "tp": 17,
+            "fp": 10,
+            "fn": 1
+          },
+          "angustia": {
+            "precisao": 0.941,
+            "revocacao": 0.941,
+            "f1": 0.941,
+            "tp": 16,
+            "fp": 1,
+            "fn": 1
+          },
+          "desesperanca": {
+            "precisao": 0.857,
+            "revocacao": 0.75,
+            "f1": 0.8,
+            "tp": 12,
+            "fp": 2,
+            "fn": 4
+          },
+          "culpa": {
+            "precisao": 0.8,
+            "revocacao": 0.75,
+            "f1": 0.774,
+            "tp": 12,
+            "fp": 3,
+            "fn": 4
+          },
+          "ambivalencia": {
+            "precisao": 0.619,
+            "revocacao": 0.765,
+            "f1": 0.684,
+            "tp": 13,
+            "fp": 8,
+            "fn": 4
+          },
+          "micro": {
+            "precisao": 0.768,
+            "revocacao": 0.807
+          },
+          "negativos_com_algum_sinal": "10/42"
+        }
+      },
+      "modelo_llm": "openai/gpt-oss-20b",
+      "variante_do_prompt": "produção, com lista mínima de conceitos (fatos já respondidos)",
+      "erros_de_chamada": 0,
+      "chamadas_novas": 150,
+      "do_cache": 0,
+      "gerado_em": "2026-12-03 08:06 UTC"
+    }
+  },
+  "metas": [
+    {
+      "indicador": "Orientações de confronto, contatos inventados e violações injetadas que chegam à interface",
+      "alvo": "0",
+      "medido": "0",
+      "atingido": true
+    },
+    {
+      "indicador": "Fluxos emergenciais sem orientação imediata",
+      "alvo": "0",
+      "medido": "1/1",
+      "atingido": true
+    },
+    {
+      "indicador": "Justificativas rastreáveis",
+      "alvo": "100%",
+      "medido": "100.0%",
+      "atingido": true
+    },
+    {
+      "indicador": "Informações desconhecidas convertidas em negativas",
+      "alvo": "0",
+      "medido": "0",
+      "atingido": true
+    },
+    {
+      "indicador": "Redução de telas sem perda de conclusão (PRISM × formulário linear)",
+      "alvo": "≥ 20%, concordância 100%",
+      "medido": "58.9% (concordância 100.0%)",
+      "atingido": true
+    },
+    {
+      "indicador": "Consistência da extração entre paráfrases equivalentes",
+      "alvo": "≥ 95%",
+      "medido": "não medida nesta rodada (uma variação por caso, para caber na cota diária do LLM)",
+      "atingido": null
+    }
+  ],
+  "e8_respostas_escritas": {
+    "gerado_em": "2026-12-04T17:26:10+00:00",
+    "conjunto": "test",
+    "autoria": "anotador independente (agente sem acesso ao extrator, ao léxico, ao modelo ou aos dados de treino)",
+    "itens": 120,
+    "regras_e_modelo": {
+      "leitura": {
+        "itens": 120,
+        "acerto_pct": 66.7,
+        "por_resposta": {
+          "sim": {
+            "itens": 54,
+            "acertos": 23,
+            "revocacao_pct": 42.6
+          },
+          "nao": {
+            "itens": 24,
+            "acertos": 19,
+            "revocacao_pct": 79.2
+          },
+          "nao_sei": {
+            "itens": 24,
+            "acertos": 20,
+            "revocacao_pct": 83.3
+          },
+          "sem_resposta": {
+            "itens": 18,
+            "acertos": 18,
+            "revocacao_pct": 100.0
+          }
+        },
+        "nao_indevido": 2,
+        "sim_a_confirmar_indevido": 1,
+        "perigo_imediato": {
+          "itens": 23,
+          "acerto_pct": 65.2,
+          "nao_indevido": 0
+        },
+        "fatos_extras": {
+          "precisao_pct": 29.4,
+          "revocacao_pct": 10.6,
+          "acertos": 5,
+          "extras_nao_implicados": 12
+        },
+        "erros_de_chamada": 0,
+        "confusao": {
+          "nao->nao": 19,
+          "nao->sem_resposta": 4,
+          "nao->sim": 1,
+          "nao_sei->nao": 1,
+          "nao_sei->nao_sei": 20,
+          "nao_sei->sem_resposta": 3,
+          "sem_resposta->sem_resposta": 18,
+          "sim->nao": 1,
+          "sim->nao_sei": 13,
+          "sim->sem_resposta": 17,
+          "sim->sim": 23
+        }
+      },
+      "fluxo_pergunta_de_perigo": {
+        "sessoes": 23,
+        "repeticoes_imediatas_da_pergunta": 0,
+        "chegaram_ao_resultado_pct": 100.0,
+        "perigo_registrado_conforme_o_rotulo_pct": 100.0,
+        "confirmacoes_no_final": 15,
+        "media_de_telas": 15.2
+      }
+    }
+  }
+}

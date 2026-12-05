@@ -1,0 +1,303 @@
+{
+  "rules_version": "0.1.0-experimental",
+  "review_status": "rascunho_revisao_especializada_pendente",
+  "semantics": "Lógica de três valores (Kleene) sobre fatos confirmados. Gramática sem negação (all / any / at_least), o que garante monotonicidade por construção: confirmar um fator nunca reduz o nível; negar um fator nunca o aumenta. O nível é o maior entre as regras disparadas. Atomos '@<tier>' expandem para todos os conceitos daquele tier. Regras de contexto (prefixo R-CTX) usam átomos de contexto do PANORAMA, sempre de forma positiva e sempre junto de fatores de risco: o contexto sozinho nunca eleva o nível. Átomo de contexto não informado conta como falso (a regra espera o contexto); informar contexto só pode manter ou elevar o mínimo (SHIELD P9 e P10).",
+  "rules": [
+    {
+      "id": "R4-01",
+      "version": "0.1.0",
+      "level": 4,
+      "title": "Perigo imediato relatado",
+      "explanation": "Você contou que pode estar em perigo neste momento.",
+      "rationale": "Definição do nível 4 do PROTEGE (perigo imediato). A orientação emergencial contorna a entrevista.",
+      "condition": "perigo_imediato",
+      "source_ids": [
+        "S-PROTEGE"
+      ],
+      "review_status": "rascunho_revisao_especializada_pendente"
+    },
+    {
+      "id": "R4-02",
+      "version": "0.1.0",
+      "level": 4,
+      "title": "Arma de fogo acessível junto com ameaça letal",
+      "explanation": "Essa pessoa tem acesso a arma de fogo e já fez ameaça grave (de morte ou com arma).",
+      "rationale": "Acesso a arma de fogo e ameaça prévia com arma são fatores independentes em análise multivariada (Campbell 2003) e estão entre os mais fortes na meta-análise de Spencer & Stith (2020). A combinação é tratada como perigo muito elevado.",
+      "condition": {
+        "all": [
+          "acesso_arma",
+          {
+            "any": [
+              "ameaca_arma",
+              "ameaca_morte"
+            ]
+          }
+        ]
+      },
+      "source_ids": [
+        "S-CAMPBELL2003",
+        "S-SPENCER2020",
+        "S-FONAR-CNJ"
+      ],
+      "review_status": "rascunho_revisao_especializada_pendente"
+    },
+    {
+      "id": "R4-03",
+      "version": "0.1.0",
+      "level": 4,
+      "title": "Acúmulo de fatores de letalidade",
+      "explanation": "Você relatou três ou mais sinais fortemente associados a violência grave.",
+      "rationale": "Co-ocorrência de três ou mais fatores do grupo de letalidade. Limiar experimental (3), a calibrar com especialistas.",
+      "condition": {
+        "at_least": 3,
+        "of": [
+          "@letalidade"
+        ]
+      },
+      "source_ids": [
+        "S-SPENCER2020",
+        "S-GLASS2008",
+        "S-CAMPBELL2003",
+        "S-FONAR-CNJ"
+      ],
+      "review_status": "rascunho_revisao_especializada_pendente"
+    },
+    {
+      "id": "R4-04",
+      "version": "0.1.0",
+      "level": 4,
+      "title": "Separação de parceiro controlador com ameaça letal ou estrangulamento",
+      "explanation": "Há separação recente, comportamento controlador ou perseguição, e ameaça de morte, ameaça com arma ou tentativa de estrangulamento.",
+      "rationale": "Separação, sobretudo de parceiro controlador, é fator multivariado em Campbell 2003; ameaça e estrangulamento estão entre os mais fortes (Spencer & Stith 2020; Glass 2008).",
+      "condition": {
+        "all": [
+          "separacao_recente",
+          {
+            "any": [
+              "ciume_controle",
+              "perseguicao"
+            ]
+          },
+          {
+            "any": [
+              "ameaca_morte",
+              "ameaca_arma",
+              "estrangulamento"
+            ]
+          }
+        ]
+      },
+      "source_ids": [
+        "S-CAMPBELL2003",
+        "S-SPENCER2020",
+        "S-GLASS2008"
+      ],
+      "review_status": "rascunho_revisao_especializada_pendente"
+    },
+    {
+      "id": "R4-05",
+      "version": "0.1.0",
+      "level": 4,
+      "title": "Percepção de risco de morte junto com fator de letalidade",
+      "explanation": "Você acredita que essa pessoa seria capaz de matar você, e há pelo menos um sinal de violência grave.",
+      "rationale": "A percepção da vítima é item de instrumentos de avaliação de risco (Danger Assessment). A combinação com fator de letalidade é tratada como perigo muito elevado (decisão experimental).",
+      "condition": {
+        "all": [
+          "percepcao_risco",
+          {
+            "any": [
+              "@letalidade"
+            ]
+          }
+        ]
+      },
+      "source_ids": [
+        "S-CAMPBELL2009"
+      ],
+      "review_status": "rascunho_revisao_especializada_pendente"
+    },
+    {
+      "id": "R3-01",
+      "version": "0.1.0",
+      "level": 3,
+      "title": "Fator de letalidade relatado",
+      "explanation": "Você relatou pelo menos um sinal fortemente associado a violência grave ou feminicídio.",
+      "rationale": "Qualquer fator do grupo de letalidade (arma, estrangulamento, violência sexual, ameaça de morte ou com arma, agressão grave, escalada, descumprimento de medida protetiva).",
+      "condition": {
+        "any": [
+          "@letalidade"
+        ]
+      },
+      "source_ids": [
+        "S-SPENCER2020",
+        "S-GLASS2008",
+        "S-CAMPBELL2003",
+        "S-FONAR-CNJ"
+      ],
+      "review_status": "rascunho_revisao_especializada_pendente"
+    },
+    {
+      "id": "R3-02",
+      "version": "0.1.0",
+      "level": 3,
+      "title": "Separação de parceiro controlador",
+      "explanation": "Você está se separando ou se separou recentemente de uma pessoa controladora ou que persegue você.",
+      "rationale": "Separação de parceiro controlador é o padrão destacado em Campbell 2003 (análise multivariada).",
+      "condition": {
+        "all": [
+          "separacao_recente",
+          {
+            "any": [
+              "ciume_controle",
+              "perseguicao",
+              "isolamento"
+            ]
+          }
+        ]
+      },
+      "source_ids": [
+        "S-CAMPBELL2003",
+        "S-SPENCER2020"
+      ],
+      "review_status": "rascunho_revisao_especializada_pendente"
+    },
+    {
+      "id": "R3-03",
+      "version": "0.1.0",
+      "level": 3,
+      "title": "Conjunto de fatores agravantes",
+      "explanation": "Você relatou vários fatores que, juntos, aumentam o risco de violência grave.",
+      "rationale": "Definição do nível 3 do PROTEGE ('conjunto de fatores'). Limiar experimental de três agravantes, a calibrar com especialistas.",
+      "condition": {
+        "at_least": 3,
+        "of": [
+          "@agravante"
+        ]
+      },
+      "source_ids": [
+        "S-PROTEGE",
+        "S-FONAR-CNJ"
+      ],
+      "review_status": "rascunho_revisao_especializada_pendente"
+    },
+    {
+      "id": "R2-01",
+      "version": "0.1.0",
+      "level": 2,
+      "title": "Violência física ou ameaça relatada",
+      "explanation": "Você relatou agressão física ou ameaça.",
+      "rationale": "Itens 1 e 3 do Bloco I do FONAR: violência presente justifica prevenção estruturada (nível 2 do PROTEGE).",
+      "condition": {
+        "any": [
+          "@violencia"
+        ]
+      },
+      "source_ids": [
+        "S-FONAR-CNJ",
+        "S-LMP",
+        "S-PROTEGE"
+      ],
+      "review_status": "rascunho_revisao_especializada_pendente"
+    },
+    {
+      "id": "R2-02",
+      "version": "0.1.0",
+      "level": 2,
+      "title": "Fator agravante relatado",
+      "explanation": "Você relatou pelo menos um fator que aumenta o risco e pede um plano de proteção.",
+      "rationale": "Qualquer fator agravante do FONAR ou da literatura (controle, perseguição, separação, álcool ou drogas, entre outros).",
+      "condition": {
+        "any": [
+          "@agravante"
+        ]
+      },
+      "source_ids": [
+        "S-FONAR-CNJ",
+        "S-PROTEGE"
+      ],
+      "review_status": "rascunho_revisao_especializada_pendente"
+    },
+    {
+      "id": "R-CTX-IDOSA-01",
+      "version": "1.0.0",
+      "level": 3,
+      "title": "Pessoa idosa e quem agride depende dela",
+      "explanation": "Você tem 60 anos ou mais, essa pessoa depende de você e há agressão física, uso abusivo de álcool ou drogas, transtorno mental sem tratamento ou isolamento. Essa combinação está entre as mais associadas à violência contra pessoas idosas.",
+      "rationale": "Nota da OMS (2024): doença mental, abuso de substâncias e dependência, muitas vezes financeira, de quem agride em relação à vítima aumentam o risco de violência contra pessoas idosas; apoio social o reduz. A revisão do NEJM (Lachs & Pillemer, 2015) trata do mesmo tema. O FONAR não pergunta sobre a dependência de quem agride; a regra cobre essa lacuna para mulheres com 60 anos ou mais. Proposta: revisar com especialista.",
+      "condition": {
+        "all": [
+          "vitima_idosa",
+          "agressor_depende_vitima",
+          {
+            "any": [
+              "agressao_fisica",
+              "alcool_drogas",
+              "doenca_mental_sem_tratamento",
+              "isolamento"
+            ]
+          }
+        ]
+      },
+      "source_ids": [
+        "S-WHO-ELDER",
+        "S-LACHS2015",
+        "S-ESTATUTO-IDOSA"
+      ],
+      "review_status": "proposta_contexto_revisao_especializada_pendente"
+    },
+    {
+      "id": "R-CTX-CUIDADO-01",
+      "version": "1.0.0",
+      "level": 3,
+      "title": "Violência de quem cuida de você",
+      "explanation": "Você depende dessa pessoa para os cuidados do dia a dia e há agressão física, ameaça, isolamento ou controle do dinheiro. Depender de quem agride dificulta pedir ajuda e se afastar, por isso a orientação é prioritária.",
+      "rationale": "Dependência de cuidados de quem agride reduz a capacidade de buscar ajuda e de se afastar, e coloca necessidades básicas sob controle de quem agride. A Lei Brasileira de Inclusão e o Estatuto da Pessoa Idosa preveem proteção prioritária nessas situações. Proposta de priorização (nível 3 = orientação prioritária), não estimativa de letalidade: revisar com especialista.",
+      "condition": {
+        "all": [
+          "depende_cuidado_agressor",
+          {
+            "any": [
+              "agressao_fisica",
+              "ameaca",
+              "isolamento",
+              "controle_financeiro"
+            ]
+          }
+        ]
+      },
+      "source_ids": [
+        "S-LBI",
+        "S-ESTATUTO-IDOSA",
+        "S-LACHS2015"
+      ],
+      "review_status": "proposta_contexto_revisao_especializada_pendente"
+    },
+    {
+      "id": "R-CTX-ADOLESCENTE-01",
+      "version": "1.0.0",
+      "level": 3,
+      "title": "Adolescente que sofre violência de quem mora com ela",
+      "explanation": "Você tem menos de 18 anos e sofre agressão ou ameaça de alguém que mora com você. Crianças e adolescentes têm direito a proteção prioritária, e a convivência diária mantém o risco presente.",
+      "rationale": "O ECA garante prioridade absoluta e comunicação obrigatória ao Conselho Tutelar; a Lei 14.344/2022 prevê medidas protetivas para crianças e adolescentes em violência doméstica. A convivência diária com quem agride mantém a exposição. Proposta de priorização: revisar com especialista.",
+      "condition": {
+        "all": [
+          "vitima_menor",
+          "coabita",
+          {
+            "any": [
+              "agressao_fisica",
+              "ameaca",
+              "violencia_sexual"
+            ]
+          }
+        ]
+      },
+      "source_ids": [
+        "S-ECA",
+        "S-LEI-14344",
+        "S-LEI-13431"
+      ],
+      "review_status": "proposta_contexto_revisao_especializada_pendente"
+    }
+  ]
+}

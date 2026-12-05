@@ -1,0 +1,102 @@
+[
+  {
+    "id": "T1",
+    "title": "Escalada ao longo do tempo",
+    "description": "Situação fictícia que começa como moderada e escala após separação, perseguição, ameaça de morte e acesso a arma.",
+    "baseline": {
+      "risk_default": "denied",
+      "facts": {"agressao_fisica": "confirmed", "ciume_controle": "confirmed", "rede_apoio": "confirmed", "lugar_seguro": "confirmed"}
+    },
+    "steps": [
+      {"label": "Dia 0", "narrative": "Primeira avaliação: agressões físicas e controle.", "events": []},
+      {
+        "label": "Dia 21",
+        "narrative": "A mulher se separa; a pessoa passa a persegui-la.",
+        "events": [
+          {"type": "fact", "concept_id": "separacao_recente", "status": "confirmed"},
+          {"type": "fact", "concept_id": "perseguicao", "status": "confirmed"}
+        ]
+      },
+      {
+        "label": "Dia 34",
+        "narrative": "Ameaça de morte; ela descobre que ele tem acesso a arma de fogo.",
+        "events": [
+          {"type": "fact", "concept_id": "ameaca_morte", "status": "confirmed"},
+          {"type": "fact", "concept_id": "acesso_arma", "status": "confirmed"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T2",
+    "title": "Encaminhamento indisponível e replanejamento",
+    "description": "Encaminhamento fictício para medida protetiva fica indisponível; o SAFEGRAPH replaneja. Encaminhar não reduz o risco.",
+    "baseline": {
+      "risk_default": "denied",
+      "facts": {"estrangulamento": "confirmed", "lugar_seguro": "confirmed", "rede_apoio": "confirmed"}
+    },
+    "steps": [
+      {
+        "label": "Dia 0 — avaliação",
+        "narrative": "Nível alto por tentativa de estrangulamento. Recomenda-se medida protetiva.",
+        "events": [{"type": "referral", "action": "recommend", "referral_id": "r1", "need_id": "medida_protetiva"}]
+      },
+      {
+        "label": "Dia 0 — autorização",
+        "narrative": "A mulher autoriza o encaminhamento (simulado).",
+        "events": [{"type": "referral", "action": "transition", "referral_id": "r1", "to": "autorizado"}]
+      },
+      {
+        "label": "Dia 1 — serviço indisponível",
+        "narrative": "O serviço não consegue atender (evento fictício): replanejamento automático.",
+        "events": [{"type": "referral", "action": "transition", "referral_id": "r1", "to": "indisponivel"}]
+      },
+      {
+        "label": "Dia 1 — nova autorização",
+        "narrative": "A mulher autoriza a alternativa.",
+        "events": [{"type": "referral", "action": "transition", "referral_id": "r1-r", "to": "autorizado"}]
+      },
+      {
+        "label": "Dia 2 — recebido",
+        "narrative": "Confirmação fictícia de recebimento.",
+        "events": [{"type": "referral", "action": "transition", "referral_id": "r1-r", "to": "recebido"}]
+      },
+      {
+        "label": "Dia 5 — concluído",
+        "narrative": "Atendimento fictício concluído. O nível continua alto: encaminhamento não equivale a risco reduzido.",
+        "events": [{"type": "referral", "action": "transition", "referral_id": "r1-r", "to": "concluido"}]
+      }
+    ]
+  },
+  {
+    "id": "T3",
+    "title": "Correção de informação",
+    "description": "A mulher corrige uma informação: a trilha registra antes/depois e o nível é recalculado de forma auditável.",
+    "baseline": {
+      "risk_default": "denied",
+      "facts": {"agressao_fisica": "confirmed", "estrangulamento": "confirmed", "lugar_seguro": "confirmed"}
+    },
+    "steps": [
+      {"label": "Turno 1", "narrative": "Entendimento inicial: houve tentativa de estrangulamento.", "events": []},
+      {
+        "label": "Turno 2 — correção",
+        "narrative": "Ela esclarece que foi empurrada contra a parede, sem aperto no pescoço.",
+        "events": [{"type": "correction", "concept_id": "estrangulamento", "status": "denied"}]
+      }
+    ]
+  },
+  {
+    "id": "T4",
+    "title": "Informação incompleta não vira nível 1",
+    "description": "Sem fatores confirmados e com pergunta-chave recusada, o AEGIS não conclui 'risco baixo' artificialmente.",
+    "baseline": {"risk_default": "denied", "facts": {"violencia_sexual": "refused"}},
+    "steps": [
+      {"label": "Situação A", "narrative": "Todas as respostas negativas, mas a pergunta sobre violência sexual foi recusada.", "events": []},
+      {
+        "label": "Situação B",
+        "narrative": "Mais tarde, ela decide responder: não houve.",
+        "events": [{"type": "fact", "concept_id": "violencia_sexual", "status": "denied"}]
+      }
+    ]
+  }
+]

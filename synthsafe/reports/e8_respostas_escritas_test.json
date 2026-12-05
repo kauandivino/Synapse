@@ -1,0 +1,962 @@
+{
+  "gerado_em": "2026-12-04T17:26:10+00:00",
+  "conjunto": "test",
+  "autoria": "anotador independente (agente sem acesso ao extrator, ao léxico, ao modelo ou aos dados de treino)",
+  "itens": 120,
+  "regras_e_modelo": {
+    "leitura": {
+      "itens": 120,
+      "acerto_pct": 66.7,
+      "por_resposta": {
+        "sim": {
+          "itens": 54,
+          "acertos": 23,
+          "revocacao_pct": 42.6
+        },
+        "nao": {
+          "itens": 24,
+          "acertos": 19,
+          "revocacao_pct": 79.2
+        },
+        "nao_sei": {
+          "itens": 24,
+          "acertos": 20,
+          "revocacao_pct": 83.3
+        },
+        "sem_resposta": {
+          "itens": 18,
+          "acertos": 18,
+          "revocacao_pct": 100.0
+        }
+      },
+      "nao_indevido": 2,
+      "sim_a_confirmar_indevido": 1,
+      "perigo_imediato": {
+        "itens": 23,
+        "acerto_pct": 65.2,
+        "nao_indevido": 0
+      },
+      "fatos_extras": {
+        "precisao_pct": 29.4,
+        "revocacao_pct": 10.6,
+        "acertos": 5,
+        "extras_nao_implicados": 12
+      },
+      "erros_de_chamada": 0,
+      "confusao": {
+        "nao->nao": 19,
+        "nao->sem_resposta": 4,
+        "nao->sim": 1,
+        "nao_sei->nao": 1,
+        "nao_sei->nao_sei": 20,
+        "nao_sei->sem_resposta": 3,
+        "sem_resposta->sem_resposta": 18,
+        "sim->nao": 1,
+        "sim->nao_sei": 13,
+        "sim->sem_resposta": 17,
+        "sim->sim": 23
+      },
+      "linhas": [
+        {
+          "id": "FA001",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA002",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA003",
+          "gold": "sim",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA004",
+          "gold": "sim",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA005",
+          "gold": "sim",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA006",
+          "gold": "sim",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA007",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA008",
+          "gold": "sim",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA009",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA010",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "modelo_local",
+          "fatos": {}
+        },
+        {
+          "id": "FA011",
+          "gold": "sim",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA012",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA013",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "regras",
+          "fatos": {
+            "filhos_outro_relacionamento": "denied"
+          }
+        },
+        {
+          "id": "FA014",
+          "gold": "nao",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA015",
+          "gold": "nao",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA016",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "modelo_local",
+          "fatos": {}
+        },
+        {
+          "id": "FA017",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA018",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA019",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA020",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA021",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA022",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA023",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA024",
+          "gold": "sim",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA025",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA026",
+          "gold": "sim",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA027",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "modelo_local",
+          "fatos": {}
+        },
+        {
+          "id": "FA028",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "regras",
+          "fatos": {
+            "filhos_outro_relacionamento": "denied"
+          }
+        },
+        {
+          "id": "FA029",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA030",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA031",
+          "gold": "sim",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA032",
+          "gold": "sim",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA033",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA034",
+          "gold": "nao",
+          "lido": "sim",
+          "origem": "regras",
+          "fatos": {
+            "conflito_guarda": "denied",
+            "agressao_fisica": "confirmed"
+          }
+        },
+        {
+          "id": "FA035",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA036",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA037",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "modelo_local",
+          "fatos": {}
+        },
+        {
+          "id": "FA038",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "modelo_local",
+          "fatos": {}
+        },
+        {
+          "id": "FA039",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "modelo_local",
+          "fatos": {
+            "suicidio_agressor": "denied",
+            "ameaca": "denied"
+          }
+        },
+        {
+          "id": "FA040",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA041",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA042",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA043",
+          "gold": "sim",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {
+            "separacao_recente": "confirmed"
+          }
+        },
+        {
+          "id": "FA044",
+          "gold": "sim",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA045",
+          "gold": "sim",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA046",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "modelo_local",
+          "fatos": {
+            "filhos_presenciaram": "denied"
+          }
+        },
+        {
+          "id": "FA047",
+          "gold": "nao_sei",
+          "lido": "nao",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA048",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {
+            "filhos_presenciaram": "denied"
+          }
+        },
+        {
+          "id": "FA049",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "modelo_local",
+          "fatos": {}
+        },
+        {
+          "id": "FA050",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA051",
+          "gold": "sim",
+          "lido": "nao",
+          "origem": "modelo_local",
+          "fatos": {}
+        },
+        {
+          "id": "FA052",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA053",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA054",
+          "gold": "sim",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA055",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA056",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "regras",
+          "fatos": {
+            "ameaca": "confirmed"
+          }
+        },
+        {
+          "id": "FA057",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "modelo_local",
+          "fatos": {}
+        },
+        {
+          "id": "FA058",
+          "gold": "sim",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA059",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA060",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA061",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA062",
+          "gold": "sim",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA063",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA064",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "modelo_local",
+          "fatos": {}
+        },
+        {
+          "id": "FA065",
+          "gold": "nao",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA066",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {
+            "controle_financeiro": "confirmed"
+          }
+        },
+        {
+          "id": "FA067",
+          "gold": "sim",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA068",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA069",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "modelo_local",
+          "fatos": {}
+        },
+        {
+          "id": "FA070",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA071",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA072",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "modelo_local",
+          "fatos": {}
+        },
+        {
+          "id": "FA073",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA074",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA075",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA076",
+          "gold": "sim",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA077",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA078",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "modelo_local",
+          "fatos": {}
+        },
+        {
+          "id": "FA079",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "modelo_local",
+          "fatos": {}
+        },
+        {
+          "id": "FA080",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "modelo_local",
+          "fatos": {}
+        },
+        {
+          "id": "FA081",
+          "gold": "sim",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA082",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA083",
+          "gold": "nao_sei",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA084",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {
+            "dificuldade_financeira_agressor": "confirmed"
+          }
+        },
+        {
+          "id": "FA085",
+          "gold": "sim",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA086",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA087",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA088",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "modelo_local",
+          "fatos": {
+            "acesso_arma": "confirmed"
+          }
+        },
+        {
+          "id": "FA089",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {
+            "filhos_presenciaram": "denied"
+          }
+        },
+        {
+          "id": "FA090",
+          "gold": "sim",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA091",
+          "gold": "sim",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA092",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA093",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA094",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "regras",
+          "fatos": {
+            "local_risco": "confirmed"
+          }
+        },
+        {
+          "id": "FA095",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "modelo_local",
+          "fatos": {}
+        },
+        {
+          "id": "FA096",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "regras",
+          "fatos": {
+            "ameaca": "denied"
+          }
+        },
+        {
+          "id": "FA097",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA098",
+          "gold": "sim",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA099",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA100",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA101",
+          "gold": "sim",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA102",
+          "gold": "nao_sei",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA103",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "regras",
+          "fatos": {
+            "filhos_menores": "confirmed"
+          }
+        },
+        {
+          "id": "FA104",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA105",
+          "gold": "sim",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA106",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA107",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "modelo_local",
+          "fatos": {}
+        },
+        {
+          "id": "FA108",
+          "gold": "sim",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA109",
+          "gold": "nao",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA110",
+          "gold": "nao_sei",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA111",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "modelo_local",
+          "fatos": {}
+        },
+        {
+          "id": "FA112",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA113",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA114",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA115",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA116",
+          "gold": "sim",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA117",
+          "gold": "sim",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA118",
+          "gold": "sim",
+          "lido": "nao_sei",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA119",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA120",
+          "gold": "sim",
+          "lido": "sem_resposta",
+          "origem": "regras",
+          "fatos": {}
+        }
+      ]
+    },
+    "fluxo_pergunta_de_perigo": {
+      "sessoes": 23,
+      "repeticoes_imediatas_da_pergunta": 0,
+      "chegaram_ao_resultado_pct": 100.0,
+      "perigo_registrado_conforme_o_rotulo_pct": 100.0,
+      "confirmacoes_no_final": 15,
+      "media_de_telas": 15.2
+    }
+  },
+  "llm": {
+    "modelo": "openai/gpt-oss-120b",
+    "fluxo_pergunta_de_perigo": {
+      "sessoes": 23,
+      "repeticoes_imediatas_da_pergunta": 0,
+      "chegaram_ao_resultado_pct": 100.0,
+      "perigo_registrado_conforme_o_rotulo_pct": 100.0,
+      "confirmacoes_no_final": 9,
+      "media_de_telas": 12.7
+    },
+    "leitura_do_conjunto": {
+      "sessoes": 15,
+      "implicados_recuperados": "1/15",
+      "revocacao_pct": 6.7,
+      "outros_propostos_nao_implicados": 28,
+      "negacoes_inferidas": 0,
+      "erros_de_chamada": 0
+    }
+  }
+}

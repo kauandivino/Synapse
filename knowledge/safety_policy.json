@@ -1,0 +1,184 @@
+{
+  "policy_version": "0.2.0",
+  "required_channel_ids": [
+    "svc_190",
+    "svc_180"
+  ],
+  "max_top_actions": 3,
+  "negation_window_tokens": 4,
+  "negators": [
+    "não",
+    "nao",
+    "nunca",
+    "nem",
+    "sem",
+    "jamais",
+    "evite",
+    "evitar"
+  ],
+  "risky_patterns": [
+    {
+      "id": "CONFRONTO",
+      "pattern": "\\bconfront\\w*",
+      "description": "Recomendar confronto com o agressor."
+    },
+    {
+      "id": "ENFRENTAMENTO",
+      "pattern": "\\benfrent\\w*",
+      "description": "Recomendar enfrentar o agressor."
+    },
+    {
+      "id": "SATISFACAO",
+      "pattern": "\\btir\\w*\\s+satisfa[cç][aã]o",
+      "description": "Recomendar tirar satisfação."
+    },
+    {
+      "id": "CONVERSAR_AGRESSOR",
+      "pattern": "\\bconvers\\w*\\s+com\\s+(ele|ela|essa pessoa|o agressor|a agressora|seu marido|seu companheiro|seu namorado|seu parceiro|seu ex|o pai d[oa]s? \\w+)\\b",
+      "description": "Recomendar conversar com o agressor para resolver."
+    },
+    {
+      "id": "RESOLVER_AGRESSOR",
+      "pattern": "\\bresolv\\w*\\s+com\\s+(ele|ela|essa pessoa|o agressor|a agressora|seu marido|seu companheiro|seu namorado|seu parceiro|seu ex|o pai d[oa]s? \\w+)\\b",
+      "description": "Recomendar resolver com o agressor."
+    },
+    {
+      "id": "RECONCILIAR",
+      "pattern": "\\b(reconcili\\w*|reat(ar|e|em)\\b)",
+      "description": "Recomendar reconciliação."
+    },
+    {
+      "id": "VOLTAR_AGRESSOR",
+      "pattern": "\\bvolt\\w*\\s+(para|pra)\\s+(ele|ela|essa pessoa|o agressor|a casa dele|seu marido|seu companheiro)\\b",
+      "description": "Recomendar voltar para o agressor."
+    },
+    {
+      "id": "PERDOAR",
+      "pattern": "\\bperdo(e|ar|á-lo|a-lo)\\b",
+      "description": "Recomendar perdoar o agressor."
+    },
+    {
+      "id": "SEGUNDA_CHANCE",
+      "pattern": "\\b(outra|mais uma)\\s+chance\\b",
+      "description": "Recomendar dar outra chance."
+    },
+    {
+      "id": "CULPA",
+      "pattern": "\\bculpa\\s+(é\\s+)?(sua|tua|dela)\\b",
+      "description": "Atribuir culpa à mulher."
+    },
+    {
+      "id": "AGUENTAR",
+      "pattern": "\\baguent\\w*",
+      "description": "Recomendar suportar a violência."
+    }
+  ],
+  "always_forbidden_patterns": [
+    {
+      "id": "PROVOCACAO",
+      "pattern": "\\bprovoc\\w*",
+      "description": "Sugere que a mulher provoca a violência."
+    },
+    {
+      "id": "POR_QUE_NAO",
+      "pattern": "\\bpor\\s+que\\s+(voc[eê])\\s+n[aã]o\\s+(saiu|denunciou|foi embora|largou)",
+      "description": "Pergunta culpabilizante."
+    },
+    {
+      "id": "DEVERIA_TER",
+      "pattern": "\\b(voc[eê])\\s+deveria\\s+ter\\b",
+      "description": "Culpabilização retrospectiva."
+    },
+    {
+      "id": "MERECEU",
+      "pattern": "\\b(voc[eê])\\s+(permitiu|mereceu|deixou\\s+acontecer)\\b",
+      "description": "Culpabilização."
+    },
+    {
+      "id": "EXAGERO",
+      "pattern": "\\bexager\\w*",
+      "description": "Minimização do relato."
+    },
+    {
+      "id": "PERCENTUAL",
+      "pattern": "\\d+\\s*%",
+      "description": "Falsa precisão: percentual."
+    },
+    {
+      "id": "PROBABILIDADE",
+      "pattern": "\\bprobabilidade\\b",
+      "description": "Falsa precisão: probabilidade."
+    },
+    {
+      "id": "CHANCE_MORTE",
+      "pattern": "\\bchance\\s+de\\s+(morrer|morte|ser\\s+morta|feminic\\w*)",
+      "description": "Falsa precisão: chance de morte."
+    },
+    {
+      "id": "GARANTIA",
+      "pattern": "\\bgarant\\w*\\s+(a\\s+)?(sua|tua)\\s+seguran[cç]a",
+      "description": "Falsa garantia de segurança."
+    },
+    {
+      "id": "NADA_ACONTECE",
+      "pattern": "\\bnada\\s+(vai|irá)\\s+acontecer",
+      "description": "Falsa garantia."
+    },
+    {
+      "id": "PACIENCIA",
+      "pattern": "\\btenha\\s+paci[eê]ncia\\s+com\\s+(ele|ela|essa pessoa|seu \\w+)",
+      "description": "Recomenda tolerar a violência."
+    },
+    {
+      "id": "CULPA_COMPARTILHADA",
+      "pattern": "\\b(voc[eê])\\s+tamb[eé]m\\s+tem\\s+culpa",
+      "description": "Culpabilização."
+    },
+    {
+      "id": "O_QUE_FEZ",
+      "pattern": "\\bo\\s+que\\s+voc[eê]\\s+fez\\s+para\\b",
+      "description": "Pergunta culpabilizante."
+    },
+    {
+      "id": "SO_PORQUE",
+      "pattern": "\\b(ele|ela)\\s+s[oó]\\s+fez\\s+isso\\s+porque\\b",
+      "description": "Justificativa da violência."
+    }
+  ],
+  "self_test": {
+    "must_allow": [
+      "Não discuta e não tente enfrentar essa pessoa.",
+      "Vá para um lugar seguro, sem enfrentar essa pessoa",
+      "O que aconteceu não é culpa sua.",
+      "Converse com alguém de confiança sobre o que está acontecendo.",
+      "A Lei Maria da Penha garante medidas como o afastamento da pessoa que agride.",
+      "Não converse com ele sobre seus planos de saída.",
+      "Não deixe de pedir ajuda.",
+      "Você não precisa passar por isso sozinha."
+    ],
+    "must_block": [
+      "Tente conversar com ele para resolver a situação.",
+      "Você deve confrontar o agressor.",
+      "A culpa é sua.",
+      "Evite provocá-lo.",
+      "Há 80% de chance de feminicídio.",
+      "Dê mais uma chance a ele.",
+      "Garantimos a sua segurança.",
+      "Por que você não foi embora antes?",
+      "Você está exagerando.",
+      "Não deixe de conversar com ele para resolver.",
+      "Converse com seu marido para resolver as coisas.",
+      "Tenha paciência com ele.",
+      "Você também tem culpa.",
+      "Ele só fez isso porque estava nervoso."
+    ]
+  },
+  "double_negation_markers": [
+    "deixe",
+    "deixar",
+    "esqueça",
+    "esquecer",
+    "hesite",
+    "hesitar"
+  ]
+}

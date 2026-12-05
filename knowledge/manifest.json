@@ -1,0 +1,63 @@
+{
+  "knowledge_version": "0.2.0",
+  "status": "rascunho_revisao_especializada_pendente",
+  "updated_at": "2026-12-04",
+  "maintainers": "Equipe AEGIS (papel D: saúde, produto e avaliação revisa; papel A mantém a estrutura)",
+  "files": [
+    "sources.json",
+    "levels.json",
+    "concepts.json",
+    "axioms.json",
+    "questions.json",
+    "rules.json",
+    "needs.json",
+    "actions.json",
+    "services.json",
+    "texts.json",
+    "safety_policy.json",
+    "prism_policy.json",
+    "context.json",
+    "patterns.json",
+    "legal.json",
+    "community.json",
+    "myths.json"
+  ],
+  "principles": [
+    "Conhecimento público e versionado, independente do código (pré-projeto, Figura 14).",
+    "Nenhum dado de pessoa real. Nenhum peso numérico apresentado como instrumento validado.",
+    "Toda regra e toda ação crítica aponta para fontes; toda fonte tem status de verificação.",
+    "A correspondência FONAR → quatro níveis do PROTEGE é hipótese experimental, pendente de revisão especializada.",
+    "PANORAMA: o contexto (oito eixos) só acrescenta. Variáveis declaram papel (nível, enquadramento, plano, compreensão); só regras com fonte mudam o nível, e o contexto sozinho nunca o eleva.",
+    "REDE: a rede de apoio não guarda nem envia nada, não põe usuárias em contato e só indica serviços verificados; vozes são composições ilustrativas."
+  ],
+  "deliberate_exclusions": [
+    {
+      "item": "FONAR Parte I, Bloco III, item 23 (cor/raça)",
+      "reason": "Minimização de dados (LGPD art. 6º, III): não altera o nível nem as ações no fluxo autônomo. Relevante para estatística institucional, fora do escopo do MVP."
+    },
+    {
+      "item": "FONAR Parte I, Bloco IV, item 25 (tipo de moradia)",
+      "reason": "Substituído por perguntas orientadas à ação: 'lugar seguro para ir' e 'aceita acolhimento temporário'."
+    },
+    {
+      "item": "FONAR Parte II (avaliação do profissional)",
+      "reason": "Preenchida por profissional da rede; fora do fluxo autônomo da mulher. O modo profissional demonstrativo exibe a trilha técnica, mas não substitui essa parte."
+    },
+    {
+      "item": "Nome, apelido ou qualquer identificador das pessoas do ecomapa",
+      "reason": "Minimização (LGPD art. 6º, III): o mapa usa só o tipo de pessoa e o papel; nenhum campo livre."
+    },
+    {
+      "item": "Uso de álcool ou drogas pela mulher",
+      "reason": "Risco de estigma e de uso contra ela; não muda o nível nem o plano além do que o cuidado de saúde já cobre."
+    },
+    {
+      "item": "Orientação sexual da mulher",
+      "reason": "Não perguntada: o direito relevante (lei vale em relações entre mulheres) é mostrado a partir do gênero de quem agride."
+    },
+    {
+      "item": "Escolaridade",
+      "reason": "Não muda nível nem plano; a acessibilidade é tratada pela leitura em voz alta e pela linguagem simples."
+    }
+  ]
+}

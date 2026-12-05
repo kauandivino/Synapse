@@ -1,0 +1,46 @@
+[
+  {
+    "level": 1,
+    "key": "atencao",
+    "name": "Atenção",
+    "interpretation": "Risco atual baixo, mas com necessidade de orientação e vigilância.",
+    "minimum_response": "Informação sobre sinais de violência, fortalecimento da rede de apoio, canais de orientação e indicação de nova avaliação se o cenário mudar.",
+    "mandatory_categories": ["info_sinais", "rede_apoio", "canal_orientacao", "reavaliacao"],
+    "headline": "Pelo que você contou, não identificamos agora sinais de risco grave. Mesmo assim, o que você vive importa e merece atenção.",
+    "fonar_mapping_hypothesis": "Abaixo de 'moderado': nenhum fator de risco do FONAR confirmado, com informação suficiente para concluir.",
+    "source_ids": ["S-PROTEGE"]
+  },
+  {
+    "level": 2,
+    "key": "moderado",
+    "name": "Moderado",
+    "interpretation": "Presença de fatores relevantes que justificam ação preventiva estruturada.",
+    "minimum_response": "Plano de segurança, contato com rede especializada, orientação jurídica/social e avaliação de necessidade de medidas protetivas.",
+    "mandatory_categories": ["plano_seguranca", "rede_especializada", "orientacao_juridica_social", "avaliacao_mpu"],
+    "headline": "Pelo que você contou, há sinais importantes que pedem um plano de proteção.",
+    "fonar_mapping_hypothesis": "Aproxima-se da categoria 'moderado' do Guia FONAR (hipótese a revisar).",
+    "source_ids": ["S-PROTEGE", "S-FONAR-GUIA"]
+  },
+  {
+    "level": 3,
+    "key": "alto",
+    "name": "Alto",
+    "interpretation": "Conjunto de fatores associado a possibilidade importante de violência grave.",
+    "minimum_response": "Orientação prioritária para rede especializada, plano de segurança imediato, busca de local/apoio seguro quando necessário e encaminhamento para medidas protetivas e serviços competentes.",
+    "mandatory_categories": ["rede_especializada_prioritaria", "plano_seguranca_imediato", "local_seguro", "encaminhamento_mpu"],
+    "headline": "Pelo que você contou, há sinais de risco alto de violência grave. É importante buscar apoio especializado com prioridade.",
+    "fonar_mapping_hypothesis": "Aproxima-se da categoria 'grave' do Guia FONAR (hipótese a revisar).",
+    "source_ids": ["S-PROTEGE", "S-FONAR-GUIA"]
+  },
+  {
+    "level": 4,
+    "key": "critico",
+    "name": "Crítico / iminente",
+    "interpretation": "Elementos que sugerem perigo imediato ou muito elevado.",
+    "minimum_response": "Mensagem de emergência objetiva, orientação para buscar local seguro sem confronto com o agressor, acionar a Polícia Militar pelo 190 quando houver emergência e facilitar contato com a rede de proteção.",
+    "mandatory_categories": ["emergencia_190", "local_seguro_sem_confronto", "contato_rede"],
+    "headline": "Pelo que você contou, sua situação pode ser de perigo muito alto. Sua segurança vem primeiro.",
+    "fonar_mapping_hypothesis": "Aproxima-se da categoria 'extremo' do Guia FONAR, somada ao perigo imediato relatado (hipótese a revisar).",
+    "source_ids": ["S-PROTEGE", "S-FONAR-GUIA"]
+  }
+]

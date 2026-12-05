@@ -1,0 +1,253 @@
+[
+  {
+    "id": "emergencia",
+    "label": "Ajuda de emergência",
+    "description": "Perigo imediato ou muito elevado: canal de emergência sempre presente, fora da otimização.",
+    "trigger": {
+      "any": [
+        {
+          "level_gte": 4
+        },
+        {
+          "confirmed": "perigo_imediato"
+        }
+      ]
+    },
+    "weight": 100,
+    "mandatory_channel_id": "svc_190"
+  },
+  {
+    "id": "orientacao",
+    "label": "Orientação e encaminhamento",
+    "description": "Informação sobre direitos e sobre a rede; sempre disponível.",
+    "trigger": {
+      "always": true
+    },
+    "weight": 3,
+    "mandatory_channel_id": "svc_180"
+  },
+  {
+    "id": "rede_especializada",
+    "label": "Atendimento especializado à mulher",
+    "description": "Acolhimento psicossocial e acompanhamento pela rede especializada.",
+    "trigger": {
+      "level_gte": 2
+    },
+    "weight": 8,
+    "mandatory_channel_id": null
+  },
+  {
+    "id": "medida_protetiva",
+    "label": "Medida protetiva de urgência",
+    "description": "Registro de ocorrência e pedido de medidas protetivas (Lei Maria da Penha).",
+    "trigger": {
+      "level_gte": 2
+    },
+    "weight": 8,
+    "mandatory_channel_id": null
+  },
+  {
+    "id": "orientacao_juridica",
+    "label": "Orientação jurídica",
+    "description": "Direitos, medidas protetivas, separação, guarda e pensão.",
+    "trigger": {
+      "level_gte": 2
+    },
+    "weight": 5,
+    "mandatory_channel_id": null
+  },
+  {
+    "id": "apoio_social",
+    "label": "Apoio social",
+    "description": "Assistência social, benefícios e apoio para autonomia financeira.",
+    "trigger": {
+      "any": [
+        {
+          "confirmed": "dependencia_financeira"
+        },
+        {
+          "confirmed": "controle_financeiro"
+        },
+        {
+          "all": [
+            {
+              "level_gte": 3
+            },
+            {
+              "denied": "lugar_seguro"
+            }
+          ]
+        },
+        {
+          "all": [
+            {
+              "level_gte": 2
+            },
+            {
+              "any": [
+                {
+                  "confirmed": "casa_do_agressor"
+                },
+                {
+                  "confirmed": "sem_renda"
+                },
+                {
+                  "confirmed": "documentos_retidos"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "weight": 4,
+    "mandatory_channel_id": null
+  },
+  {
+    "id": "saude",
+    "label": "Cuidado de saúde",
+    "description": "Atendimento a lesões e avaliação após tentativa de estrangulamento.",
+    "trigger": {
+      "any": [
+        {
+          "confirmed": "agressao_grave"
+        },
+        {
+          "confirmed": "estrangulamento"
+        }
+      ]
+    },
+    "weight": 7,
+    "mandatory_channel_id": null
+  },
+  {
+    "id": "saude_violencia_sexual",
+    "label": "Atendimento de saúde após violência sexual",
+    "description": "Atendimento integral, profilaxias e contracepção de emergência (Lei 12.845/2013).",
+    "trigger": {
+      "confirmed": "violencia_sexual"
+    },
+    "weight": 9,
+    "mandatory_channel_id": null
+  },
+  {
+    "id": "fiscalizacao_mpu",
+    "label": "Acompanhamento de medida protetiva",
+    "description": "Fiscalização e resposta ao descumprimento de medida protetiva.",
+    "trigger": {
+      "confirmed": "descumpriu_mpu"
+    },
+    "weight": 7,
+    "mandatory_channel_id": null
+  },
+  {
+    "id": "acolhimento",
+    "label": "Local seguro ou acolhimento",
+    "description": "Encaminhamento para acolhimento temporário pela rede (endereços sigilosos não são exibidos).",
+    "trigger": {
+      "all": [
+        {
+          "level_gte": 3
+        },
+        {
+          "any": [
+            {
+              "denied": "lugar_seguro"
+            },
+            {
+              "confirmed": "aceita_abrigo"
+            }
+          ]
+        }
+      ]
+    },
+    "weight": 9,
+    "mandatory_channel_id": null
+  },
+  {
+    "id": "protecao_filhos",
+    "label": "Proteção das crianças",
+    "description": "Apoio para incluir filhos menores no plano de proteção.",
+    "trigger": {
+      "any": [
+        {
+          "all": [
+            {
+              "confirmed": "filhos_menores"
+            },
+            {
+              "any": [
+                {
+                  "confirmed": "agressao_terceiros"
+                },
+                {
+                  "confirmed": "filhos_presenciaram"
+                },
+                {
+                  "confirmed": "conflito_guarda"
+                },
+                {
+                  "confirmed": "psi_ameaca_filhos"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "confirmed": "criancas_em_risco"
+        }
+      ]
+    },
+    "weight": 6,
+    "mandatory_channel_id": null
+  },
+  {
+    "id": "protecao_pessoa_idosa",
+    "label": "Proteção da pessoa idosa",
+    "description": "Violência contra mulher com 60 anos ou mais: proteção específica do Estatuto da Pessoa Idosa.",
+    "trigger": {
+      "confirmed": "vitima_idosa"
+    },
+    "weight": 6,
+    "mandatory_channel_id": null
+  },
+  {
+    "id": "protecao_crianca_adolescente",
+    "label": "Proteção de criança ou adolescente",
+    "description": "Vítima com menos de 18 anos: proteção integral do ECA e comunicação ao Conselho Tutelar.",
+    "trigger": {
+      "confirmed": "vitima_menor"
+    },
+    "weight": 8,
+    "mandatory_channel_id": null
+  },
+  {
+    "id": "apoio_emocional",
+    "label": "Apoio emocional",
+    "description": "Sofrimento emocional relatado no aprofundamento (medo, tristeza, ansiedade, culpa, pensamentos de se machucar).",
+    "trigger": {
+      "any": [
+        {
+          "confirmed": "medo_constante"
+        },
+        {
+          "confirmed": "tristeza"
+        },
+        {
+          "confirmed": "ansiedade"
+        },
+        {
+          "confirmed": "culpa_vergonha"
+        },
+        {
+          "confirmed": "pensamentos_se_machucar"
+        },
+        {
+          "confirmed": "sono_dificil"
+        }
+      ]
+    },
+    "weight": 5,
+    "mandatory_channel_id": null
+  }
+]

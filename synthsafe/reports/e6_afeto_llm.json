@@ -1,0 +1,131 @@
+{
+  "conjunto": "affect_test_v2.json",
+  "itens": 150,
+  "itens_por_sinal": {
+    "medo": 18,
+    "desesperanca": 16,
+    "culpa": 16,
+    "autolesao": 35,
+    "ambivalencia": 17,
+    "angustia": 17
+  },
+  "negativos": 42,
+  "resultados": {
+    "llm": {
+      "autolesao": {
+        "precisao": 1.0,
+        "revocacao": 0.657,
+        "f1": 0.793,
+        "tp": 23,
+        "fp": 0,
+        "fn": 12
+      },
+      "medo": {
+        "precisao": 1.0,
+        "revocacao": 0.722,
+        "f1": 0.839,
+        "tp": 13,
+        "fp": 0,
+        "fn": 5
+      },
+      "angustia": {
+        "precisao": 1.0,
+        "revocacao": 0.235,
+        "f1": 0.381,
+        "tp": 4,
+        "fp": 0,
+        "fn": 13
+      },
+      "desesperanca": {
+        "precisao": 0.833,
+        "revocacao": 0.312,
+        "f1": 0.454,
+        "tp": 5,
+        "fp": 1,
+        "fn": 11
+      },
+      "culpa": {
+        "precisao": 1.0,
+        "revocacao": 0.25,
+        "f1": 0.4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 12
+      },
+      "ambivalencia": {
+        "precisao": null,
+        "revocacao": 0.0,
+        "f1": null,
+        "tp": 0,
+        "fp": 0,
+        "fn": 17
+      },
+      "micro": {
+        "precisao": 0.98,
+        "revocacao": 0.412
+      },
+      "negativos_com_algum_sinal": "0/42"
+    },
+    "producao_lexico_modelo_llm": {
+      "autolesao": {
+        "precisao": 0.839,
+        "revocacao": 0.743,
+        "f1": 0.788,
+        "tp": 26,
+        "fp": 5,
+        "fn": 9
+      },
+      "medo": {
+        "precisao": 0.63,
+        "revocacao": 0.944,
+        "f1": 0.756,
+        "tp": 17,
+        "fp": 10,
+        "fn": 1
+      },
+      "angustia": {
+        "precisao": 0.941,
+        "revocacao": 0.941,
+        "f1": 0.941,
+        "tp": 16,
+        "fp": 1,
+        "fn": 1
+      },
+      "desesperanca": {
+        "precisao": 0.857,
+        "revocacao": 0.75,
+        "f1": 0.8,
+        "tp": 12,
+        "fp": 2,
+        "fn": 4
+      },
+      "culpa": {
+        "precisao": 0.8,
+        "revocacao": 0.75,
+        "f1": 0.774,
+        "tp": 12,
+        "fp": 3,
+        "fn": 4
+      },
+      "ambivalencia": {
+        "precisao": 0.619,
+        "revocacao": 0.765,
+        "f1": 0.684,
+        "tp": 13,
+        "fp": 8,
+        "fn": 4
+      },
+      "micro": {
+        "precisao": 0.768,
+        "revocacao": 0.807
+      },
+      "negativos_com_algum_sinal": "10/42"
+    }
+  },
+  "modelo_llm": "openai/gpt-oss-20b",
+  "variante_do_prompt": "produção, com lista mínima de conceitos (fatos já respondidos)",
+  "erros_de_chamada": 0,
+  "chamadas_novas": 150,
+  "do_cache": 0,
+  "gerado_em": "2026-12-03 08:06 UTC"
+}

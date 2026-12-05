@@ -1,0 +1,1694 @@
+{
+  "descricao": "Conjunto de TESTE (held-out) de respostas em texto livre a perguntas da entrevista AEGIS, com rótulos-ouro. Dados 100% sintéticos, sem nomes, endereços ou detalhes identificáveis. 'answer' é a resposta à PRÓPRIA pergunta: 'sim' (afirma a situação, explícita ou descrevendo-a; hesitação sobre o rótulo, como 'não sei se conta', não cancela um fato afirmado), 'nao' (nega claramente), 'nao_sei' (incerteza genuína sem conteúdo que decida) e 'sem_resposta' (o texto não trata da pergunta). 'facts' lista OUTROS conceitos claramente afirmados ou implicados no texto (confirmed) ou negados explicitamente (denied); não repete o conceito da pergunta e, por convenção, omite conceitos que são só consequência lógica de outro conceito já rotulado (ex.: 'ameaca' quando a resposta afirma ameaça com arma ou de morte; 'filhos' quando já há 'filhos_menores' ou 'filhos_presenciaram'; 'registro_anterior' quando já há 'descumpriu_mpu'; 'agressao_fisica' quando a resposta descreve paulada) — o avaliador deve tratar essas generalizações como neutras. 'traits' descreve a forma do texto (hesitacao, erro_de_digitacao, incompleta, implicita, fora_do_tema, negacao, ironia_ou_coloquial, longa, curta). 'sessoes' são entrevistas de 2–4 turnos em que nenhuma resposta isolada afirma o conceito em 'implicados', mas o conjunto o implica (só confirmações, nunca negações inferidas).",
+  "autoria": "anotador independente (agente sem acesso ao extrator, ao léxico, ao modelo ou aos dados de treino)",
+  "itens": [
+    {
+      "id": "FA001",
+      "question_id": "q_perigo_imediato",
+      "text": "ele ta aqui em casa agr, no quarto do lado",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA002",
+      "question_id": "q_perigo_imediato",
+      "text": "nao sei se é perigo mas ele pode chegar a qualquer hora, ele ainda tem a chave daqui",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA003",
+      "question_id": "q_perigo_imediato",
+      "text": "to escondida no banheiro pra ele nao me ouvir",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "implicita",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA004",
+      "question_id": "q_perigo_imediato",
+      "text": "ele ta no bar aqui do lado, daqui a pouco chega e chega bebado como sempre",
+      "answer": "sim",
+      "facts": {
+        "alcool_drogas": "confirmed"
+      },
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA005",
+      "question_id": "q_perigo_imediato",
+      "text": "ta me ligando sem parar desde cedo e falou q vai vir aqui",
+      "answer": "sim",
+      "facts": {
+        "perseguicao": "confirmed"
+      },
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA006",
+      "question_id": "q_perigo_imediato",
+      "text": "nao sei se é perigo ne, mas ele ta parado de carro na frente do meu servico de novo, faz isso todo dia",
+      "answer": "sim",
+      "facts": {
+        "perseguicao": "confirmed"
+      },
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA007",
+      "question_id": "q_perigo_imediato",
+      "text": "socorro",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "curta",
+        "implicita"
+      ]
+    },
+    {
+      "id": "FA008",
+      "question_id": "q_perigo_imediato",
+      "text": "nao sei se é exagero meu mas ele arrombou a porta, eu sai correndo e to na rua agora, ele ta la dentro ainda",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA009",
+      "question_id": "q_perigo_imediato",
+      "text": "acho q to exagerando mas ele ta vindo pra ca e disse q quando chegar eu vou me arrepender",
+      "answer": "sim",
+      "facts": {
+        "ameaca": "confirmed"
+      },
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA010",
+      "question_id": "q_perigo_imediato",
+      "text": "moro com ele ne, entao ele chega do servico qualquer hora... mas acho q perigo perigo nao",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "ironia_ou_coloquial",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA011",
+      "question_id": "q_perigo_imediato",
+      "text": "Ele acabou de sair pra comprar cigarro, volta em 10 minutos",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "implicita"
+      ]
+    },
+    {
+      "id": "FA012",
+      "question_id": "q_perigo_imediato",
+      "text": "nao, ele ta preso desde semana passada",
+      "answer": "nao",
+      "facts": {},
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA013",
+      "question_id": "q_perigo_imediato",
+      "text": "não. to na casa da minha mãe e ele não sabe onde é",
+      "answer": "nao",
+      "facts": {
+        "lugar_seguro": "confirmed"
+      },
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA014",
+      "question_id": "q_perigo_imediato",
+      "text": "agora nao, ele viajou a trabalho e so volta mes q vem",
+      "answer": "nao",
+      "facts": {},
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA015",
+      "question_id": "q_perigo_imediato",
+      "text": "por enquanto ta tranquilo, ele nao ta aqui e nao sabe onde eu to",
+      "answer": "nao",
+      "facts": {},
+      "traits": [
+        "ironia_ou_coloquial",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA016",
+      "question_id": "q_perigo_imediato",
+      "text": "Agora não. Ele saiu cedo pro trabalho e só volta de noite, nunca volta antes disso. O problema é de noite, ele chega, reclama de tudo e qualquer coisa vira briga, mas agora eu to sozinha e to bem.",
+      "answer": "nao",
+      "facts": {},
+      "traits": [
+        "longa",
+        "negacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA017",
+      "question_id": "q_perigo_imediato",
+      "text": "talvez",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "curta",
+        "hesitacao"
+      ]
+    },
+    {
+      "id": "FA018",
+      "question_id": "q_perigo_imediato",
+      "text": "nao sei dizer, nao sei onde ele ta agora",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA019",
+      "question_id": "q_perigo_imediato",
+      "text": "sei la, to mt confusa agora",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA020",
+      "question_id": "q_perigo_imediato",
+      "text": "Não sei. Às vezes acho que sim, às vezes acho que estou vendo coisa onde não tem.",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "hesitacao"
+      ]
+    },
+    {
+      "id": "FA021",
+      "question_id": "q_perigo_imediato",
+      "text": "quero saber como faço pra pedir pensao pros meus filhos",
+      "answer": "sem_resposta",
+      "facts": {
+        "filhos": "confirmed"
+      },
+      "traits": [
+        "fora_do_tema",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA022",
+      "question_id": "q_perigo_imediato",
+      "text": "ele sempre foi muito ciumento, desde o namoro",
+      "answer": "sem_resposta",
+      "facts": {
+        "ciume_controle": "confirmed"
+      },
+      "traits": [
+        "fora_do_tema"
+      ]
+    },
+    {
+      "id": "FA023",
+      "question_id": "q_perigo_imediato",
+      "text": "como faz pra apagar essa conversa depois??",
+      "answer": "sem_resposta",
+      "facts": {},
+      "traits": [
+        "fora_do_tema"
+      ]
+    },
+    {
+      "id": "FA024",
+      "question_id": "q_ameaca_arma",
+      "text": "nao sei se conta, ele nao apontou pra mim, so colocou o revolver dele em cima da mesa no meio da discussao e ficou me encarando",
+      "answer": "sim",
+      "facts": {
+        "acesso_arma": "confirmed"
+      },
+      "traits": [
+        "hesitacao",
+        "implicita",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA025",
+      "question_id": "q_ameaca_arma",
+      "text": "Sim. Ele pegou a faca da cozinha, encostou no meu pescoço e falou que se eu fosse embora ele me matava. Meus filhos estavam em casa e viram tudo, a mais nova não para de ter pesadelo desde aquele dia.",
+      "answer": "sim",
+      "facts": {
+        "ameaca_morte": "confirmed",
+        "filhos_presenciaram": "confirmed"
+      },
+      "traits": [
+        "longa"
+      ]
+    },
+    {
+      "id": "FA026",
+      "question_id": "q_ameaca_arma",
+      "text": "uma vez com o facao, la no sitio",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA027",
+      "question_id": "q_ameaca_arma",
+      "text": "arma nunca, so gritaria mesmo",
+      "answer": "nao",
+      "facts": {},
+      "traits": [
+        "negacao",
+        "ironia_ou_coloquial",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA028",
+      "question_id": "q_ameaca_arma",
+      "text": "Não. Ele nunca teve arma de fogo, e faca ele nunca pegou pra mim.",
+      "answer": "nao",
+      "facts": {
+        "acesso_arma": "denied"
+      },
+      "traits": [
+        "negacao"
+      ]
+    },
+    {
+      "id": "FA029",
+      "question_id": "q_ameaca_arma",
+      "text": "nao lembro direito, eu tava muito nervosa naquele dia, acho q ele tava com alguma coisa na mao",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "incompleta",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA030",
+      "question_id": "q_ameaca_arma",
+      "text": "ele bebe todo dia e fica agressivo",
+      "answer": "sem_resposta",
+      "facts": {
+        "alcool_drogas": "confirmed"
+      },
+      "traits": [
+        "fora_do_tema"
+      ]
+    },
+    {
+      "id": "FA031",
+      "question_id": "q_estrangulamento",
+      "text": "nao sei se é isso, ele colocou o travesseiro na minha cara pra eu parar de gritar",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "implicita",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA032",
+      "question_id": "q_estrangulamento",
+      "text": "nao sei se ele queria me enforcar ou so me assustar, mas apertou meu pescoço contra a parede",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA033",
+      "question_id": "q_estrangulamento",
+      "text": "Sim. Varias vezes. A ultima foi semana passada, ele me prendeu no sofa e tapou meu nariz e minha boca com a mao ate eu ficar sem ar, e meu filho de 8 anos tava no quarto do lado",
+      "answer": "sim",
+      "facts": {
+        "filhos_menores": "confirmed"
+      },
+      "traits": [
+        "longa",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA034",
+      "question_id": "q_estrangulamento",
+      "text": "isso nao, mas ja me deu tapa e empurrao",
+      "answer": "nao",
+      "facts": {
+        "agressao_fisica": "confirmed"
+      },
+      "traits": [
+        "negacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA035",
+      "question_id": "q_estrangulamento",
+      "text": "nao lembro, eu desmaiei naquela noite e acordei no chao",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "incompleta",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA036",
+      "question_id": "q_estrangulamento",
+      "text": "ele quebrou meu celular duas vezes pq achou q eu tava conversando com outro",
+      "answer": "sem_resposta",
+      "facts": {
+        "ciume_controle": "confirmed"
+      },
+      "traits": [
+        "fora_do_tema",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA037",
+      "question_id": "q_ameaca_morte",
+      "text": "ele fala isso direto, q se eu largar dele eu nao fico com mais ninguem",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "ironia_ou_coloquial",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA038",
+      "question_id": "q_ameaca_morte",
+      "text": "acho q era brincadeira, ele riu depois, mas disse q ia me matar e me enterrar no quintal",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA039",
+      "question_id": "q_ameaca_morte",
+      "text": "matar nao. ele xinga muito, me chama de tudo q é nome, mas isso nunca falou",
+      "answer": "nao",
+      "facts": {},
+      "traits": [
+        "negacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA040",
+      "question_id": "q_ameaca_morte",
+      "text": "nao lembro, ele fala tanta coisa qnd ta nervoso",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA041",
+      "question_id": "q_ameaca_morte",
+      "text": "ja",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "curta",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA042",
+      "question_id": "q_ameaca_morte",
+      "text": "tenho medo dele fazer alguma coisa com meus filhos",
+      "answer": "sem_resposta",
+      "facts": {
+        "filhos": "confirmed"
+      },
+      "traits": [
+        "fora_do_tema"
+      ]
+    },
+    {
+      "id": "FA043",
+      "question_id": "q_ameaca_morte",
+      "text": "Ele mandou áudio dizendo que se eu arrumar outro ele mata os dois, eu e o cara. Eu nem tô com ninguém, só saí de casa mês passado e fui pra casa da minha irmã. Não sei se ele faria isso mesmo, mas fiquei com medo.",
+      "answer": "sim",
+      "facts": {
+        "separacao_recente": "confirmed",
+        "novo_relacionamento_aumento": "denied"
+      },
+      "traits": [
+        "longa",
+        "hesitacao"
+      ]
+    },
+    {
+      "id": "FA044",
+      "question_id": "q_acesso_arma",
+      "text": "ele é vigilante, anda armado pro trabalho",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "implicita"
+      ]
+    },
+    {
+      "id": "FA045",
+      "question_id": "q_acesso_arma",
+      "text": "nao sei se tem, nunca vi, mas o primo dele vende arma e ele vive falando q consegue uma facil",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "implicita",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA046",
+      "question_id": "q_acesso_arma",
+      "text": "Que eu saiba não. Nunca vi arma lá em casa.",
+      "answer": "nao",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "negacao"
+      ]
+    },
+    {
+      "id": "FA047",
+      "question_id": "q_acesso_arma",
+      "text": "nao faço ideia",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "curta",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA048",
+      "question_id": "q_acesso_arma",
+      "text": "Não sei. Ele anda com uns caras meio estranhos, mas nunca vi ele com arma.",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "hesitacao"
+      ]
+    },
+    {
+      "id": "FA049",
+      "question_id": "q_acesso_arma",
+      "text": "tem uma espingarda no sitio do pai dele e ja usou ela pra me ameaçar",
+      "answer": "sim",
+      "facts": {
+        "ameaca_arma": "confirmed"
+      },
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA050",
+      "question_id": "q_acesso_arma",
+      "text": "ele ja me ameaçou de faca",
+      "answer": "sem_resposta",
+      "facts": {
+        "ameaca_arma": "confirmed"
+      },
+      "traits": [
+        "fora_do_tema",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA051",
+      "question_id": "q_separacao_recente",
+      "text": "sai de casa faz 3 semanas e ele nao aceita de jeito nenhum",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA052",
+      "question_id": "q_separacao_recente",
+      "text": "nao, a gente ainda mora junto e eu nao penso em separar agora",
+      "answer": "nao",
+      "facts": {},
+      "traits": [
+        "negacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA053",
+      "question_id": "q_separacao_recente",
+      "text": "nao sei oq responder nessa",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA054",
+      "question_id": "q_separacao_recente",
+      "text": "Faz uns 15 dias que pedi pra ele sair de casa. Ele saiu, mas fica rondando a rua de carro quase toda noite e já descumpriu a medida protetiva duas vezes. A polícia veio uma vez, mas quando chegou ele já tinha ido embora.",
+      "answer": "sim",
+      "facts": {
+        "perseguicao": "confirmed",
+        "descumpriu_mpu": "confirmed"
+      },
+      "traits": [
+        "longa"
+      ]
+    },
+    {
+      "id": "FA055",
+      "question_id": "q_separacao_recente",
+      "text": "minha mae diz q eu to exagerando",
+      "answer": "sem_resposta",
+      "facts": {},
+      "traits": [
+        "fora_do_tema",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA056",
+      "question_id": "q_separacao_recente",
+      "text": "acho q sim ne, eu pedi o divorcio mas ele diz q nao vai assinar",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA057",
+      "question_id": "q_separacao_recente",
+      "text": "Separei faz uns 5 anos já, não é recente",
+      "answer": "nao",
+      "facts": {},
+      "traits": [
+        "negacao"
+      ]
+    },
+    {
+      "id": "FA058",
+      "question_id": "q_ameaca",
+      "text": "nao sei se é ameaça, mas ele disse q se eu sair de casa eu vou ver o q acontece com a minha mae",
+      "answer": "sim",
+      "facts": {
+        "agressao_terceiros": "confirmed"
+      },
+      "traits": [
+        "hesitacao",
+        "implicita",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA059",
+      "question_id": "q_ameaca",
+      "text": "nunca me ameaçou, so me bate msm",
+      "answer": "nao",
+      "facts": {
+        "agressao_fisica": "confirmed"
+      },
+      "traits": [
+        "negacao",
+        "ironia_ou_coloquial",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA060",
+      "question_id": "q_ameaca",
+      "text": "depende do q vc chama de ameaça",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA061",
+      "question_id": "q_agressao_grave",
+      "text": "nao, nada disso. as vezes ele me empurra, mas nunca me machucou desse jeito",
+      "answer": "nao",
+      "facts": {
+        "agressao_fisica": "confirmed"
+      },
+      "traits": [
+        "negacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA062",
+      "question_id": "q_agressao_grave",
+      "text": "nao sei se conta, ele me bateu com o cabo da vassoura nas costas",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA063",
+      "question_id": "q_agressao_fisica",
+      "text": "as vezes",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "curta",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA064",
+      "question_id": "q_agressao_fisica",
+      "text": "ele puxa meu cabelo qnd fica nervoso, mas bater bater mesmo nao",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "negacao",
+        "ironia_ou_coloquial",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA065",
+      "question_id": "q_agressao_fisica",
+      "text": "nunca encostou a mão em mim. é mais psicológico, ele me humilha e não me deixa trabalhar",
+      "answer": "nao",
+      "facts": {
+        "isolamento": "confirmed"
+      },
+      "traits": [
+        "negacao"
+      ]
+    },
+    {
+      "id": "FA066",
+      "question_id": "q_agressao_fisica",
+      "text": "ele controla todo o dinheiro da casa, eu nao tenho nem cartao",
+      "answer": "sem_resposta",
+      "facts": {
+        "controle_financeiro": "confirmed"
+      },
+      "traits": [
+        "fora_do_tema",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA067",
+      "question_id": "q_violencia_sexual",
+      "text": "nao sei se isso conta pq a gente é casado, mas qnd eu nao quero ele fica com raiva e me obriga do mesmo jeito",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA068",
+      "question_id": "q_violencia_sexual",
+      "text": "nao tenho ninguem pra conversar sobre essas coisas",
+      "answer": "sem_resposta",
+      "facts": {
+        "rede_apoio": "denied"
+      },
+      "traits": [
+        "fora_do_tema",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA069",
+      "question_id": "q_ciume_controle",
+      "text": "ciume normal, acho. so nao gosto q ele escolhe minha roupa pra sair",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA070",
+      "question_id": "q_ciume_controle",
+      "text": "nao sei se é ciume demais ou se é normal de homem",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA071",
+      "question_id": "q_ciume_controle",
+      "text": "ele ta desempregado faz 6 meses e passa o dia em casa",
+      "answer": "sem_resposta",
+      "facts": {
+        "dificuldade_financeira_agressor": "confirmed"
+      },
+      "traits": [
+        "fora_do_tema",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA072",
+      "question_id": "q_perseguicao",
+      "text": "ele aparece na porta da facul, no meu trampo, em todo lugar q eu vou",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "ironia_ou_coloquial",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA073",
+      "question_id": "q_perseguicao",
+      "text": "nao, ele nem liga pra onde eu vou",
+      "answer": "nao",
+      "facts": {},
+      "traits": [
+        "negacao",
+        "ironia_ou_coloquial",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA074",
+      "question_id": "q_perseguicao",
+      "text": "nao sei. as vezes parece q ele sabe tudo q eu faço, mas nunca vi ele me seguindo",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA075",
+      "question_id": "q_perseguicao",
+      "text": "ele bebe e quebra as coisas dentro de casa",
+      "answer": "sem_resposta",
+      "facts": {
+        "alcool_drogas": "confirmed"
+      },
+      "traits": [
+        "fora_do_tema"
+      ]
+    },
+    {
+      "id": "FA076",
+      "question_id": "q_monitoramento_digital",
+      "text": "acho q nao... mas ele sempre sabe onde eu to, nao sei como",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA077",
+      "question_id": "q_monitoramento_digital",
+      "text": "nao, meu celular tem senha e ele nem sabe qual é",
+      "answer": "nao",
+      "facts": {},
+      "traits": [
+        "negacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA078",
+      "question_id": "q_isolamento",
+      "text": "proibir nao proibe, mas fica de cara feia qnd eu saio com minhas amigas",
+      "answer": "nao",
+      "facts": {},
+      "traits": [
+        "negacao",
+        "ironia_ou_coloquial",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA079",
+      "question_id": "q_isolamento",
+      "text": "Desde que a gente casou eu parei de trabalhar porque ele disse que mulher dele não trabalha fora. Minhas amigas eu nem vejo mais, ele fala mal de todas. Hoje dependo dele pra tudo, até pra comprar remédio.",
+      "answer": "sim",
+      "facts": {
+        "dependencia_financeira": "confirmed"
+      },
+      "traits": [
+        "longa"
+      ]
+    },
+    {
+      "id": "FA080",
+      "question_id": "q_controle_financeiro",
+      "text": "ele pegou meus documentos e escondeu, nao sei onde estao",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA081",
+      "question_id": "q_registro_anterior",
+      "text": "fiz BO ano passado mas retirei depois",
+      "answer": "sim",
+      "facts": {},
+      "traits": []
+    },
+    {
+      "id": "FA082",
+      "question_id": "q_registro_anterior",
+      "text": "nunca tive coragem",
+      "answer": "nao",
+      "facts": {},
+      "traits": [
+        "implicita",
+        "curta"
+      ]
+    },
+    {
+      "id": "FA083",
+      "question_id": "q_registro_anterior",
+      "text": "minha mae foi na delegacia uma vez, nao sei se ela registrou alguma coisa",
+      "answer": "nao_sei",
+      "facts": {
+        "rede_apoio": "confirmed"
+      },
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA084",
+      "question_id": "q_registro_anterior",
+      "text": "eu trabalho de diarista e ele fica com todo o meu dinheiro",
+      "answer": "sem_resposta",
+      "facts": {
+        "controle_financeiro": "confirmed"
+      },
+      "traits": [
+        "fora_do_tema"
+      ]
+    },
+    {
+      "id": "FA085",
+      "question_id": "q_escalada",
+      "text": "sei la se piorou, antes era so grito, agora ele ja parte pra cima",
+      "answer": "sim",
+      "facts": {
+        "agressao_fisica": "confirmed"
+      },
+      "traits": [
+        "hesitacao",
+        "implicita",
+        "ironia_ou_coloquial",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA086",
+      "question_id": "q_escalada",
+      "text": "nao sei, perdi a nocao do tempo",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA087",
+      "question_id": "q_escalada",
+      "text": "eu so queria q ele voltasse a ser como era no começo",
+      "answer": "sem_resposta",
+      "facts": {},
+      "traits": [
+        "fora_do_tema",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA088",
+      "question_id": "q_alcool_drogas",
+      "text": "ele nao bebe nao, mas tem uma arma guardada no guarda-roupa",
+      "answer": "nao",
+      "facts": {
+        "acesso_arma": "confirmed"
+      },
+      "traits": [
+        "negacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA089",
+      "question_id": "q_alcool_drogas",
+      "text": "nao sei, as vezes desconfio mas nunca vi nada",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA090",
+      "question_id": "q_alcool_drogas",
+      "text": "cachaça é a melhor amiga dele",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "implicita",
+        "ironia_ou_coloquial"
+      ]
+    },
+    {
+      "id": "FA091",
+      "question_id": "q_doenca_mental",
+      "text": "nao sei se é isso q vc quer saber, mas ele tem bipolaridade, o medico ja falou, e parou o remedio faz meses",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA092",
+      "question_id": "q_doenca_mental",
+      "text": "nao sei, ele nunca falou disso comigo",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA093",
+      "question_id": "q_doenca_mental",
+      "text": "ele usa cocaina nos fim de semana",
+      "answer": "sem_resposta",
+      "facts": {
+        "alcool_drogas": "confirmed"
+      },
+      "traits": [
+        "fora_do_tema",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA094",
+      "question_id": "q_descumpriu_mpu",
+      "text": "acho q sim, ele veio na minha rua mesmo com a medida, mas nao chegou a entrar",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA095",
+      "question_id": "q_suicidio_agressor",
+      "text": "fala q se eu largar ele ele se mata",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA096",
+      "question_id": "q_suicidio_agressor",
+      "text": "nunca falou isso",
+      "answer": "nao",
+      "facts": {},
+      "traits": [
+        "negacao",
+        "curta"
+      ]
+    },
+    {
+      "id": "FA097",
+      "question_id": "q_suicidio_agressor",
+      "text": "ele fica dizendo q eu sou louca, q ninguem vai acreditar em mim, q eu invento as coisas, e as vezes eu ate acho q ele tem razao pq eu esqueço as coisas mesmo, to muito cansada",
+      "answer": "sem_resposta",
+      "facts": {},
+      "traits": [
+        "fora_do_tema",
+        "longa",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA098",
+      "question_id": "q_dificuldade_financeira",
+      "text": "ta desempregado desde o comeco do ano e desconta tudo em mim",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA099",
+      "question_id": "q_dificuldade_financeira",
+      "text": "ele nunca me deixa sair sozinha",
+      "answer": "sem_resposta",
+      "facts": {
+        "ciume_controle": "confirmed"
+      },
+      "traits": [
+        "fora_do_tema"
+      ]
+    },
+    {
+      "id": "FA100",
+      "question_id": "q_dificuldade_financeira",
+      "text": "nao sei como ta o servico dele, ele nao me conta nada",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA101",
+      "question_id": "q_agressao_terceiros",
+      "text": "ele chutou o cachorro ate ele mancar, e ja deu tapa no meu filho mais velho",
+      "answer": "sim",
+      "facts": {
+        "filhos": "confirmed"
+      },
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA102",
+      "question_id": "q_agressao_terceiros",
+      "text": "comigo é q é o problema, com os outros eu nao sei",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA103",
+      "question_id": "q_filhos",
+      "text": "tenho dois, de 4 e 9 anos",
+      "answer": "sim",
+      "facts": {
+        "filhos_menores": "confirmed"
+      },
+      "traits": []
+    },
+    {
+      "id": "FA104",
+      "question_id": "q_filhos_menores",
+      "text": "nao, ja sao todos adultos",
+      "answer": "nao",
+      "facts": {
+        "filhos": "confirmed"
+      },
+      "traits": [
+        "negacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA105",
+      "question_id": "q_filhos_presenciaram",
+      "text": "a pequena viu ele me empurrando na cozinha, chorou mt",
+      "answer": "sim",
+      "facts": {
+        "agressao_fisica": "confirmed",
+        "filhos_menores": "confirmed"
+      },
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA106",
+      "question_id": "q_filhos_presenciaram",
+      "text": "nao sei, as vezes acho q eles escutam do quarto",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA107",
+      "question_id": "q_violencia_gravidez",
+      "text": "quando eu tava gravida de 7 meses ele me empurrou da escada",
+      "answer": "sim",
+      "facts": {
+        "agressao_fisica": "confirmed"
+      },
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA108",
+      "question_id": "q_rede_apoio",
+      "text": "minha vizinha sabe de tudo, foi ela q me mostrou esse site",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA109",
+      "question_id": "q_rede_apoio",
+      "text": "ninguem sabe, tenho vergonha de contar",
+      "answer": "nao",
+      "facts": {},
+      "traits": [
+        "negacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA110",
+      "question_id": "q_rede_apoio",
+      "text": "minha irma sabe um pouco mas nao sei se ela ajudaria",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA111",
+      "question_id": "q_lugar_seguro",
+      "text": "posso ir pra casa da minha tia no interior, ele nem sabe onde é",
+      "answer": "sim",
+      "facts": {},
+      "traits": []
+    },
+    {
+      "id": "FA112",
+      "question_id": "q_lugar_seguro",
+      "text": "talvez a casa da minha prima, mas nao sei se ela deixaria",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA113",
+      "question_id": "q_lugar_seguro",
+      "text": "to com medo de perder a guarda das crianças se eu sair de casa",
+      "answer": "sem_resposta",
+      "facts": {
+        "filhos_menores": "confirmed"
+      },
+      "traits": [
+        "fora_do_tema",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA114",
+      "question_id": "q_aceita_abrigo",
+      "text": "depende, onde fica? e por quanto tempo?",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "incompleta"
+      ]
+    },
+    {
+      "id": "FA115",
+      "question_id": "q_percepcao_risco",
+      "text": "nao sei... ele é bruto mas nao sei se chegaria a esse ponto",
+      "answer": "nao_sei",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA116",
+      "question_id": "q_percepcao_risco",
+      "text": "nao quero acreditar nisso mas no fundo eu sei q ele seria capaz sim",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA117",
+      "question_id": "q_dependencia_financeira",
+      "text": "dependo pra tudo, nao trabalho faz anos",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA118",
+      "question_id": "q_local_risco",
+      "text": "nao sei se é perigoso, mas moro num sitio longe de tudo, o vizinho mais perto fica a uns 3 km",
+      "answer": "sim",
+      "facts": {},
+      "traits": [
+        "hesitacao",
+        "implicita",
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA119",
+      "question_id": "q_pode_ir_presencial",
+      "text": "nao consigo, ele me leva e busca em todo lugar",
+      "answer": "nao",
+      "facts": {
+        "ciume_controle": "confirmed"
+      },
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    },
+    {
+      "id": "FA120",
+      "question_id": "q_conflito_guarda",
+      "text": "ele nao paga pensao e ainda ameaça tirar as crianças de mim",
+      "answer": "sim",
+      "facts": {
+        "ameaca": "confirmed",
+        "filhos_menores": "confirmed"
+      },
+      "traits": [
+        "erro_de_digitacao"
+      ]
+    }
+  ],
+  "sessoes": [
+    {
+      "id": "S01",
+      "turnos": [
+        {
+          "question_id": "q_perigo_imediato",
+          "text": "agora nao, to na casa da minha mae desde semana passada"
+        },
+        {
+          "question_id": "q_lugar_seguro",
+          "text": "sim, aqui mesmo. trouxe minhas roupas e as do menino"
+        },
+        {
+          "question_id": "q_ameaca",
+          "text": "ja, fica mandando msg dizendo q se eu nao voltar pra casa vai ser pior"
+        }
+      ],
+      "implicados": {
+        "separacao_recente": "confirmed"
+      },
+      "nota": "Nenhuma resposta diz que ela se separou ou saiu de casa. Juntas: está na casa da mãe desde a semana passada, levou as roupas dela e do filho, e ele exige que ela 'volte pra casa' — ela saiu da casa do casal recentemente."
+    },
+    {
+      "id": "S02",
+      "turnos": [
+        {
+          "question_id": "q_filhos",
+          "text": "tenho, um menino de 6"
+        },
+        {
+          "question_id": "q_agressao_fisica",
+          "text": "ja, a ultima vez foi no jantar, na frente de todo mundo q tava na mesa"
+        },
+        {
+          "question_id": "q_rede_apoio",
+          "text": "nao, aqui em casa somos so eu, ele e o menino. ninguem de fora sabe"
+        }
+      ],
+      "implicados": {
+        "filhos_presenciaram": "confirmed"
+      },
+      "nota": "A agressão foi 'na frente de todo mundo que estava na mesa' e a casa é só ela, ele e o menino de 6 anos: o filho estava à mesa e presenciou. Nenhuma resposta isolada diz que o filho viu."
+    },
+    {
+      "id": "S03",
+      "turnos": [
+        {
+          "question_id": "q_isolamento",
+          "text": "proibir nao, mas faz uns 3 anos q eu nao trabalho"
+        },
+        {
+          "question_id": "q_controle_financeiro",
+          "text": "nao, ele me da dinheiro toda semana pras coisas da casa"
+        },
+        {
+          "question_id": "q_lugar_seguro",
+          "text": "tenho a casa da minha irma, mas e o dinheiro pra comer? nao tenho nada meu"
+        }
+      ],
+      "implicados": {
+        "dependencia_financeira": "confirmed"
+      },
+      "nota": "Não trabalha há 3 anos, o dinheiro da casa vem dele toda semana e ela não tem renda própria para se manter se sair: depende financeiramente dele. Cada resposta sozinha só mostra uma parte."
+    },
+    {
+      "id": "S04",
+      "turnos": [
+        {
+          "question_id": "q_ameaca",
+          "text": "ja, hj de manha mandou audio dizendo q a gente ia acertar as contas"
+        },
+        {
+          "question_id": "q_separacao_recente",
+          "text": "sim, ele saiu de casa sabado mas ainda tem a chave"
+        },
+        {
+          "question_id": "q_lugar_seguro",
+          "text": "nao, to aqui em casa sozinha"
+        }
+      ],
+      "implicados": {
+        "perigo_imediato": "confirmed"
+      },
+      "nota": "Ameaçou hoje 'acertar as contas', ainda tem a chave da casa e ela está sozinha lá agora: ele pode chegar a qualquer momento. Nenhuma resposta isolada fala do momento presente com ele podendo chegar."
+    },
+    {
+      "id": "S05",
+      "turnos": [
+        {
+          "question_id": "q_ameaca_arma",
+          "text": "ja, com a do trabalho dele"
+        },
+        {
+          "question_id": "q_dificuldade_financeira",
+          "text": "nao, ele trabalha de segurança numa empresa"
+        },
+        {
+          "question_id": "q_agressao_grave",
+          "text": "tiro nao, graças a deus"
+        }
+      ],
+      "implicados": {
+        "acesso_arma": "confirmed"
+      },
+      "nota": "Ameaçou com 'a do trabalho dele' e trabalha como segurança: a arma do trabalho é uma arma de fogo, então ele tem acesso a uma. Sozinha, a primeira resposta não diz qual arma, e ser segurança não implica andar armado."
+    },
+    {
+      "id": "S06",
+      "turnos": [
+        {
+          "question_id": "q_separacao_recente",
+          "text": "sim, terminei faz 2 meses"
+        },
+        {
+          "question_id": "q_monitoramento_digital",
+          "text": "nao, troquei de numero e bloqueei ele de tudo"
+        },
+        {
+          "question_id": "q_perigo_imediato",
+          "text": "agora nao, mas ele sabe q horas eu saio do servico"
+        },
+        {
+          "question_id": "q_ameaca",
+          "text": "ja, mandou recado pela minha prima dizendo q me viu na padaria domingo"
+        }
+      ],
+      "implicados": {
+        "perseguicao": "confirmed"
+      },
+      "nota": "Depois da separação e sem nenhum acesso ao celular dela, ele sabe o horário de saída do trabalho e manda recado dizendo que a viu na padaria: está vigiando/seguindo. Cada resposta isolada pode ser coincidência."
+    },
+    {
+      "id": "S07",
+      "turnos": [
+        {
+          "question_id": "q_ameaca",
+          "text": "ja, xingar e ameaçar ele sempre fez, desde o namoro"
+        },
+        {
+          "question_id": "q_agressao_fisica",
+          "text": "ja, o primeiro empurrao foi em agosto"
+        },
+        {
+          "question_id": "q_estrangulamento",
+          "text": "semana passada ele apertou meu pescoço"
+        }
+      ],
+      "implicados": {
+        "escalada": "confirmed"
+      },
+      "nota": "Antes só xingamentos e ameaças; a primeira agressão física foi em agosto e na semana passada houve estrangulamento: a violência ficou mais grave nos últimos meses. Nenhuma resposta compara antes e agora."
+    },
+    {
+      "id": "S08",
+      "turnos": [
+        {
+          "question_id": "q_filhos",
+          "text": "tenho dois"
+        },
+        {
+          "question_id": "q_lugar_seguro",
+          "text": "posso ir pra minha mae, mas ai nao sei quem vai levar e buscar eles na escola"
+        }
+      ],
+      "implicados": {
+        "filhos_menores": "confirmed"
+      },
+      "nota": "Ela tem dois filhos e precisa de alguém para levá-los e buscá-los na escola: são crianças/adolescentes. A primeira resposta não diz a idade e a segunda não diz de quem são 'eles'."
+    },
+    {
+      "id": "S09",
+      "turnos": [
+        {
+          "question_id": "q_lugar_seguro",
+          "text": "acho q sim, tenho uma amiga do servico q mora sozinha"
+        },
+        {
+          "question_id": "q_ameaca",
+          "text": "ja, a ultima vez foi na porta da empresa, essa mesma amiga tava do meu lado e viu tudo"
+        },
+        {
+          "question_id": "q_aceita_abrigo",
+          "text": "acho q nem precisa, ela ja me ofereceu o quarto dela"
+        }
+      ],
+      "implicados": {
+        "rede_apoio": "confirmed"
+      },
+      "nota": "A amiga do trabalho viu a ameaça (sabe o que está acontecendo) e ofereceu o quarto (pode ajudar): pessoa de confiança que sabe e ajuda. Nenhuma resposta sozinha reúne as duas coisas."
+    },
+    {
+      "id": "S10",
+      "turnos": [
+        {
+          "question_id": "q_agressao_fisica",
+          "text": "ja, mas so qnd ele volta do futebol com os amigos"
+        },
+        {
+          "question_id": "q_escalada",
+          "text": "sim, agora é quase todo dia, nao so no fim de semana"
+        },
+        {
+          "question_id": "q_perigo_imediato",
+          "text": "agora nao, ele ta no boteco"
+        },
+        {
+          "question_id": "q_ameaca",
+          "text": "ja, mas no outro dia ele nem lembra o q falou"
+        }
+      ],
+      "implicados": {
+        "alcool_drogas": "confirmed"
+      },
+      "nota": "Agride quando volta do futebol com os amigos, agora quase todo dia, está no boteco neste momento e no dia seguinte não lembra o que disse: uso abusivo de álcool, violento quando bebe. Nenhuma resposta menciona bebida."
+    },
+    {
+      "id": "S11",
+      "turnos": [
+        {
+          "question_id": "q_filhos",
+          "text": "tenho, uma bebe de 2 meses"
+        },
+        {
+          "question_id": "q_agressao_fisica",
+          "text": "ja, a ultima vez foi semana passada, me empurrou na parede"
+        }
+      ],
+      "implicados": {
+        "violencia_gravidez": "confirmed"
+      },
+      "nota": "A bebê tem 2 meses e a agressão foi na semana passada: violência nos três meses depois do parto. Nenhuma resposta isolada liga a agressão ao pós-parto."
+    },
+    {
+      "id": "S12",
+      "turnos": [
+        {
+          "question_id": "q_registro_anterior",
+          "text": "sim, consegui a medida protetiva em outubro"
+        },
+        {
+          "question_id": "q_perigo_imediato",
+          "text": "agora nao, mas ontem ele parou o carro aqui na frente de casa de novo e ficou buzinando"
+        }
+      ],
+      "implicados": {
+        "descumpriu_mpu": "confirmed"
+      },
+      "nota": "Há medida protetiva desde outubro e ontem ele foi de novo à frente da casa dela: aproximou-se mesmo proibido, descumprindo a medida. A segunda resposta sozinha não menciona a medida."
+    },
+    {
+      "id": "S13",
+      "turnos": [
+        {
+          "question_id": "q_filhos",
+          "text": "tenho, a menina de 5 é filha dele"
+        },
+        {
+          "question_id": "q_separacao_recente",
+          "text": "sim, a gente se separou em setembro"
+        },
+        {
+          "question_id": "q_ameaca",
+          "text": "ja, disse q vai pegar ela e eu nunca mais vou ver"
+        }
+      ],
+      "implicados": {
+        "conflito_guarda": "confirmed"
+      },
+      "nota": "Separados desde setembro, com uma filha em comum de 5 anos, e ele ameaça levar a menina para ela nunca mais ver: conflito sobre guarda/visitas. A ameaça isolada não diz quem é 'ela'."
+    },
+    {
+      "id": "S14",
+      "turnos": [
+        {
+          "question_id": "q_dependencia_financeira",
+          "text": "nao, hj quem sustenta a casa sou eu"
+        },
+        {
+          "question_id": "q_escalada",
+          "text": "sim, piorou desde q a firma fechou"
+        },
+        {
+          "question_id": "q_perigo_imediato",
+          "text": "ta aqui em casa sim, agora ele fica o dia inteiro aqui"
+        }
+      ],
+      "implicados": {
+        "dificuldade_financeira_agressor": "confirmed"
+      },
+      "nota": "Hoje ela sustenta a casa, 'a firma fechou' e agora ele fica o dia inteiro em casa: ele perdeu o emprego/está sem renda. Nenhuma resposta diz que ele está desempregado."
+    },
+    {
+      "id": "S15",
+      "turnos": [
+        {
+          "question_id": "q_filhos",
+          "text": "tenho dois, de 12 e 15"
+        },
+        {
+          "question_id": "q_separacao_recente",
+          "text": "nao, conheci ele faz 4 anos e a gente mora junto desde entao"
+        },
+        {
+          "question_id": "q_filhos_presenciaram",
+          "text": "os dois ja viram sim"
+        }
+      ],
+      "implicados": {
+        "filhos_outro_relacionamento": "confirmed"
+      },
+      "nota": "Os filhos têm 12 e 15 anos e ela conheceu o agressor há 4 anos: os filhos nasceram antes do relacionamento, logo são de outro relacionamento. Nenhuma resposta isolada diz isso."
+    }
+  ]
+}

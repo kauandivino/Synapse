@@ -1,0 +1,243 @@
+{
+  "patterns_version": "1.0.0",
+  "review_status": "rascunho_revisao_especializada_pendente",
+  "semantics": "Conexões entre eixos: cada padrão junta respostas de eixos diferentes que, juntas, dizem algo que nenhuma diz sozinha. 'presente' quando o mínimo de membros é confirmado (e os requisitos valem); 'sinais' quando há ao menos um membro, abaixo do mínimo. Padrões explicam e orientam o plano; nunca mudam o nível (quem muda o nível são as regras do CORE).",
+  "patterns": [
+    {
+      "id": "controle_coercitivo",
+      "title": "Controle sobre a sua vida",
+      "tone": "risco",
+      "meaning": "Várias formas de controle aparecem juntas: vigiar, isolar, controlar dinheiro, celular e saídas. Juntas, elas vão tirando sua liberdade aos poucos.",
+      "why": "Esse conjunto de controles é um dos sinais mais ligados a violência grave nas avaliações de risco.",
+      "plan_hint": "Seu plano inclui segurança do celular e formas discretas de pedir ajuda.",
+      "min": 3,
+      "members": [
+        {"id": "ciume_controle"},
+        {"id": "isolamento"},
+        {"id": "perseguicao"},
+        {"id": "monitoramento_digital"},
+        {"id": "controle_financeiro"},
+        {"id": "dig_localizacao"},
+        {"id": "psi_trancar"},
+        {"id": "psi_ameaca_filhos"},
+        {"id": "documentos_retidos"}
+      ],
+      "frame_ids": ["crimes_gerais"],
+      "source_ids": ["S-MYHILL2019", "S-CAMPBELL2003", "S-LMP"]
+    },
+    {
+      "id": "periodo_de_risco",
+      "title": "Um momento de mais risco",
+      "tone": "risco",
+      "meaning": "A separação, a tentativa de se afastar e as disputas sobre filhos ou medidas protetivas costumam ser os períodos mais perigosos.",
+      "why": "Separação recente de um parceiro controlador é um dos fatores mais associados a violência grave.",
+      "plan_hint": "Planeje cada passo com antecedência e avise alguém de confiança.",
+      "min": 2,
+      "members": [
+        {"id": "separacao_recente"},
+        {"id": "tentou_sair_reagiu"},
+        {"id": "conflito_guarda"},
+        {"id": "novo_relacionamento_aumento"},
+        {"id": "descumpriu_mpu"},
+        {"id": "quer_sair"},
+        {"id": "obj_sair"}
+      ],
+      "frame_ids": ["lmp"],
+      "source_ids": ["S-CAMPBELL2003", "S-FONAR-CNJ"]
+    },
+    {
+      "id": "intensificacao",
+      "title": "A violência está aumentando",
+      "tone": "risco",
+      "meaning": "A violência ficou mais frequente, mais grave ou aconteceu há pouco tempo.",
+      "why": "Aumento na frequência ou na gravidade é um sinal importante de risco.",
+      "plan_hint": "Vale buscar a rede de proteção logo, sem esperar a próxima vez.",
+      "min": 2,
+      "members": [
+        {"id": "escalada"},
+        {"id": "frequencia_alta"},
+        {"id": "violencia_recente"},
+        {"id": "estrangulamento"},
+        {"id": "ameaca_morte"}
+      ],
+      "frame_ids": [],
+      "source_ids": ["S-CAMPBELL2009", "S-FONAR-CNJ"]
+    },
+    {
+      "id": "ciclo_violencia",
+      "title": "O ciclo que se repete",
+      "tone": "cuidado",
+      "meaning": "Momentos de tensão, explosão e depois desculpas e calma se repetem. É esse ciclo que faz parecer que tudo vai mudar.",
+      "why": "Entender o ciclo ajuda a explicar por que é tão difícil se afastar, e mostra que não é falta de força sua.",
+      "plan_hint": "Use os períodos de calma para preparar seu plano, com discrição.",
+      "min": 2,
+      "members": [
+        {"id": "ciclo_desculpas"},
+        {"id": "ciclo_tensao"},
+        {"id": "ciclo_calmaria"},
+        {"id": "espera_mudanca"},
+        {"id": "tentou_e_voltou"}
+      ],
+      "frame_ids": [],
+      "source_ids": ["S-IMP-CICLO", "S-WALKER1979"]
+    },
+    {
+      "id": "barreiras",
+      "title": "O que dificulta se afastar",
+      "tone": "cuidado",
+      "meaning": "Dinheiro, moradia, documentos, filhos pequenos ou falta de apoio tornam mais difícil sair. Isso não é culpa sua: são barreiras reais, e algumas têm solução prevista em lei.",
+      "why": "Barreiras práticas estão entre os principais motivos para permanecer em uma relação violenta.",
+      "plan_hint": "Seu plano mostra caminhos para cada barreira: auxílio-aluguel, assistência social, documentos e acolhimento.",
+      "min": 2,
+      "members": [
+        {"id": "dependencia_financeira"},
+        {"id": "sem_renda"},
+        {"id": "casa_do_agressor"},
+        {"id": "filhos_menores"},
+        {"id": "rede_apoio", "status": "denied"},
+        {"id": "lugar_seguro", "status": "denied"},
+        {"id": "documentos_retidos"},
+        {"id": "depende_cuidado_agressor"},
+        {"id": "vitima_migrante"},
+        {"id": "medo_de_sair"}
+      ],
+      "frame_ids": ["lmp"],
+      "source_ids": ["S-HELPSEEKING", "S-WHO-LIVES"]
+    },
+    {
+      "id": "filhos_afetados",
+      "title": "As crianças também são afetadas",
+      "tone": "risco",
+      "meaning": "Crianças que presenciam violência, ou que também são ameaçadas, sofrem com ela. A lei reconhece isso como violência contra elas.",
+      "why": "Presenciar violência contra a mãe é reconhecido em lei como violência psicológica contra a criança.",
+      "plan_hint": "Inclua as crianças no plano e nas medidas protetivas.",
+      "min": 1,
+      "members": [
+        {"id": "filhos_presenciaram"},
+        {"id": "criancas_em_risco"},
+        {"id": "psi_ameaca_filhos"},
+        {"id": "conflito_guarda"},
+        {"id": "agressao_terceiros"}
+      ],
+      "requires": [{"id": "filhos"}],
+      "frame_ids": ["filhos_protecao"],
+      "source_ids": ["S-LEI-13431", "S-LEI-14344"]
+    },
+    {
+      "id": "vulnerabilidade",
+      "title": "Condições que pedem cuidado a mais",
+      "tone": "cuidado",
+      "meaning": "Sua idade, uma gravidez, uma deficiência ou depender de cuidados tornam a violência mais perigosa e pedem apoio adaptado.",
+      "why": "Nessas condições, a lei prevê proteções específicas e prioridade no atendimento.",
+      "plan_hint": "Seu plano indica serviços e direitos próprios para a sua condição.",
+      "min": 1,
+      "members": [
+        {"id": "vitima_idosa"},
+        {"id": "vitima_menor"},
+        {"id": "gestante_ou_puerpera"},
+        {"id": "deficiencia_vitima"},
+        {"id": "depende_cuidado_agressor"},
+        {"id": "precisa_libras"},
+        {"id": "local_risco"},
+        {"id": "territorio_afastado"}
+      ],
+      "frame_ids": ["estatuto_idosa", "eca", "pcd"],
+      "source_ids": ["S-ESTATUTO-IDOSA", "S-ECA", "S-LBI", "S-FONAR-CNJ"]
+    },
+    {
+      "id": "vigilancia_digital",
+      "title": "Vigilância e exposição pelo celular",
+      "tone": "risco",
+      "meaning": "Essa pessoa usa o celular ou a internet para vigiar, rastrear ou expor você.",
+      "why": "Quem vigia pela tecnologia pode descobrir pedidos de ajuda; por isso o plano começa pela segurança do aparelho.",
+      "plan_hint": "Use um aparelho seguro para pedir ajuda e revise senhas e localização compartilhada.",
+      "min": 1,
+      "members": [
+        {"id": "monitoramento_digital"},
+        {"id": "dig_localizacao"},
+        {"id": "dig_imagens"},
+        {"id": "dig_perfis"}
+      ],
+      "frame_ids": ["crimes_gerais"],
+      "source_ids": ["S-TECHSAFETY", "S-CP"]
+    },
+    {
+      "id": "controle_reprodutivo",
+      "title": "Controle sobre seu corpo e sua gravidez",
+      "tone": "risco",
+      "meaning": "Impedir métodos para não engravidar, forçar gravidez ou aborto, ou agredir na gravidez é uma forma de violência sexual prevista em lei.",
+      "why": "A Lei Maria da Penha inclui o controle sobre seus direitos sexuais e reprodutivos como violência sexual.",
+      "plan_hint": "Serviços de saúde podem ajudar com discrição, inclusive com métodos que essa pessoa não precisa ver.",
+      "min": 1,
+      "members": [
+        {"id": "sex_contracepcao"},
+        {"id": "sex_gravidez_aborto"},
+        {"id": "violencia_gravidez"}
+      ],
+      "frame_ids": ["lmp"],
+      "source_ids": ["S-LMP", "S-MILLER2010"]
+    },
+    {
+      "id": "impacto_saude",
+      "title": "Como isso afeta sua saúde",
+      "tone": "cuidado",
+      "meaning": "Medo constante, insônia, tristeza, ansiedade e ferimentos são marcas da violência no corpo e na mente.",
+      "why": "Cuidar da saúde faz parte da proteção, e os serviços de saúde também são porta de entrada para a rede.",
+      "plan_hint": "Seu plano inclui cuidado de saúde e apoio emocional.",
+      "min": 2,
+      "members": [
+        {"id": "medo_constante"},
+        {"id": "sono_dificil"},
+        {"id": "tristeza"},
+        {"id": "ansiedade"},
+        {"id": "culpa_vergonha"},
+        {"id": "pensamentos_se_machucar"},
+        {"id": "agressao_grave"},
+        {"id": "estrangulamento"}
+      ],
+      "frame_ids": ["saude_violencia_sexual"],
+      "source_ids": ["S-WHO-LIVES"]
+    },
+    {
+      "id": "reconhecer",
+      "title": "Você não precisa ter certeza",
+      "tone": "cuidado",
+      "meaning": "Você não tem certeza se o que vive é violência, mas o que você marcou tem nome na lei. Muitas mulheres levam tempo para perceber isso, e está tudo bem.",
+      "why": "Dar nome ao que acontece ajuda a decidir com mais clareza, no seu tempo.",
+      "plan_hint": "Você pode conversar com o Ligue 180 sem compromisso, só para entender melhor.",
+      "min": 1,
+      "requires": [{"id": "nao_reconhece"}],
+      "members": [
+        {"id": "agressao_fisica"},
+        {"id": "ameaca"},
+        {"id": "ciume_controle"},
+        {"id": "isolamento"},
+        {"id": "psi_humilhar"},
+        {"id": "psi_duvidar"},
+        {"id": "controle_financeiro"},
+        {"id": "violencia_sexual"},
+        {"id": "monitoramento_digital"},
+        {"id": "mor_mentiras"}
+      ],
+      "frame_ids": ["lmp"],
+      "source_ids": ["S-LMP", "S-WHO-LIVES"]
+    },
+    {
+      "id": "mais_de_uma_pessoa",
+      "title": "Mais de uma pessoa envolvida",
+      "tone": "risco",
+      "meaning": "Mais de uma pessoa causa mal ou pressiona você, ou outras pessoas da casa também sofrem.",
+      "why": "Quando a violência envolve várias pessoas, o plano precisa considerar cada uma delas.",
+      "plan_hint": "No atendimento, conte quem mais participa e quem mais corre risco.",
+      "min": 1,
+      "members": [
+        {"id": "outras_pessoas_agressoras"},
+        {"id": "familia_agressor_pressiona"},
+        {"id": "outros_sofrem_tambem"},
+        {"id": "pessoas_em_risco"}
+      ],
+      "frame_ids": ["lmp"],
+      "source_ids": ["S-WHO-LIVES"]
+    }
+  ]
+}

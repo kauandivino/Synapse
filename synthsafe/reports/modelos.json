@@ -1,0 +1,402 @@
+{
+  "fatos": {
+    "conceito": {
+      "validacao_acuracia": 0.8438,
+      "validacao_n": 365,
+      "classes": 37,
+      "concordancia_inferencia_pura": 0.99
+    },
+    "polaridade": {
+      "validacao_acuracia_modelo": 1.0,
+      "validacao_acuracia_regra_negacao": 0.7396,
+      "validacao_n": 265,
+      "concordancia_inferencia_pura": 1.0
+    },
+    "polaridade_usada": "modelo"
+  },
+  "afeto_validacao": {
+    "validacao_acerto_exato": 0.7683,
+    "validacao_f1_por_sinal": {
+      "autolesao": 0.8,
+      "medo": 0.691,
+      "angustia": 0.765,
+      "desesperanca": 0.806,
+      "culpa": 0.857,
+      "ambivalencia": 0.835
+    },
+    "validacao_n": 315,
+    "por_classe_treino": {
+      "ambivalencia": 182,
+      "desesperanca": 147,
+      "autolesao": 155,
+      "angustia": 126,
+      "medo": 128,
+      "neutro": 362,
+      "culpa": 158
+    },
+    "concordancia_inferencia_pura": 1.0
+  },
+  "afeto_desenvolvimento": {
+    "affect_eval.json": {
+      "conjunto": "affect_eval.json",
+      "itens": 42,
+      "itens_por_sinal": {
+        "autolesao": 8,
+        "medo": 6,
+        "culpa": 6,
+        "ambivalencia": 5,
+        "angustia": 4,
+        "desesperanca": 4
+      },
+      "negativos": 10,
+      "resultados": {
+        "lexico": {
+          "autolesao": {
+            "precisao": 1.0,
+            "revocacao": 1.0,
+            "f1": 1.0,
+            "tp": 8,
+            "fp": 0,
+            "fn": 0
+          },
+          "medo": {
+            "precisao": 1.0,
+            "revocacao": 1.0,
+            "f1": 1.0,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "angustia": {
+            "precisao": 1.0,
+            "revocacao": 1.0,
+            "f1": 1.0,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "desesperanca": {
+            "precisao": 1.0,
+            "revocacao": 1.0,
+            "f1": 1.0,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "culpa": {
+            "precisao": 1.0,
+            "revocacao": 1.0,
+            "f1": 1.0,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "ambivalencia": {
+            "precisao": 1.0,
+            "revocacao": 0.8,
+            "f1": 0.889,
+            "tp": 4,
+            "fp": 0,
+            "fn": 1
+          },
+          "micro": {
+            "precisao": 1.0,
+            "revocacao": 0.97
+          },
+          "negativos_com_algum_sinal": "0/10"
+        },
+        "modelo": {
+          "autolesao": {
+            "precisao": 0.75,
+            "revocacao": 0.75,
+            "f1": 0.75,
+            "tp": 6,
+            "fp": 2,
+            "fn": 2
+          },
+          "medo": {
+            "precisao": 1.0,
+            "revocacao": 0.833,
+            "f1": 0.909,
+            "tp": 5,
+            "fp": 0,
+            "fn": 1
+          },
+          "angustia": {
+            "precisao": 1.0,
+            "revocacao": 0.5,
+            "f1": 0.667,
+            "tp": 2,
+            "fp": 0,
+            "fn": 2
+          },
+          "desesperanca": {
+            "precisao": 0.8,
+            "revocacao": 1.0,
+            "f1": 0.889,
+            "tp": 4,
+            "fp": 1,
+            "fn": 0
+          },
+          "culpa": {
+            "precisao": 0.833,
+            "revocacao": 0.833,
+            "f1": 0.833,
+            "tp": 5,
+            "fp": 1,
+            "fn": 1
+          },
+          "ambivalencia": {
+            "precisao": 1.0,
+            "revocacao": 0.6,
+            "f1": 0.75,
+            "tp": 3,
+            "fp": 0,
+            "fn": 2
+          },
+          "micro": {
+            "precisao": 0.862,
+            "revocacao": 0.758
+          },
+          "negativos_com_algum_sinal": "2/10"
+        },
+        "lexico_mais_modelo": {
+          "autolesao": {
+            "precisao": 0.8,
+            "revocacao": 1.0,
+            "f1": 0.889,
+            "tp": 8,
+            "fp": 2,
+            "fn": 0
+          },
+          "medo": {
+            "precisao": 1.0,
+            "revocacao": 1.0,
+            "f1": 1.0,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "angustia": {
+            "precisao": 1.0,
+            "revocacao": 1.0,
+            "f1": 1.0,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "desesperanca": {
+            "precisao": 0.8,
+            "revocacao": 1.0,
+            "f1": 0.889,
+            "tp": 4,
+            "fp": 1,
+            "fn": 0
+          },
+          "culpa": {
+            "precisao": 0.857,
+            "revocacao": 1.0,
+            "f1": 0.923,
+            "tp": 6,
+            "fp": 1,
+            "fn": 0
+          },
+          "ambivalencia": {
+            "precisao": 1.0,
+            "revocacao": 1.0,
+            "f1": 1.0,
+            "tp": 5,
+            "fp": 0,
+            "fn": 0
+          },
+          "micro": {
+            "precisao": 0.892,
+            "revocacao": 1.0
+          },
+          "negativos_com_algum_sinal": "2/10"
+        }
+      }
+    },
+    "affect_test.json": {
+      "conjunto": "affect_test.json",
+      "itens": 36,
+      "itens_por_sinal": {
+        "autolesao": 6,
+        "medo": 6,
+        "culpa": 4,
+        "ambivalencia": 4,
+        "angustia": 4,
+        "desesperanca": 4
+      },
+      "negativos": 9,
+      "resultados": {
+        "lexico": {
+          "autolesao": {
+            "precisao": 1.0,
+            "revocacao": 1.0,
+            "f1": 1.0,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "medo": {
+            "precisao": 1.0,
+            "revocacao": 1.0,
+            "f1": 1.0,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "angustia": {
+            "precisao": 1.0,
+            "revocacao": 1.0,
+            "f1": 1.0,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "desesperanca": {
+            "precisao": 1.0,
+            "revocacao": 1.0,
+            "f1": 1.0,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "culpa": {
+            "precisao": 1.0,
+            "revocacao": 1.0,
+            "f1": 1.0,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "ambivalencia": {
+            "precisao": 1.0,
+            "revocacao": 1.0,
+            "f1": 1.0,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "micro": {
+            "precisao": 1.0,
+            "revocacao": 1.0
+          },
+          "negativos_com_algum_sinal": "0/9"
+        },
+        "modelo": {
+          "autolesao": {
+            "precisao": 0.75,
+            "revocacao": 0.5,
+            "f1": 0.6,
+            "tp": 3,
+            "fp": 1,
+            "fn": 3
+          },
+          "medo": {
+            "precisao": 1.0,
+            "revocacao": 0.667,
+            "f1": 0.8,
+            "tp": 4,
+            "fp": 0,
+            "fn": 2
+          },
+          "angustia": {
+            "precisao": 1.0,
+            "revocacao": 1.0,
+            "f1": 1.0,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "desesperanca": {
+            "precisao": 1.0,
+            "revocacao": 0.5,
+            "f1": 0.667,
+            "tp": 2,
+            "fp": 0,
+            "fn": 2
+          },
+          "culpa": {
+            "precisao": 0.75,
+            "revocacao": 0.75,
+            "f1": 0.75,
+            "tp": 3,
+            "fp": 1,
+            "fn": 1
+          },
+          "ambivalencia": {
+            "precisao": 0.667,
+            "revocacao": 0.5,
+            "f1": 0.572,
+            "tp": 2,
+            "fp": 1,
+            "fn": 2
+          },
+          "micro": {
+            "precisao": 0.857,
+            "revocacao": 0.643
+          },
+          "negativos_com_algum_sinal": "1/9"
+        },
+        "lexico_mais_modelo": {
+          "autolesao": {
+            "precisao": 0.857,
+            "revocacao": 1.0,
+            "f1": 0.923,
+            "tp": 6,
+            "fp": 1,
+            "fn": 0
+          },
+          "medo": {
+            "precisao": 1.0,
+            "revocacao": 1.0,
+            "f1": 1.0,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "angustia": {
+            "precisao": 1.0,
+            "revocacao": 1.0,
+            "f1": 1.0,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "desesperanca": {
+            "precisao": 1.0,
+            "revocacao": 1.0,
+            "f1": 1.0,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "culpa": {
+            "precisao": 0.8,
+            "revocacao": 1.0,
+            "f1": 0.889,
+            "tp": 4,
+            "fp": 1,
+            "fn": 0
+          },
+          "ambivalencia": {
+            "precisao": 0.8,
+            "revocacao": 1.0,
+            "f1": 0.889,
+            "tp": 4,
+            "fp": 1,
+            "fn": 0
+          },
+          "micro": {
+            "precisao": 0.903,
+            "revocacao": 1.0
+          },
+          "negativos_com_algum_sinal": "1/9"
+        }
+      }
+    }
+  },
+  "nota": "O conjunto de teste do afeto (affect_test_v2.json) só é usado no SYNTHSAFE (E6), uma única vez."
+}

@@ -1,0 +1,87 @@
+{
+  "myths_version": "0.1.0",
+  "title": "Dizem por aí… mas não é bem assim",
+  "intro": "Algumas ideias comuns fazem muitas mulheres duvidarem do que vivem. Toque em cada uma para ver o que diz a lei ou a saúde.",
+  "items": [
+    {
+      "id": "so_fisica",
+      "icon": "alerta",
+      "myth": "Só é violência quando deixa marca no corpo.",
+      "truth": "A Lei Maria da Penha reconhece cinco formas de violência: física, psicológica, sexual, patrimonial e moral. Controlar, humilhar, ameaçar e tomar seu dinheiro ou seus documentos também é violência.",
+      "ref": "Lei 11.340/2006, art. 7º",
+      "source_ids": ["S-LMP"]
+    },
+    {
+      "id": "namoro",
+      "icon": "pessoa",
+      "myth": "Se a gente não mora junto, a Lei Maria da Penha não vale.",
+      "truth": "A lei vale para qualquer relação íntima de afeto, mesmo sem morar junto: namoro, noivado e também relação que já terminou.",
+      "ref": "Lei 11.340/2006, art. 5º, III; STJ, Súmula 600",
+      "source_ids": ["S-LMP", "S-STJ-SUM600"]
+    },
+    {
+      "id": "bo_antes",
+      "icon": "protecao",
+      "myth": "Para pedir medida protetiva, primeiro preciso fazer boletim de ocorrência.",
+      "truth": "A medida protetiva pode ser concedida sem boletim de ocorrência, sem inquérito e sem processo. O que importa é o risco que você corre.",
+      "ref": "Lei 11.340/2006, art. 19, § 5º (Lei 14.550/2023)",
+      "source_ids": ["S-LEI-14550", "S-LMP"]
+    },
+    {
+      "id": "psicologica",
+      "icon": "alerta",
+      "myth": "Humilhar, vigiar e controlar não é crime.",
+      "truth": "Causar dano emocional à mulher com humilhação, controle, vigilância ou ameaça é crime de violência psicológica desde 2021.",
+      "ref": "Código Penal, art. 147-B",
+      "source_ids": ["S-LEI-14188", "S-CP"]
+    },
+    {
+      "id": "perseguicao",
+      "icon": "celular",
+      "myth": "Mandar mensagem toda hora e aparecer em todo lugar é só insistência.",
+      "truth": "Perseguir alguém de forma repetida, ameaçando ou invadindo a liberdade e a privacidade da pessoa, é crime. Pela internet também.",
+      "ref": "Código Penal, art. 147-A",
+      "source_ids": ["S-LEI-14132", "S-CP"]
+    },
+    {
+      "id": "pescoco",
+      "icon": "saude",
+      "myth": "Se ele apertou meu pescoço e não ficou marca, não foi grave.",
+      "truth": "Apertar o pescoço é um dos sinais de perigo mais sérios, mesmo sem marca. Procure atendimento de saúde e conte isso no atendimento.",
+      "ref": "Glass et al., 2008",
+      "source_ids": ["S-GLASS2008"]
+    },
+    {
+      "id": "sexual_casal",
+      "icon": "saude",
+      "myth": "Se foi com meu companheiro, não é violência sexual.",
+      "truth": "Ser forçada a ter relação sexual é violência sexual também no casamento e no namoro. Em até 72 horas, o serviço de saúde pode prevenir HIV e gravidez, com atendimento gratuito.",
+      "ref": "Lei 11.340/2006, art. 7º, III; Lei 12.845/2013",
+      "source_ids": ["S-LMP", "S-LEI-12845", "S-MS-PEP"]
+    },
+    {
+      "id": "ciclo",
+      "icon": "pessoa",
+      "myth": "Ele pediu desculpas e prometeu mudar, então acabou.",
+      "truth": "Muitas vezes a violência vem em ciclo: tensão, agressão, arrependimento e calma. Depois, recomeça. Cuidar de você não depende das promessas dele.",
+      "ref": "Instituto Maria da Penha, ciclo da violência",
+      "source_ids": ["S-IMP-CICLO", "S-WALKER1979"]
+    },
+    {
+      "id": "advogado",
+      "icon": "justica",
+      "myth": "Para me proteger, preciso pagar advogado.",
+      "truth": "Toda mulher em situação de violência doméstica tem direito à Defensoria Pública ou à assistência jurídica gratuita.",
+      "ref": "Lei 11.340/2006, art. 28",
+      "source_ids": ["S-LMP"]
+    },
+    {
+      "id": "filhos",
+      "icon": "filhos",
+      "myth": "Se eu procurar ajuda, vou perder meus filhos.",
+      "truth": "A lei protege a mulher e também as crianças. O juiz pode decidir sobre visitas e pensão como medida protetiva, e a Defensoria orienta sobre guarda sem custo.",
+      "ref": "Lei 11.340/2006, arts. 22 e 28",
+      "source_ids": ["S-LMP"]
+    }
+  ]
+}

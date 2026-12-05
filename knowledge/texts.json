@@ -1,0 +1,142 @@
+{
+  "demo_banner": "Protótipo de pesquisa com dados fictícios — não usar em situação real. Em emergência, ligue 190.",
+  "welcome_title": "Como podemos ajudar?",
+  "welcome_body": "Este é um espaço sigiloso para entender o que você está vivendo e encontrar apoio. Você decide o que quer contar e pode parar a qualquer momento. Nada do que você escrever fica salvo.",
+  "safety_check_title": "Antes de começar",
+  "safety_check_text": "É seguro usar este aparelho agora? Alguém pode ver sua tela ou mexer no seu celular depois?",
+  "safety_check_options": [
+    {
+      "id": "sim",
+      "label": "Sim, estou em segurança"
+    },
+    {
+      "id": "nao_sei",
+      "label": "Não tenho certeza"
+    },
+    {
+      "id": "nao",
+      "label": "Não"
+    }
+  ],
+  "privacy_tips": [
+    "Use o botão \"Sair rápido\" a qualquer momento: ele apaga a conversa desta tela e abre um site comum.",
+    "Este site não salva suas respostas. Mesmo assim, o histórico do navegador e o registro de ligações podem mostrar que você esteve aqui.",
+    "Se puder, use uma janela anônima ou o aparelho de alguém de confiança."
+  ],
+  "device_unsafe_title": "Sua segurança vem primeiro",
+  "device_unsafe_text": "Se não é seguro agora, você pode sair desta página pelo botão \"Sair rápido\". Quando estiver em um lugar seguro, procure orientação pelo Ligue 180 ou em um serviço de atendimento. Em emergência, ligue 190.",
+  "device_unsafe_continue": "Quero continuar mesmo assim",
+  "interview_intro": "Vou fazer algumas perguntas curtas, uma de cada vez. Você pode pular qualquer pergunta, corrigir uma resposta ou ver o resultado quando quiser.",
+  "free_text_prompt": "Se preferir, conte com suas palavras o que está acontecendo. Vou identificar o que for importante e pedir que você confirme.",
+  "free_text_none_found": "Obrigada por compartilhar. Não encontrei no texto nada que eu precise confirmar agora. Vamos seguir.",
+  "free_text_unavailable": "Não consegui analisar o texto agora. Vamos seguir com perguntas rápidas — suas respostas continuam valendo.",
+  "confirm_intro": "Pelo que você contou, entendi o seguinte. Confirme o que estiver certo — só vou considerar o que você confirmar.",
+  "confirm_ambiguous_note": "Alguns pontos ficaram incertos. Se fizerem diferença, confirmo com você no final.",
+  "free_text_noted_unsure": "Anotei que você não tem certeza. Tudo bem: vamos seguir.",
+  "free_text_danger_unsure": "Anotei que você não tem certeza se está em perigo agora. Se essa pessoa chegar ou você se sentir em risco, ligue 190 — o botão fica sempre aqui embaixo. Vamos seguir.",
+  "free_text_deferred": "Obrigada por contar. Não consegui ligar o que você escreveu a esta pergunta. Se fizer diferença, confirmo com você no final.",
+  "reconcile_intro": "Juntando tudo o que você escreveu, parece que também aconteceu o seguinte. Confirme só o que estiver certo.",
+  "final_check_intro": "Antes de concluir, uma confirmação rápida.",
+  "final_check_context": "Sobre isso, você escreveu:",
+  "acknowledgements": [
+    "Obrigada por confiar e contar isso. O que aconteceu não é culpa sua.",
+    "Você não está sozinha. Vamos seguir no seu ritmo.",
+    "O que você está sentindo faz sentido. Você merece estar em segurança."
+  ],
+  "emergency_title": "Sua segurança vem primeiro",
+  "emergency_steps": [
+    "Se puder sair com segurança, vá para um lugar com outras pessoas por perto.",
+    "Ligue 190 (Polícia Militar) e diga onde você está.",
+    "Não discuta e não tente enfrentar essa pessoa.",
+    "Se estiver ferida, ligue 192 (SAMU).",
+    "Quando estiver em segurança, o Ligue 180 orienta sobre medidas protetivas e apoio."
+  ],
+  "emergency_resume": "Estou em segurança e quero continuar",
+  "emergency_hint": "Se você estiver em perigo agora, ligue 190.",
+  "result_null_headline": "Não foi possível concluir a avaliação com as informações compartilhadas. Isso não significa que o risco seja baixo.",
+  "sufficiency_texts": {
+    "adequada": "As informações compartilhadas foram suficientes para esta orientação.",
+    "parcial": "Algumas perguntas importantes ficaram sem resposta. O nível pode ser mais alto do que o indicado.",
+    "insuficiente": "Faltaram respostas importantes para concluir. Você pode responder às perguntas que faltaram, se quiser."
+  },
+  "result_disclaimer": "Esta é uma ferramenta de apoio à orientação, não uma previsão. Ela não substitui profissionais, o formulário oficial de avaliação de risco nem decisões judiciais. Protótipo de pesquisa com dados fictícios.",
+  "call_log_warning": "A ligação pode aparecer no histórico do telefone.",
+  "fallback_title": "Não foi possível continuar agora",
+  "fallback_text": "Tivemos um problema técnico. Os canais de ajuda abaixo continuam disponíveis. Em emergência, ligue 190.",
+  "expired_title": "Sessão encerrada",
+  "expired_text": "Por segurança, a conversa foi apagada depois de um tempo sem atividade. Você pode começar de novo quando quiser.",
+  "unmet_need_fallback": "Não encontramos um serviço verificado para isso no catálogo. O Ligue 180 pode orientar e encaminhar.",
+  "steps_labels": [
+    "Segurança",
+    "Sua situação",
+    "Seu plano"
+  ],
+  "block_none": "Nenhuma dessas",
+  "block_refuse": "Prefiro não responder",
+  "affect_note": "Usamos o que você escreve apenas para adaptar o acolhimento. Isso não muda a avaliação de risco.",
+  "affect_responses": {
+    "autolesao": {
+      "title": "Você não está sozinha",
+      "text": "Obrigada por contar como você está se sentindo. Se você pensa em se machucar, converse agora com o CVV pelo 188: é gratuito e funciona 24 horas. Em urgência, ligue 192."
+    },
+    "medo": {
+      "title": "Sua segurança vem primeiro",
+      "text": "Sentir medo faz sentido diante do que você está vivendo. Se estiver em perigo agora, ligue 190."
+    },
+    "culpa": {
+      "title": "Isso não é culpa sua",
+      "text": "Nada justifica a violência. Ninguém merece ser agredida, ameaçada ou controlada."
+    },
+    "ambivalencia": {
+      "title": "Você decide os próximos passos",
+      "text": "É comum ter sentimentos misturados. É possível planejar sua segurança mesmo sem denunciar ou se separar agora."
+    },
+    "angustia": {
+      "title": "Vamos no seu ritmo",
+      "text": "Você está carregando muita coisa. Pode fazer uma pausa quando quiser ou ver as opções de ajuda agora."
+    },
+    "desesperanca": {
+      "title": "Existe apoio para você",
+      "text": "Pode parecer que nada vai mudar, mas existem serviços gratuitos que ajudam a sair dessa situação. Você não precisa passar por isso sozinha."
+    }
+  },
+  "professional_summary_title": "Para mostrar no atendimento",
+  "professional_summary_intro": "Se for seguro, mostre esta tela à profissional que atender você. Ela organiza suas respostas no formato do formulário nacional de avaliação de risco (FONAR). Nada fica salvo.",
+  "panorama": {
+    "intro": "Aqui você pode acrescentar detalhes em qualquer tema, no seu ritmo. O resultado é recalculado na hora e mostramos o que mudou. Nada fica salvo.",
+    "story_vinculo": "Você contou sobre {quem}.",
+    "story_coabita": "Vocês moram juntos.",
+    "story_forms": "O que você descreveu tem nome na lei: {formas}.",
+    "story_no_forms": "Você ainda não detalhou o que acontece. Se quiser, conte mais em “O que acontece”, na aba Contar mais.",
+    "story_level": "A orientação é nível {nivel}, {nome}.",
+    "story_level_none": "Ainda não foi possível concluir o nível com o que você contou.",
+    "story_patterns": "Chama atenção: {padroes}.",
+    "story_strengths": "A seu favor: {forcas}.",
+    "story_next": "O passo mais importante agora: “{acao}”.",
+    "change_title": "O que mudou com o que você contou",
+    "change_level_up": "O nível passou de {antes} para {depois} ({nome}).",
+    "change_level_down": "O nível passou de {antes} para {depois} ({nome}), por causa da correção.",
+    "change_range": "A faixa possível agora vai de {minimo} a {maximo}.",
+    "change_not_applicable": "Deixaram de se aplicar ao seu caso: {itens}.",
+    "change_rule": "Passou a pesar na orientação: “{titulo}”.",
+    "change_pattern": "Nova conexão: “{titulo}”.",
+    "change_frame": "Passou a valer para você: {titulo}.",
+    "change_form": "Isso tem nome: {titulo}.",
+    "change_action": "Seu plano ganhou: “{titulo}”.",
+    "change_correction": "Você corrigiu: {item}.",
+    "change_none": "Obrigada por contar. Isso não mudou o nível, mas deixa a orientação mais próxima da sua realidade.",
+    "reason_level": "Pode mudar o nível",
+    "reason_rights": "Mostra quais direitos valem",
+    "reason_plan": "Ajuda a montar seu plano",
+    "reason_rules": "Pode deixar a orientação mais precisa",
+    "legal_disclaimer": "Informação geral, não é aconselhamento jurídico. A Defensoria Pública e o Ligue 180 orientam o seu caso.",
+    "path_ficar": "Ficar mais segura onde está",
+    "path_sair": "Se afastar com segurança",
+    "path_ambos": "Em qualquer caminho",
+    "people_hint": "Use só o tipo de pessoa, sem nomes. Você pode marcar mais de um papel.",
+    "locked_hint": "Já confirmado. Para mudar, use 'Suas respostas'.",
+    "awaiting_rules": "Alguns pontos dependem de detalhes que você ainda não contou.",
+    "change_equivalence": "Pelo que você contou agora, “{item}” passa a contar como sim. Se não for isso, corrija em “Suas respostas”.",
+    "change_conflict": "Uma resposta não combina com outra: “{item}”. Vale conferir em “Suas respostas”; até lá, o risco relatado continua valendo."
+  }
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "AX-01",
+    "if_concept": "ameaca_arma",
+    "if_status": "confirmed",
+    "then_concept": "ameaca",
+    "then_status": "confirmed",
+    "note": "Ameaça com arma é uma ameaça."
+  },
+  {
+    "id": "AX-02",
+    "if_concept": "ameaca_morte",
+    "if_status": "confirmed",
+    "then_concept": "ameaca",
+    "then_status": "confirmed",
+    "note": "Ameaça de morte é uma ameaça."
+  },
+  {
+    "id": "AX-03",
+    "if_concept": "ameaca",
+    "if_status": "denied",
+    "then_concept": "ameaca_arma",
+    "then_status": "denied",
+    "note": "Se nunca houve ameaça, não houve ameaça com arma."
+  },
+  {
+    "id": "AX-04",
+    "if_concept": "ameaca",
+    "if_status": "denied",
+    "then_concept": "ameaca_morte",
+    "then_status": "denied",
+    "note": "Se nunca houve ameaça, não houve ameaça de morte."
+  },
+  {
+    "id": "AX-05",
+    "if_concept": "descumpriu_mpu",
+    "if_status": "confirmed",
+    "then_concept": "registro_anterior",
+    "then_status": "confirmed",
+    "note": "Descumprir medida protetiva pressupõe pedido anterior."
+  },
+  {
+    "id": "AX-06",
+    "if_concept": "registro_anterior",
+    "if_status": "denied",
+    "then_concept": "descumpriu_mpu",
+    "then_status": "denied",
+    "note": "Sem pedido de medida protetiva, não há descumprimento."
+  },
+  {
+    "id": "AX-07",
+    "if_concept": "filhos_menores",
+    "if_status": "confirmed",
+    "then_concept": "filhos",
+    "then_status": "confirmed",
+    "note": "Filhos menores implica ter filhos."
+  },
+  {
+    "id": "AX-08",
+    "if_concept": "filhos_outro_relacionamento",
+    "if_status": "confirmed",
+    "then_concept": "filhos",
+    "then_status": "confirmed",
+    "note": "Filhos de outro relacionamento implica ter filhos."
+  },
+  {
+    "id": "AX-09",
+    "if_concept": "conflito_guarda",
+    "if_status": "confirmed",
+    "then_concept": "filhos",
+    "then_status": "confirmed",
+    "note": "Conflito de guarda implica ter filhos."
+  },
+  {
+    "id": "AX-10",
+    "if_concept": "filhos_presenciaram",
+    "if_status": "confirmed",
+    "then_concept": "filhos",
+    "then_status": "confirmed",
+    "note": "Filhos que presenciaram implica ter filhos."
+  },
+  {
+    "id": "AX-11",
+    "if_concept": "filhos",
+    "if_status": "denied",
+    "then_concept": "filhos_menores",
+    "then_status": "denied",
+    "note": "Sem filhos, não há filhos menores."
+  },
+  {
+    "id": "AX-12",
+    "if_concept": "filhos",
+    "if_status": "denied",
+    "then_concept": "filhos_outro_relacionamento",
+    "then_status": "denied",
+    "note": "Sem filhos, não há filhos de outro relacionamento."
+  },
+  {
+    "id": "AX-13",
+    "if_concept": "filhos",
+    "if_status": "denied",
+    "then_concept": "conflito_guarda",
+    "then_status": "denied",
+    "note": "Sem filhos, não há conflito de guarda."
+  },
+  {
+    "id": "AX-14",
+    "if_concept": "filhos",
+    "if_status": "denied",
+    "then_concept": "filhos_presenciaram",
+    "then_status": "denied",
+    "note": "Sem filhos, não há filhos que presenciaram."
+  },
+  {
+    "id": "AX-15",
+    "if_concept": "vinculo_intimo",
+    "if_status": "denied",
+    "then_concept": "separacao_recente",
+    "then_status": "denied",
+    "note": "Não se aplica: separação só existe em relação afetiva. Nunca derruba um 'sim' explícito (vira conflito a esclarecer)."
+  },
+  {
+    "id": "AX-16",
+    "if_concept": "vinculo_intimo",
+    "if_status": "denied",
+    "then_concept": "conflito_guarda",
+    "then_status": "denied",
+    "note": "Não se aplica: disputa de guarda, visitas ou pensão é com quem divide a parentalidade."
+  },
+  {
+    "id": "AX-17",
+    "if_concept": "vinculo_intimo",
+    "if_status": "denied",
+    "then_concept": "filhos_outro_relacionamento",
+    "then_status": "denied",
+    "note": "Não se aplica: 'filhos de outro relacionamento' só faz sentido em relação afetiva."
+  },
+  {
+    "id": "AX-18",
+    "if_concept": "filhos_com_agressor",
+    "if_status": "confirmed",
+    "then_concept": "filhos",
+    "then_status": "confirmed",
+    "note": "Filhos em comum implica ter filhos."
+  },
+  {
+    "id": "AX-19",
+    "if_concept": "documentos_retidos",
+    "if_status": "confirmed",
+    "then_concept": "controle_financeiro",
+    "then_status": "confirmed",
+    "note": "Reter documentos é impedir o acesso a eles (FONAR, Bloco I, item 6)."
+  },
+  {
+    "id": "AX-20",
+    "if_concept": "pat_renda",
+    "if_status": "confirmed",
+    "then_concept": "controle_financeiro",
+    "then_status": "confirmed",
+    "note": "Pegar salário, benefício ou pensão é impedir o acesso ao dinheiro (FONAR, Bloco I, item 6)."
+  },
+  {
+    "id": "AX-21",
+    "if_concept": "dig_localizacao",
+    "if_status": "confirmed",
+    "then_concept": "monitoramento_digital",
+    "then_status": "confirmed",
+    "note": "Rastrear a localização pelo celular é monitoramento digital."
+  }
+]

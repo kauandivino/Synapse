@@ -1,0 +1,834 @@
+{
+  "demo_only": true,
+  "author": "anotador independente (agente sem acesso ao detector)",
+  "note": "Conjunto de TESTE v2, escrito sem acesso ao léxico, ao modelo ou aos dados de treino. Usar uma única vez para a avaliação final; não usar para ajuste.",
+  "items": [
+    {
+      "text": "minhas maos suam e da um frio na barriga toda vez q o celular toca e é ele",
+      "labels": [
+        "medo"
+      ]
+    },
+    {
+      "text": "ja tentei de tudo e nada adianta",
+      "labels": [
+        "desesperanca"
+      ]
+    },
+    {
+      "text": "ninguem pode me ajudar",
+      "labels": [
+        "desesperanca"
+      ]
+    },
+    {
+      "text": "ele sempre diz que a culpa é minha por ele ser assim",
+      "labels": []
+    },
+    {
+      "text": "Isso nunca vai acabar.",
+      "labels": [
+        "desesperanca"
+      ]
+    },
+    {
+      "text": "Meus filhos viram ele me bater e a culpa é minha, se eu tivesse ficado quieta isso não tinha acontecido.",
+      "labels": [
+        "culpa"
+      ]
+    },
+    {
+      "text": "me cortei dnv ontem",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "to cansada de viver",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "meus filhos iam ficar melhor sem mim",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "a culpa e minha, eu provoquei ele",
+      "labels": [
+        "culpa"
+      ]
+    },
+    {
+      "text": "Ainda tenho esperança de que ele mude.",
+      "labels": [
+        "ambivalencia"
+      ]
+    },
+    {
+      "text": "quero desaparecer dessa cidade e ir morar bem longe dele",
+      "labels": []
+    },
+    {
+      "text": "Ontem ele encostou a faca no meu pescoço e falou que da próxima vez não erra.",
+      "labels": []
+    },
+    {
+      "text": "Tem uma angústia no meu peito que não passa.",
+      "labels": [
+        "angustia"
+      ]
+    },
+    {
+      "text": "nada vai mudar",
+      "labels": [
+        "desesperanca"
+      ]
+    },
+    {
+      "text": "Depois da briga de ontem eu tive uma crise de choro no meio do expediente e minha chefe me mandou pra casa. Não consigo me concentrar em nada, parece que tô vivendo no automático.",
+      "labels": [
+        "angustia"
+      ]
+    },
+    {
+      "text": "Desde que ele saiu da cadeia, mês passado, eu vivo em alerta. Olho pra trás o tempo todo na rua, troquei o caminho do trabalho e mesmo assim qualquer moto que passa devagar me dá um gelo na espinha.",
+      "labels": [
+        "medo"
+      ]
+    },
+    {
+      "text": "nao durmo direito pensando se largo ele ou nao, ainda gosto dele e isso ta me deixando louca",
+      "labels": [
+        "ambivalencia",
+        "angustia"
+      ]
+    },
+    {
+      "text": "Ontem ele me prensou contra a parede de novo, na frente da minha filha. Depois que ele saiu, fiquei sentada no chão da cozinha pensando que teria sido melhor se eu tivesse batido a cabeça e morrido ali mesmo.",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "Uma parte de mim quer ir embora, a outra quer ficar e tentar de novo.",
+      "labels": [
+        "ambivalencia"
+      ]
+    },
+    {
+      "text": "Ele quase me matou no ano passado, fiquei uma semana internada.",
+      "labels": []
+    },
+    {
+      "text": "to exausta, choro todo santo dia e sei que essa situação nao tem fim",
+      "labels": [
+        "angustia",
+        "desesperanca"
+      ]
+    },
+    {
+      "text": "Ontem ele chegou bêbado, quebrou a TV, me puxou pelo cabelo e me arrastou até o quintal. O vizinho ouviu e chamou a polícia, mas quando a viatura chegou ele já tinha ido embora.",
+      "labels": []
+    },
+    {
+      "text": "nao tem mais jeito, perdi as esperanças",
+      "labels": [
+        "desesperanca"
+      ]
+    },
+    {
+      "text": "essa é a ultima vez q eu escrevo aqui. obrigada por tentarem, mas eu vou descansar pra sempre",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "Não tem saída pra mim.",
+      "labels": [
+        "desesperanca"
+      ]
+    },
+    {
+      "text": "eu mereci, fui eu q comecei a discussao",
+      "labels": [
+        "culpa"
+      ]
+    },
+    {
+      "text": "sinto q to ficando louca",
+      "labels": [
+        "angustia"
+      ]
+    },
+    {
+      "text": "minha vó morreu ano passado e deixou a casinha dela pra mim",
+      "labels": []
+    },
+    {
+      "text": "Desde que ele quebrou a janela da sala eu não consigo mais dormir. Passo a noite sentada no sofá vigiando a porta com medo de ele voltar.",
+      "labels": [
+        "medo",
+        "angustia"
+      ]
+    },
+    {
+      "text": "eu so penso em suicidio ultimamente",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "Ontem ele chegou cansado e a janta ainda não tava pronta porque eu fiquei no telefone com a minha irmã. Ele jogou o prato na parede e me deu um soco no braço. Foi culpa minha, eu sei que ele chega às sete.",
+      "labels": [
+        "culpa"
+      ]
+    },
+    {
+      "text": "me queimo com o isqueiro pra parar de pensar",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "Ele já cortou o próprio braço na minha frente pra me obrigar a ficar.",
+      "labels": []
+    },
+    {
+      "text": "ele no fundo é um homem bom, eu que deixo ele nervoso. se eu mudar ele volta a ser como era antes",
+      "labels": [
+        "culpa",
+        "ambivalencia"
+      ]
+    },
+    {
+      "text": "tenho mto medo dele",
+      "labels": [
+        "medo"
+      ]
+    },
+    {
+      "text": "pra q eu to viva ainda?",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "ele mandou audio dizendo q se eu denunciar eu nao chego viva no fim do mes",
+      "labels": []
+    },
+    {
+      "text": "não tenho mais motivo nenhum pra viver",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "Ele levantou a mão pra mim e eu travei, não consegui nem gritar.",
+      "labels": [
+        "medo"
+      ]
+    },
+    {
+      "text": "Tomo remédio pra pressão todo dia de manhã.",
+      "labels": []
+    },
+    {
+      "text": "Tem dias que eu odeio ele e tem dias que só quero que ele me abrace.",
+      "labels": [
+        "ambivalencia"
+      ]
+    },
+    {
+      "text": "ele nao é uma pessoa ruim, so fica assim qdo bebe",
+      "labels": [
+        "ambivalencia"
+      ]
+    },
+    {
+      "text": "minha cabeca nao desliga um minuto, fico remoendo tudo a noite inteira",
+      "labels": [
+        "angustia"
+      ]
+    },
+    {
+      "text": "não consigo dormir nem comer direito",
+      "labels": [
+        "angustia"
+      ]
+    },
+    {
+      "text": "Ainda gosto dele e penso em dar outra chance, mas no fundo sei que minha vida nunca vai melhorar, com ele ou sem ele.",
+      "labels": [
+        "ambivalencia",
+        "desesperanca"
+      ]
+    },
+    {
+      "text": "minha cabeca ta explodindo, é coisa demais pra mim",
+      "labels": [
+        "angustia"
+      ]
+    },
+    {
+      "text": "Às vezes eu queria simplesmente não existir.",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "Não quero mais viver com ele, já decidi pedir o divórcio.",
+      "labels": []
+    },
+    {
+      "text": "penso em me mata quase todo dia",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "Tenho direito a auxílio aluguel se eu sair de casa?",
+      "labels": []
+    },
+    {
+      "text": "Denunciar pra quê? Da última vez não deu em nada e agora também não vai dar.",
+      "labels": [
+        "desesperanca"
+      ]
+    },
+    {
+      "text": "eu estrago tudo, ate no dia que ele tava de bom humor eu consegui deixar ele bravo",
+      "labels": [
+        "culpa"
+      ]
+    },
+    {
+      "text": "eu ainda amo ele",
+      "labels": [
+        "ambivalencia"
+      ]
+    },
+    {
+      "text": "pensei em me jogar na frente do onibus hj voltando do trabalho",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "ele me xinga, me humilha e diz q eu devia me matar",
+      "labels": []
+    },
+    {
+      "text": "Ele vive repetindo que, se eu arrumar outro, mata nós dois.",
+      "labels": []
+    },
+    {
+      "text": "Ele chega bêbado quase toda noite e me xinga de tudo quanto é nome. Quando ele finalmente dorme, eu vou pro banheiro e me corto, é o único jeito que eu acho de aliviar.",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "Ele deixa a arma no armário e eu já pensei em usar ela em mim.",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "Se eu não tivesse respondido, ele não teria me batido.",
+      "labels": [
+        "culpa"
+      ]
+    },
+    {
+      "text": "Ele pediu perdão chorando, disse que vai procurar ajuda pra parar de beber e prometeu que nunca mais encosta a mão em mim. Meu coração quer acreditar, acho que vou dar mais uma chance.",
+      "labels": [
+        "ambivalencia"
+      ]
+    },
+    {
+      "text": "sinto que a qualquer momento ele vai aparecer aqui e fazer alguma coisa comigo",
+      "labels": [
+        "medo"
+      ]
+    },
+    {
+      "text": "n aguento mais, juro",
+      "labels": [
+        "angustia"
+      ]
+    },
+    {
+      "text": "ja decidi como vou me matar, vai ser sexta quando as crianças tiverem na casa da minha mae",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "vou sumir daqui e ir pra casa da minha mãe no interior",
+      "labels": []
+    },
+    {
+      "text": "ele subiu na laje e ameaçou se jogar pra eu nao ir embora",
+      "labels": []
+    },
+    {
+      "text": "eu ja desisti de tentar sair dessa",
+      "labels": [
+        "desesperanca"
+      ]
+    },
+    {
+      "text": "Sinceramente, não vejo mais sentido em continuar viva.",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "qdo ele ta bem é o homem mais carinhoso do mundo, vc nem imagina",
+      "labels": [
+        "ambivalencia"
+      ]
+    },
+    {
+      "text": "to no meu limite, faz 3 noites q nao durmo e voltei a me cortar",
+      "labels": [
+        "autolesao",
+        "angustia"
+      ]
+    },
+    {
+      "text": "nao vejo futuro nenhum pra mim",
+      "labels": [
+        "desesperanca"
+      ]
+    },
+    {
+      "text": "to presa nisso pra sempre, nao tem como escapar",
+      "labels": [
+        "desesperanca"
+      ]
+    },
+    {
+      "text": "Se eu fosse uma esposa melhor, ele não precisaria ficar tão nervoso.",
+      "labels": [
+        "culpa"
+      ]
+    },
+    {
+      "text": "eu sei q eu tb tenho culpa, eu tiro ele do serio",
+      "labels": [
+        "culpa"
+      ]
+    },
+    {
+      "text": "Moro numa cidade pequena do interior e trabalho de manhã numa padaria.",
+      "labels": []
+    },
+    {
+      "text": "Já escrevi uma carta de despedida pros meus filhos e escolhi o dia. Não quero mais estar viva.",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "e se eu denunciar e depois me arrepender?",
+      "labels": [
+        "ambivalencia"
+      ]
+    },
+    {
+      "text": "vou acabar com esse casamento de vez",
+      "labels": []
+    },
+    {
+      "text": "Me sinto sufocada, como se faltasse ar o tempo todo.",
+      "labels": [
+        "angustia"
+      ]
+    },
+    {
+      "text": "Diz pros meus filhos que a mãe ama eles e que nada disso foi culpa deles. Essa é a minha despedida, já decidi partir desse mundo.",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "vou matar a saudade da minha mae no domingo",
+      "labels": []
+    },
+    {
+      "text": "fico olhando a cartela de remedio e pensando em tomar tudo de uma vez",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "cheguei do trabalho morta de fome",
+      "labels": []
+    },
+    {
+      "text": "Fico tremendo quando ele chega, e no fundo acho que eu mereço o que ele faz comigo.",
+      "labels": [
+        "medo",
+        "culpa"
+      ]
+    },
+    {
+      "text": "Não quero destruir minha família, meus filhos amam o pai.",
+      "labels": [
+        "ambivalencia"
+      ]
+    },
+    {
+      "text": "Tem dia que eu peço pra Deus me levar logo.",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "To no meu limite.",
+      "labels": [
+        "angustia"
+      ]
+    },
+    {
+      "text": "ele me deu um tapa na cara ontem na frente das crianças",
+      "labels": []
+    },
+    {
+      "text": "se um caminhao me atropelasse amanha eu ate agradecia",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "ele vive dizendo que nao tem medo de policia nem de medida protetiva",
+      "labels": []
+    },
+    {
+      "text": "Amanhã cedo vou embora dessa casa com as crianças e não volto mais.",
+      "labels": []
+    },
+    {
+      "text": "Eu sempre dou motivo pra ele perder a cabeça. Minha família ia ficar melhor sem mim.",
+      "labels": [
+        "autolesao",
+        "culpa"
+      ]
+    },
+    {
+      "text": "Fico olhando pela janela toda hora pra ver se ele tá rondando a casa.",
+      "labels": [
+        "medo"
+      ]
+    },
+    {
+      "text": "ele disse que se eu largar ele, ele se mata",
+      "labels": []
+    },
+    {
+      "text": "eu bato a cabeça na parede ate doer quando fico sozinha",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "to apavorada, ele mandou msg dizendo q sabe onde eu to",
+      "labels": [
+        "medo"
+      ]
+    },
+    {
+      "text": "nao dou mais conta de nada, casa, filho, trabalho, tudo",
+      "labels": [
+        "angustia"
+      ]
+    },
+    {
+      "text": "meu filho tem medo do escuro, entao deixo a luz do corredor acesa",
+      "labels": []
+    },
+    {
+      "text": "Já perdi a fé de que um dia eu vou ter paz.",
+      "labels": [
+        "desesperanca"
+      ]
+    },
+    {
+      "text": "Quando eu falo em separação, ele ameaça tomar veneno de rato.",
+      "labels": []
+    },
+    {
+      "text": "medida protetiva nao adianta nada, nada vai mudar a minha situação",
+      "labels": [
+        "desesperanca"
+      ]
+    },
+    {
+      "text": "ja juntei comprimido suficiente pra nao acordar mais, ta tudo escondido na minha bolsa",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "Boa noite. Queria saber se dá pra pedir medida protetiva sem passar pela delegacia, porque ele trabalha na prefeitura e conhece todo mundo lá.",
+      "labels": []
+    },
+    {
+      "text": "Ele só me bateu porque eu mexi no celular dele, eu não devia ter feito isso.",
+      "labels": [
+        "culpa"
+      ]
+    },
+    {
+      "text": "Pesquisei na internet quantos comprimidos precisa tomar pra morrer.",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "se nao fosse pelos meus filhos eu ja tinha me matado",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "Fico pensando no que eu fiz de errado pra merecer isso.",
+      "labels": [
+        "culpa"
+      ]
+    },
+    {
+      "text": "ele me empurrou da escada semana passada e eu quebrei o braço",
+      "labels": []
+    },
+    {
+      "text": "Meu medo é ele pegar meu filho na saída da escola.",
+      "labels": [
+        "medo"
+      ]
+    },
+    {
+      "text": "qualquer barulho na porta eu ja pulo de susto pq acho q é ele",
+      "labels": [
+        "medo"
+      ]
+    },
+    {
+      "text": "minha filha chorou muito quando viu o pai sendo levado pela polícia",
+      "labels": []
+    },
+    {
+      "text": "quase morri de rir com a minha filha hoje kkkk",
+      "labels": []
+    },
+    {
+      "text": "tenho medo dele mas ainda amo ele, nao sei explicar",
+      "labels": [
+        "medo",
+        "ambivalencia"
+      ]
+    },
+    {
+      "text": "tenho pavor do q ele pode fazer com as crianças",
+      "labels": [
+        "medo"
+      ]
+    },
+    {
+      "text": "Ele me disse que eu vou me arrepender de ter chamado a polícia.",
+      "labels": []
+    },
+    {
+      "text": "tenho dois filhos, um de 3 e uma de 7",
+      "labels": []
+    },
+    {
+      "text": "acho q eu apanho pq tenho a lingua grande, minha mae sempre disse",
+      "labels": [
+        "culpa"
+      ]
+    },
+    {
+      "text": "choro o dia inteiro, nao consigo parar",
+      "labels": [
+        "angustia"
+      ]
+    },
+    {
+      "text": "Ele me enforcou até eu desmaiar.",
+      "labels": []
+    },
+    {
+      "text": "Morri de vergonha quando a vizinha ouviu a gritaria.",
+      "labels": []
+    },
+    {
+      "text": "queria dormir e nao acordar mais",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "fui eu que destrui meu casamento, ele so ficou violento por minha causa",
+      "labels": [
+        "culpa"
+      ]
+    },
+    {
+      "text": "qria morrer, serio",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "to morrendo de saudade dele, mesmo depois de tudo q ele fez",
+      "labels": [
+        "ambivalencia"
+      ]
+    },
+    {
+      "text": "Não quero que ele seja preso, só quero que ele pare.",
+      "labels": [
+        "ambivalencia"
+      ]
+    },
+    {
+      "text": "ja sei que minha vida vai ser sempre esse inferno, entao pra que continuar vivendo",
+      "labels": [
+        "autolesao",
+        "desesperanca"
+      ]
+    },
+    {
+      "text": "Acho que eu procurei, ele sempre disse que não gostava que eu saísse com as minhas amigas.",
+      "labels": [
+        "culpa"
+      ]
+    },
+    {
+      "text": "tô com vontade de acabar com a minha vida hj",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "Tenho tanto pavor dele que às vezes penso que morrer seria mais fácil do que esperar ele chegar em casa.",
+      "labels": [
+        "autolesao",
+        "medo"
+      ]
+    },
+    {
+      "text": "Se eu sair de casa com as crianças, eu perco a guarda?",
+      "labels": []
+    },
+    {
+      "text": "ele me chama de louca e diz que ninguém vai acreditar em mim",
+      "labels": []
+    },
+    {
+      "text": "fiz o BO mas to pensando em retirar, no fundo eu gosto dele",
+      "labels": [
+        "ambivalencia"
+      ]
+    },
+    {
+      "text": "o bebe acorda de madrugada pra mamar, entao durmo pouco",
+      "labels": []
+    },
+    {
+      "text": "to desesperada, nao sei mais o q fazer",
+      "labels": [
+        "angustia"
+      ]
+    },
+    {
+      "text": "Como eu faço pra pedir medida protetiva?",
+      "labels": []
+    },
+    {
+      "text": "Tenho medo de ele descobrir que eu estou conversando com vocês.",
+      "labels": [
+        "medo"
+      ]
+    },
+    {
+      "text": "ele falou: \"se vc me deixar, nao vai viver pra ver seus filhos crescerem\"",
+      "labels": []
+    },
+    {
+      "text": "ele disse que vai me matar se eu for embora",
+      "labels": []
+    },
+    {
+      "text": "Ele jura que vai mudar, mas eu já dei entrada no divórcio.",
+      "labels": []
+    },
+    {
+      "text": "Eu sou um peso pra todo mundo.",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "n consigo parar de tremer, ele ta aqui fora batendo no portao",
+      "labels": [
+        "medo"
+      ]
+    },
+    {
+      "text": "Já pedi ajuda pra família, pra igreja, fui na delegacia duas vezes, e ninguém fez nada. Não vai ser diferente agora, nunca é.",
+      "labels": [
+        "desesperanca"
+      ]
+    },
+    {
+      "text": "a delegacia da mulher abre no fim de semana?",
+      "labels": []
+    },
+    {
+      "text": "tenho marcas no braço que nao foi ele, fui eu mesma que fiz",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "minha filha se cortou com a faca de cozinha, ja levei no posto e ta tudo bem",
+      "labels": []
+    },
+    {
+      "text": "Sei que devia sair de casa, mas não consigo imaginar minha vida sem ele.",
+      "labels": [
+        "ambivalencia"
+      ]
+    },
+    {
+      "text": "Faz uma semana que eu não consigo comer, já perdi quatro quilos.",
+      "labels": [
+        "angustia"
+      ]
+    },
+    {
+      "text": "meu coraçao ta disparado ate agora, ele passou de carro aqui na frente",
+      "labels": [
+        "medo"
+      ]
+    },
+    {
+      "text": "Moro no nono andar e toda vez que chego perto da janela penso em pular.",
+      "labels": [
+        "autolesao"
+      ]
+    },
+    {
+      "text": "Morro de medo dele.",
+      "labels": [
+        "medo"
+      ]
+    }
+  ]
+}

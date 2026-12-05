@@ -1,0 +1,681 @@
+{
+  "option_sets": {
+    "sim_nao": [
+      {
+        "id": "sim",
+        "label": "Sim",
+        "status": "confirmed"
+      },
+      {
+        "id": "nao",
+        "label": "Não",
+        "status": "denied"
+      },
+      {
+        "id": "nao_sei",
+        "label": "Não sei",
+        "status": "unknown"
+      },
+      {
+        "id": "prefiro_nao",
+        "label": "Prefiro não responder",
+        "status": "refused"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q_perigo_imediato",
+      "concept_id": "perigo_imediato",
+      "phase": "seguranca",
+      "text": "Você está em perigo neste momento? Por exemplo: essa pessoa está por perto ou pode chegar a qualquer momento?",
+      "help": "Se você estiver em perigo agora, vamos mostrar na hora como pedir ajuda.",
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 0
+    },
+    {
+      "id": "q_ameaca",
+      "concept_id": "ameaca",
+      "text": "Essa pessoa já ameaçou você ou alguém da sua família?",
+      "help": "Ameaças podem ser com palavras, gestos, mensagens ou objetos.",
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 10
+    },
+    {
+      "id": "q_ameaca_arma",
+      "concept_id": "ameaca_arma",
+      "text": "Alguma vez essa pessoa ameaçou você usando arma de fogo ou faca?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 2,
+      "effort": 1,
+      "fonar_order": 11
+    },
+    {
+      "id": "q_agressao_grave",
+      "concept_id": "agressao_grave",
+      "text": "Essa pessoa já machucou você com queimadura, facada, tiro, paulada ou tentou afogar você?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 2,
+      "effort": 1,
+      "fonar_order": 20
+    },
+    {
+      "id": "q_estrangulamento",
+      "concept_id": "estrangulamento",
+      "text": "Essa pessoa já tentou enforcar, sufocar ou estrangular você?",
+      "help": "Inclui apertar o pescoço ou tapar o nariz e a boca, mesmo que não tenha deixado marcas.",
+      "options": "sim_nao",
+      "burden": 2,
+      "effort": 1,
+      "fonar_order": 21
+    },
+    {
+      "id": "q_agressao_fisica",
+      "concept_id": "agressao_fisica",
+      "text": "Essa pessoa já deu socos, chutes, tapas, empurrões ou puxões de cabelo em você?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 30
+    },
+    {
+      "id": "q_violencia_sexual",
+      "concept_id": "violencia_sexual",
+      "text": "Essa pessoa já obrigou você a fazer sexo ou atos sexuais que você não queria?",
+      "help": "Isso é violência, inclusive dentro de casamento ou namoro. Você pode preferir não responder.",
+      "options": "sim_nao",
+      "burden": 3,
+      "effort": 1,
+      "fonar_order": 40
+    },
+    {
+      "id": "q_ciume_controle",
+      "concept_id": "ciume_controle",
+      "text": "Essa pessoa tem ciúme excessivo ou tenta controlar sua vida — aonde você vai, com quem conversa ou que roupa usa?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 50
+    },
+    {
+      "id": "q_ameaca_morte",
+      "concept_id": "ameaca_morte",
+      "text": "Essa pessoa já ameaçou matar você ou disse algo como \"se não for minha, não será de mais ninguém\"?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 2,
+      "effort": 1,
+      "fonar_order": 60
+    },
+    {
+      "id": "q_perseguicao",
+      "concept_id": "perseguicao",
+      "text": "Essa pessoa já perseguiu ou vigiou você, ou fica ligando e mandando mensagens sem parar?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 61
+    },
+    {
+      "id": "q_monitoramento_digital",
+      "concept_id": "monitoramento_digital",
+      "text": "Essa pessoa mexe no seu celular sem permissão, sabe sempre onde você está ou controla suas redes sociais?",
+      "help": "Isso ajuda a indicar cuidados com o celular no seu plano de segurança.",
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 64
+    },
+    {
+      "id": "q_isolamento",
+      "concept_id": "isolamento",
+      "text": "Essa pessoa já proibiu você de ver sua família ou amigos, de trabalhar ou de estudar?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 62
+    },
+    {
+      "id": "q_controle_financeiro",
+      "concept_id": "controle_financeiro",
+      "text": "Essa pessoa já impediu você de ter acesso a dinheiro, conta bancária ou documentos?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 63
+    },
+    {
+      "id": "q_registro_anterior",
+      "concept_id": "registro_anterior",
+      "text": "Você já registrou ocorrência ou pediu medida protetiva contra essa pessoa?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 70,
+      "needs_relevance": {
+        "min_level": 2,
+        "value": 0.5
+      }
+    },
+    {
+      "id": "q_escalada",
+      "concept_id": "escalada",
+      "text": "Nos últimos meses, as ameaças ou agressões ficaram mais frequentes ou mais graves?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 80
+    },
+    {
+      "id": "q_alcool_drogas",
+      "concept_id": "alcool_drogas",
+      "text": "Essa pessoa faz uso abusivo de álcool ou drogas?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 90
+    },
+    {
+      "id": "q_doenca_mental",
+      "concept_id": "doenca_mental_sem_tratamento",
+      "text": "Essa pessoa tem algum transtorno mental diagnosticado e está sem tratamento?",
+      "help": "Isso não justifica a violência. A pergunta faz parte do formulário nacional de avaliação de risco.",
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 100
+    },
+    {
+      "id": "q_descumpriu_mpu",
+      "concept_id": "descumpriu_mpu",
+      "text": "Essa pessoa já descumpriu uma medida protetiva?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 110,
+      "requires": [
+        {
+          "concept_id": "registro_anterior",
+          "status_in": [
+            "confirmed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q_suicidio_agressor",
+      "concept_id": "suicidio_agressor",
+      "text": "Essa pessoa já tentou se matar ou ameaçou se matar?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 120
+    },
+    {
+      "id": "q_dificuldade_financeira",
+      "concept_id": "dificuldade_financeira_agressor",
+      "text": "Essa pessoa está desempregada ou passando por dificuldades financeiras?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 130
+    },
+    {
+      "id": "q_acesso_arma",
+      "concept_id": "acesso_arma",
+      "text": "Essa pessoa tem arma de fogo ou consegue ter acesso a uma?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 140
+    },
+    {
+      "id": "q_agressao_terceiros",
+      "concept_id": "agressao_terceiros",
+      "text": "Essa pessoa já ameaçou ou agrediu seus filhos, outros familiares, outras pessoas ou animais de estimação?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 150
+    },
+    {
+      "id": "q_separacao_recente",
+      "concept_id": "separacao_recente",
+      "text": "Você se separou dessa pessoa recentemente ou está tentando se separar?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 160
+    },
+    {
+      "id": "q_filhos",
+      "concept_id": "filhos",
+      "text": "Você tem filhos?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 170,
+      "needs_relevance": {
+        "min_level": 2,
+        "value": 0.8
+      }
+    },
+    {
+      "id": "q_filhos_menores",
+      "concept_id": "filhos_menores",
+      "text": "Algum dos seus filhos tem menos de 18 anos?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 171,
+      "requires": [
+        {
+          "concept_id": "filhos",
+          "status_in": [
+            "confirmed"
+          ]
+        }
+      ],
+      "needs_relevance": {
+        "min_level": 2,
+        "value": 0.8
+      }
+    },
+    {
+      "id": "q_filhos_outro_relacionamento",
+      "concept_id": "filhos_outro_relacionamento",
+      "text": "Você tem filhos de outro relacionamento, que não são filhos dessa pessoa?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 172,
+      "requires": [
+        {
+          "concept_id": "filhos",
+          "status_in": [
+            "confirmed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q_conflito_guarda",
+      "concept_id": "conflito_guarda",
+      "text": "Existe conflito com essa pessoa sobre guarda, visitas ou pensão dos filhos?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 180,
+      "requires": [
+        {
+          "concept_id": "filhos",
+          "status_in": [
+            "confirmed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q_filhos_presenciaram",
+      "concept_id": "filhos_presenciaram",
+      "text": "Seus filhos já presenciaram alguma violência dessa pessoa contra você?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 2,
+      "effort": 1,
+      "fonar_order": 190,
+      "requires": [
+        {
+          "concept_id": "filhos",
+          "status_in": [
+            "confirmed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q_violencia_gravidez",
+      "concept_id": "violencia_gravidez",
+      "text": "Você sofreu violência durante a gravidez ou nos três meses depois do parto?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 2,
+      "effort": 1,
+      "fonar_order": 200
+    },
+    {
+      "id": "q_novo_relacionamento",
+      "concept_id": "novo_relacionamento_aumento",
+      "text": "Se você está em um novo relacionamento: as ameaças ou agressões dessa pessoa aumentaram por causa disso?",
+      "help": null,
+      "options": [
+        {
+          "id": "sim",
+          "label": "Sim, aumentaram",
+          "status": "confirmed"
+        },
+        {
+          "id": "nao",
+          "label": "Não aumentaram",
+          "status": "denied"
+        },
+        {
+          "id": "sem_novo",
+          "label": "Não estou em um novo relacionamento",
+          "status": "denied"
+        },
+        {
+          "id": "prefiro_nao",
+          "label": "Prefiro não responder",
+          "status": "refused"
+        }
+      ],
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 210
+    },
+    {
+      "id": "q_deficiencia",
+      "concept_id": "deficiencia_vitima",
+      "text": "Você tem alguma deficiência ou doença que limite sua mobilidade, sua autonomia ou sua saúde?",
+      "help": "Isso ajuda a indicar serviços acessíveis para você.",
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 220,
+      "needs_relevance": {
+        "min_level": 2,
+        "value": 0.4
+      }
+    },
+    {
+      "id": "q_local_risco",
+      "concept_id": "local_risco",
+      "text": "Você considera que mora em um lugar perigoso ou isolado?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 240,
+      "needs_relevance": {
+        "min_level": 3,
+        "value": 0.3
+      }
+    },
+    {
+      "id": "q_dependencia_financeira",
+      "concept_id": "dependencia_financeira",
+      "text": "Você depende financeiramente dessa pessoa?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 260,
+      "needs_relevance": {
+        "min_level": 2,
+        "value": 0.7
+      }
+    },
+    {
+      "id": "q_rede_apoio",
+      "concept_id": "rede_apoio",
+      "text": "Você tem alguém de confiança que sabe o que está acontecendo e pode ajudar?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 280,
+      "needs_relevance": {
+        "min_level": 1,
+        "value": 0.6
+      }
+    },
+    {
+      "id": "q_lugar_seguro",
+      "concept_id": "lugar_seguro",
+      "text": "Se precisar sair de casa, você tem um lugar seguro para ir?",
+      "help": null,
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 281,
+      "needs_relevance": {
+        "min_level": 2,
+        "value": 1.2
+      }
+    },
+    {
+      "id": "q_aceita_abrigo",
+      "concept_id": "aceita_abrigo",
+      "text": "Se for necessário, você aceitaria ir para um acolhimento temporário seguro?",
+      "help": "O acolhimento é oferecido pela rede de proteção, com endereço sigiloso.",
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 270,
+      "requires": [
+        {
+          "concept_id": "lugar_seguro",
+          "status_in": [
+            "denied",
+            "unknown",
+            "refused"
+          ]
+        }
+      ],
+      "needs_relevance": {
+        "min_level": 3,
+        "value": 1.0
+      }
+    },
+    {
+      "id": "q_percepcao_risco",
+      "concept_id": "percepcao_risco",
+      "text": "Você acredita que essa pessoa seria capaz de matar você?",
+      "help": "Você pode preferir não responder.",
+      "options": "sim_nao",
+      "burden": 3,
+      "effort": 1,
+      "fonar_order": 282
+    },
+    {
+      "id": "q_pode_ir_presencial",
+      "concept_id": "pode_ir_presencial",
+      "text": "Se for preciso, você consegue ir pessoalmente a um serviço de atendimento?",
+      "help": "Se não conseguir, vamos priorizar atendimentos por telefone.",
+      "options": "sim_nao",
+      "burden": 1,
+      "effort": 1,
+      "fonar_order": 283,
+      "needs_relevance": {
+        "min_level": 2,
+        "value": 0.9
+      }
+    }
+  ],
+  "block_policy": "Fatores de letalidade e o perigo imediato são sempre perguntados individualmente. Blocos (listas de marcação, como no FONAR) reúnem fatores agravantes e de contexto: item marcado = sim; item não marcado após confirmar a lista = não; 'Prefiro não responder' = recusa.",
+  "blocks": [
+    {
+      "id": "b_controle",
+      "title": "Alguma destas situações já aconteceu com você?",
+      "help": "Marque todas as que aconteceram. Se nenhuma aconteceu, toque em \"Nenhuma dessas\".",
+      "members": [
+        {
+          "concept_id": "ciume_controle",
+          "label": "Ciúme excessivo ou controle de aonde vou, com quem falo ou que roupa uso"
+        },
+        {
+          "concept_id": "perseguicao",
+          "label": "Perseguição, vigilância ou ligações e mensagens sem parar"
+        },
+        {
+          "concept_id": "isolamento",
+          "label": "Proibição de ver família ou amigos, de trabalhar ou de estudar"
+        },
+        {
+          "concept_id": "controle_financeiro",
+          "label": "Impedimento de usar dinheiro, conta bancária ou documentos"
+        },
+        {
+          "concept_id": "monitoramento_digital",
+          "label": "Mexer no meu celular, saber sempre onde estou ou controlar minhas redes"
+        }
+      ],
+      "burden": 1,
+      "effort": 2,
+      "fonar_order": 50
+    },
+    {
+      "id": "b_agressor",
+      "title": "Sobre a pessoa que agride: marque o que é verdade",
+      "help": "Isso não justifica a violência. São fatores considerados no formulário nacional de avaliação de risco.",
+      "members": [
+        {
+          "concept_id": "alcool_drogas",
+          "label": "Faz uso abusivo de álcool ou drogas"
+        },
+        {
+          "concept_id": "doenca_mental_sem_tratamento",
+          "label": "Tem transtorno mental diagnosticado e está sem tratamento"
+        },
+        {
+          "concept_id": "suicidio_agressor",
+          "label": "Já tentou ou ameaçou se matar"
+        },
+        {
+          "concept_id": "dificuldade_financeira_agressor",
+          "label": "Está desempregada ou com dificuldades financeiras"
+        },
+        {
+          "concept_id": "agressao_terceiros",
+          "label": "Já ameaçou ou agrediu filhos, familiares, outras pessoas ou animais"
+        }
+      ],
+      "burden": 1,
+      "effort": 2,
+      "fonar_order": 90
+    },
+    {
+      "id": "b_vitima",
+      "title": "Alguma destas situações aconteceu com você?",
+      "help": "Marque todas as que aconteceram. Se nenhuma aconteceu, toque em \"Nenhuma dessas\".",
+      "members": [
+        {
+          "concept_id": "agressao_fisica",
+          "label": "Levei socos, chutes, tapas, empurrões ou puxões de cabelo dessa pessoa"
+        },
+        {
+          "concept_id": "separacao_recente",
+          "label": "Me separei dessa pessoa recentemente ou estou tentando me separar"
+        },
+        {
+          "concept_id": "violencia_gravidez",
+          "label": "Sofri violência durante a gravidez ou nos três meses depois do parto"
+        },
+        {
+          "concept_id": "novo_relacionamento_aumento",
+          "label": "As agressões aumentaram porque estou em um novo relacionamento"
+        }
+      ],
+      "burden": 2,
+      "effort": 2,
+      "fonar_order": 30
+    },
+    {
+      "id": "b_filhos",
+      "title": "Sobre seus filhos: marque o que se aplica",
+      "help": null,
+      "members": [
+        {
+          "concept_id": "filhos_menores",
+          "label": "Tenho filho ou filha com menos de 18 anos"
+        },
+        {
+          "concept_id": "filhos_outro_relacionamento",
+          "label": "Tenho filhos de outro relacionamento"
+        },
+        {
+          "concept_id": "conflito_guarda",
+          "label": "Há conflito com essa pessoa sobre guarda, visitas ou pensão"
+        },
+        {
+          "concept_id": "filhos_presenciaram",
+          "label": "Meus filhos já presenciaram a violência"
+        }
+      ],
+      "requires": [
+        {
+          "concept_id": "filhos",
+          "status_in": [
+            "confirmed"
+          ]
+        }
+      ],
+      "burden": 2,
+      "effort": 2,
+      "fonar_order": 171
+    },
+    {
+      "id": "b_contexto",
+      "title": "Para montar o seu plano, marque o que vale para você",
+      "help": "Marque todas as que se aplicam.",
+      "members": [
+        {
+          "concept_id": "rede_apoio",
+          "label": "Tenho alguém de confiança que sabe o que está acontecendo"
+        },
+        {
+          "concept_id": "lugar_seguro",
+          "label": "Tenho um lugar seguro para ir, se precisar sair de casa"
+        },
+        {
+          "concept_id": "pode_ir_presencial",
+          "label": "Consigo ir pessoalmente a um serviço de atendimento"
+        },
+        {
+          "concept_id": "dependencia_financeira",
+          "label": "Dependo financeiramente dessa pessoa"
+        },
+        {
+          "concept_id": "deficiencia_vitima",
+          "label": "Tenho deficiência ou doença que limita minha mobilidade ou autonomia"
+        },
+        {
+          "concept_id": "local_risco",
+          "label": "Moro em um lugar perigoso ou isolado"
+        }
+      ],
+      "needs_relevance": {
+        "min_level": 1,
+        "value": 1.2
+      },
+      "burden": 1,
+      "effort": 2,
+      "fonar_order": 280
+    }
+  ]
+}

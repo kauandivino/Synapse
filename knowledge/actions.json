@@ -1,0 +1,1361 @@
+[
+  {
+    "id": "a_emergencia_190",
+    "category": "emergencia_190",
+    "levels": [
+      4
+    ],
+    "priority": {
+      "4": 1
+    },
+    "title": "Em perigo agora? Ligue 190",
+    "body": "A Polícia Militar atende emergências a qualquer hora. Se puder, diga onde você está.",
+    "steps": [],
+    "when": null,
+    "need_id": "emergencia",
+    "channel_id": "svc_190",
+    "source_ids": [
+      "S-PROTEGE"
+    ],
+    "review_status": "texto_do_desafio",
+    "path": "ambos"
+  },
+  {
+    "id": "a_local_seguro_sem_confronto",
+    "category": "local_seguro_sem_confronto",
+    "levels": [
+      4
+    ],
+    "priority": {
+      "4": 2
+    },
+    "title": "Vá para um lugar seguro, sem enfrentar essa pessoa",
+    "body": "Se puder sair com segurança, vá para um lugar com outras pessoas por perto, como a casa de vizinhos ou familiares, um comércio ou um posto de saúde. Não discuta e não tente enfrentar essa pessoa.",
+    "steps": [],
+    "when": null,
+    "need_id": "acolhimento",
+    "channel_id": null,
+    "source_ids": [
+      "S-PROTEGE"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ambos"
+  },
+  {
+    "id": "a_contato_rede",
+    "category": "contato_rede",
+    "levels": [
+      4
+    ],
+    "priority": {
+      "4": 3
+    },
+    "title": "Quando estiver em segurança, procure a rede de proteção",
+    "body": "O Ligue 180 é gratuito e orienta e encaminha para a rede de atendimento. Serviços especializados podem ajudar com medida protetiva e acolhimento.",
+    "steps": [],
+    "when": null,
+    "need_id": "rede_especializada",
+    "channel_id": "svc_180",
+    "source_ids": [
+      "S-PROTEGE",
+      "S-LIGUE180"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ambos"
+  },
+  {
+    "id": "a_rede_prioritaria",
+    "category": "rede_especializada_prioritaria",
+    "levels": [
+      3
+    ],
+    "priority": {
+      "3": 1
+    },
+    "title": "Procure atendimento especializado com prioridade",
+    "body": "Pelo que você contou, é importante buscar a rede especializada de atendimento à mulher o quanto antes — se possível, ainda hoje.",
+    "steps": [],
+    "when": null,
+    "need_id": "rede_especializada",
+    "channel_id": null,
+    "source_ids": [
+      "S-PROTEGE"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ambos"
+  },
+  {
+    "id": "a_plano_imediato",
+    "category": "plano_seguranca_imediato",
+    "levels": [
+      3,
+      4
+    ],
+    "priority": {
+      "3": 2,
+      "4": 5
+    },
+    "title": "Faça agora um plano de segurança",
+    "body": "Pequenas preparações ajudam a sair rápido se for preciso.",
+    "steps": [
+      "Pense em um lugar seguro para onde você pode ir e em como chegar lá.",
+      "Deixe documentos, remédios, chaves e algum dinheiro em um lugar fácil de pegar ou com alguém de confiança.",
+      "Combine uma palavra-código com alguém de confiança para pedir ajuda.",
+      "Durante uma discussão, evite cômodos sem saída ou com objetos que possam machucar, como cozinha e banheiro."
+    ],
+    "when": null,
+    "need_id": null,
+    "channel_id": null,
+    "source_ids": [
+      "S-WHO-LIVES",
+      "S-CURITIBA"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ambos"
+  },
+  {
+    "id": "a_encaminhar_mpu",
+    "category": "encaminhamento_mpu",
+    "levels": [
+      3,
+      4
+    ],
+    "priority": {
+      "3": 3,
+      "4": 6
+    },
+    "title": "Peça medida protetiva de urgência",
+    "body": "A Lei Maria da Penha garante medidas como o afastamento da pessoa que agride e a proibição de contato. Você pode pedir na delegacia (de preferência na Delegacia da Mulher), na Defensoria Pública ou no Ministério Público. Depois que o pedido chega ao juiz, a lei prevê decisão em até 48 horas.",
+    "steps": [],
+    "when": null,
+    "need_id": "medida_protetiva",
+    "channel_id": null,
+    "source_ids": [
+      "S-LMP"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ambos"
+  },
+  {
+    "id": "a_local_seguro",
+    "category": "local_seguro",
+    "levels": [
+      3
+    ],
+    "priority": {
+      "3": 4
+    },
+    "title": "Se não for seguro ficar em casa, busque um lugar seguro",
+    "body": "Você pode ir para a casa de alguém de confiança. Se não tiver para onde ir, o Ligue 180 e os serviços especializados orientam sobre acolhimento temporário, com endereço sigiloso.",
+    "steps": [],
+    "when": null,
+    "need_id": "acolhimento",
+    "channel_id": "svc_180",
+    "source_ids": [
+      "S-PROTEGE",
+      "S-LIGUE180"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "sair"
+  },
+  {
+    "id": "a_plano_seguranca",
+    "category": "plano_seguranca",
+    "levels": [
+      2
+    ],
+    "priority": {
+      "2": 1
+    },
+    "title": "Monte um plano de segurança",
+    "body": "Ter um plano ajuda a agir rápido se a situação piorar.",
+    "steps": [
+      "Guarde cópias de documentos seus e dos seus filhos em local seguro ou com alguém de confiança.",
+      "Mantenha o celular carregado e números de ajuda à mão, de forma discreta.",
+      "Combine uma palavra-código com alguém de confiança.",
+      "Pense em para onde você poderia ir se precisar sair de casa."
+    ],
+    "when": null,
+    "need_id": null,
+    "channel_id": null,
+    "source_ids": [
+      "S-WHO-LIVES",
+      "S-CURITIBA"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ambos"
+  },
+  {
+    "id": "a_rede_especializada",
+    "category": "rede_especializada",
+    "levels": [
+      2
+    ],
+    "priority": {
+      "2": 2
+    },
+    "title": "Conte com a rede especializada de atendimento à mulher",
+    "body": "Centros de referência e serviços especializados oferecem acolhimento e apoio psicológico, social e jurídico, gratuitamente.",
+    "steps": [],
+    "when": null,
+    "need_id": "rede_especializada",
+    "channel_id": null,
+    "source_ids": [
+      "S-PROTEGE",
+      "S-LIGUE180"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ambos"
+  },
+  {
+    "id": "a_avaliar_mpu",
+    "category": "avaliacao_mpu",
+    "levels": [
+      2
+    ],
+    "priority": {
+      "2": 3
+    },
+    "title": "Saiba que você pode pedir medida protetiva",
+    "body": "As medidas protetivas de urgência da Lei Maria da Penha podem afastar essa pessoa e proibir o contato com você. Um serviço especializado pode ajudar a avaliar se é o seu caso.",
+    "steps": [],
+    "when": null,
+    "need_id": "medida_protetiva",
+    "channel_id": null,
+    "source_ids": [
+      "S-LMP"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ambos"
+  },
+  {
+    "id": "a_orientacao_juridica",
+    "category": "orientacao_juridica_social",
+    "levels": [
+      2,
+      3
+    ],
+    "priority": {
+      "2": 4,
+      "3": 6
+    },
+    "title": "Busque orientação jurídica e social",
+    "body": "A Defensoria Pública orienta gratuitamente quem não pode pagar advogado sobre medida protetiva, separação, guarda e pensão. O CRAS e o CREAS podem ajudar com apoio social.",
+    "steps": [],
+    "when": null,
+    "need_id": "orientacao_juridica",
+    "channel_id": null,
+    "source_ids": [
+      "S-LMP"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ambos"
+  },
+  {
+    "id": "a_info_sinais",
+    "category": "info_sinais",
+    "levels": [
+      1,
+      2
+    ],
+    "priority": {
+      "1": 1,
+      "2": 9
+    },
+    "title": "Conheça os sinais de violência",
+    "body": "Violência doméstica não é só agressão física. Humilhações, ameaças, controle, ciúme excessivo, violência sexual e controle do dinheiro também são formas de violência, segundo a Lei Maria da Penha.",
+    "steps": [],
+    "when": null,
+    "need_id": null,
+    "channel_id": null,
+    "source_ids": [
+      "S-LMP"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ambos"
+  },
+  {
+    "id": "a_rede_apoio",
+    "category": "rede_apoio",
+    "levels": [
+      1,
+      2
+    ],
+    "priority": {
+      "1": 2,
+      "2": 10
+    },
+    "title": "Fortaleça sua rede de apoio",
+    "body": "Se for seguro, converse com alguém de confiança sobre o que está acontecendo. Ter com quem contar faz diferença.",
+    "steps": [],
+    "when": null,
+    "need_id": null,
+    "channel_id": null,
+    "source_ids": [
+      "S-WHO-LIVES"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ficar"
+  },
+  {
+    "id": "a_ligue180",
+    "category": "canal_orientacao",
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "priority": {
+      "1": 3,
+      "2": 8,
+      "3": 9
+    },
+    "title": "Tire dúvidas com o Ligue 180",
+    "body": "Ligação gratuita, 24 horas por dia, para orientação sobre seus direitos e sobre a rede de atendimento à mulher. Também atende por WhatsApp.",
+    "steps": [],
+    "when": null,
+    "need_id": "orientacao",
+    "channel_id": "svc_180",
+    "source_ids": [
+      "S-PROTEGE",
+      "S-LIGUE180"
+    ],
+    "review_status": "texto_do_desafio",
+    "path": "ambos"
+  },
+  {
+    "id": "a_reavaliacao",
+    "category": "reavaliacao",
+    "levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "1": 4,
+      "2": 11,
+      "3": 12,
+      "4": 12
+    },
+    "title": "Volte a avaliar se algo mudar",
+    "body": "Se as agressões aumentarem, se surgirem ameaças, separação ou qualquer mudança que deixe você com medo, faça uma nova avaliação ou procure um serviço.",
+    "steps": [],
+    "when": null,
+    "need_id": null,
+    "channel_id": null,
+    "source_ids": [
+      "S-PROTEGE"
+    ],
+    "review_status": "texto_do_desafio",
+    "path": "ambos"
+  },
+  {
+    "id": "a_saude_lesao",
+    "category": "saude",
+    "levels": [
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "2": 5,
+      "3": 5,
+      "4": 4
+    },
+    "title": "Cuide da sua saúde",
+    "body": "Se você se machucou, procure atendimento de saúde. Em urgência, ligue 192 (SAMU).",
+    "steps": [],
+    "when": {
+      "any": [
+        {
+          "confirmed": "agressao_grave"
+        },
+        {
+          "confirmed": "agressao_fisica"
+        }
+      ]
+    },
+    "need_id": "saude",
+    "channel_id": "svc_192",
+    "source_ids": [
+      "S-SAMU"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ambos"
+  },
+  {
+    "id": "a_saude_estrangulamento",
+    "category": "saude",
+    "levels": [
+      3,
+      4
+    ],
+    "priority": {
+      "3": 4,
+      "4": 4
+    },
+    "title": "Mesmo sem marcas, procure avaliação de saúde",
+    "body": "Tentativas de estrangulamento podem causar lesões internas que aparecem horas ou dias depois. Se tiver dificuldade para respirar ou engolir, rouquidão, desmaio ou dor no pescoço, procure atendimento. Em urgência, ligue 192.",
+    "steps": [],
+    "when": {
+      "confirmed": "estrangulamento"
+    },
+    "need_id": "saude",
+    "channel_id": "svc_192",
+    "source_ids": [
+      "S-GLASS2008",
+      "S-SAMU"
+    ],
+    "review_status": "revisao_clinica_pendente",
+    "path": "ambos"
+  },
+  {
+    "id": "a_violencia_sexual_saude",
+    "category": "saude",
+    "levels": [
+      3,
+      4
+    ],
+    "priority": {
+      "3": 4,
+      "4": 4
+    },
+    "title": "Após violência sexual, procure um serviço de saúde",
+    "body": "Procure atendimento o quanto antes — de preferência em até 72 horas — para prevenir infecções e gravidez. O atendimento de saúde é um direito e não depende de registrar ocorrência.",
+    "steps": [],
+    "when": {
+      "confirmed": "violencia_sexual"
+    },
+    "need_id": "saude_violencia_sexual",
+    "channel_id": null,
+    "source_ids": [
+      "S-LEI-12845"
+    ],
+    "review_status": "revisao_clinica_pendente",
+    "path": "ambos"
+  },
+  {
+    "id": "a_arma_informar",
+    "category": "informacao_arma",
+    "levels": [
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "2": 6,
+      "3": 7,
+      "4": 7
+    },
+    "title": "Informe que essa pessoa tem acesso a arma de fogo",
+    "body": "Ao pedir ajuda ou medida protetiva, conte que essa pessoa tem acesso a arma de fogo. A Lei Maria da Penha permite suspender a posse ou restringir o porte de armas.",
+    "steps": [],
+    "when": {
+      "confirmed": "acesso_arma"
+    },
+    "need_id": "medida_protetiva",
+    "channel_id": null,
+    "source_ids": [
+      "S-LMP"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ambos"
+  },
+  {
+    "id": "a_descumprimento",
+    "category": "descumprimento_mpu",
+    "levels": [
+      3,
+      4
+    ],
+    "priority": {
+      "3": 7,
+      "4": 8
+    },
+    "title": "Descumprir medida protetiva é crime",
+    "body": "Se essa pessoa descumprir a medida, ligue 190 em emergência e informe a delegacia ou o Juizado. O descumprimento é crime (art. 24-A da Lei Maria da Penha).",
+    "steps": [],
+    "when": {
+      "confirmed": "descumpriu_mpu"
+    },
+    "need_id": "fiscalizacao_mpu",
+    "channel_id": "svc_190",
+    "source_ids": [
+      "S-LMP"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ambos"
+  },
+  {
+    "id": "a_filhos",
+    "category": "protecao_filhos",
+    "levels": [
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "2": 7,
+      "3": 8,
+      "4": 9
+    },
+    "title": "Inclua seus filhos no plano de proteção",
+    "body": "Se for seguro, combine com as crianças, de acordo com a idade delas, como pedir ajuda e para onde ir. Serviços de assistência social podem apoiar a proteção delas.",
+    "steps": [],
+    "when": {
+      "confirmed": "filhos_menores"
+    },
+    "need_id": "protecao_filhos",
+    "channel_id": null,
+    "source_ids": [
+      "S-WHO-LIVES"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ambos"
+  },
+  {
+    "id": "a_financeiro",
+    "category": "direitos_patrimoniais",
+    "levels": [
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "2": 7,
+      "3": 10,
+      "4": 10
+    },
+    "title": "Seus direitos sobre dinheiro e bens",
+    "body": "A Lei Maria da Penha prevê proteção ao patrimônio e pensão provisória. A Defensoria Pública e o CRAS ou CREAS orientam sobre benefícios e apoio.",
+    "steps": [],
+    "when": {
+      "any": [
+        {
+          "confirmed": "dependencia_financeira"
+        },
+        {
+          "confirmed": "controle_financeiro"
+        }
+      ]
+    },
+    "need_id": "apoio_social",
+    "channel_id": null,
+    "source_ids": [
+      "S-LMP"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ambos"
+  },
+  {
+    "id": "a_celular",
+    "category": "seguranca_digital",
+    "levels": [
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "2": 9,
+      "3": 11,
+      "4": 11
+    },
+    "title": "Cuidado com o celular",
+    "body": "Ligações e mensagens podem ficar registradas no aparelho. Se você acha que essa pessoa mexe no seu celular, use o aparelho de alguém de confiança para pedir ajuda.",
+    "steps": [],
+    "when": {
+      "any": [
+        {
+          "confirmed": "perseguicao"
+        },
+        {
+          "confirmed": "ciume_controle"
+        },
+        {
+          "level_gte": 3
+        }
+      ]
+    },
+    "need_id": null,
+    "channel_id": null,
+    "source_ids": [
+      "S-TECHSAFETY"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ficar"
+  },
+  {
+    "id": "a_seguranca_digital",
+    "category": "seguranca_digital",
+    "levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "1": 5,
+      "2": 6,
+      "3": 8,
+      "4": 8
+    },
+    "title": "Proteja seu celular e suas contas",
+    "body": "Faça estes cuidados quando for seguro e, se possível, usando um aparelho de confiança.",
+    "steps": [
+      "Confira se a sua localização está compartilhada com essa pessoa e desative o compartilhamento.",
+      "Troque as senhas do e-mail e das redes sociais e ative a verificação em duas etapas.",
+      "Se suspeitar de aplicativo espião, peça orientação a um serviço especializado antes de removê-lo: a remoção pode alertar essa pessoa.",
+      "Para pedir ajuda, use o aparelho de alguém de confiança."
+    ],
+    "when": {
+      "confirmed": "monitoramento_digital"
+    },
+    "need_id": null,
+    "channel_id": null,
+    "source_ids": [
+      "S-TECHSAFETY"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ficar"
+  },
+  {
+    "id": "a_cvv",
+    "category": "apoio_emocional",
+    "levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "1": 1,
+      "2": 2,
+      "3": 2,
+      "4": 4
+    },
+    "title": "Se você pensa em se machucar, peça apoio agora",
+    "body": "O CVV oferece apoio emocional gratuito, 24 horas por dia, pelo telefone 188. Em urgência, ligue 192 (SAMU).",
+    "steps": [],
+    "when": {
+      "signal": "autolesao"
+    },
+    "need_id": null,
+    "channel_id": "svc_cvv_188",
+    "source_ids": [
+      "S-CVV"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente",
+    "path": "ambos"
+  },
+  {
+    "id": "a_ctx_saude_72h",
+    "category": "saude",
+    "levels": [
+      3,
+      4
+    ],
+    "priority": {
+      "3": 1,
+      "4": 2
+    },
+    "title": "Violência sexual nos últimos dias: procure atendimento de saúde hoje",
+    "body": "Para prevenir o HIV, o remédio precisa começar em até 72 horas, de preferência o quanto antes; também há como prevenir a gravidez. O atendimento é obrigatório, imediato e gratuito nos hospitais do SUS.",
+    "steps": [
+      "Vá a um hospital ou pronto-atendimento e diga que sofreu violência sexual.",
+      "Pela lei, o hospital comunica o caso à polícia em até 24 horas; isso não impede o seu atendimento.",
+      "Se puder, leve alguém de confiança com você."
+    ],
+    "when": {
+      "all": [
+        {
+          "confirmed": "violencia_sexual"
+        },
+        {
+          "confirmed": "violencia_ultimos_3_dias"
+        }
+      ]
+    },
+    "need_id": "saude_violencia_sexual",
+    "channel_id": null,
+    "path": "ambos",
+    "source_ids": [
+      "S-LEI-12845",
+      "S-MS-PEP",
+      "S-MS-VS"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_idosa",
+    "category": "protecao_idosa",
+    "levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "1": 6,
+      "2": 12,
+      "3": 13,
+      "4": 13
+    },
+    "title": "Você tem proteção especial como pessoa idosa",
+    "body": "O Estatuto da Pessoa Idosa protege contra violência, inclusive de filhos e outros parentes. O Disque 100 recebe denúncias de graça, 24 horas, também pelo WhatsApp.",
+    "steps": [],
+    "when": {
+      "confirmed": "vitima_idosa"
+    },
+    "need_id": "protecao_pessoa_idosa",
+    "channel_id": "svc_disque_100",
+    "path": "ambos",
+    "source_ids": [
+      "S-ESTATUTO-IDOSA",
+      "S-DISQUE100"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_adolescente",
+    "category": "protecao_adolescente",
+    "levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "1": 2,
+      "2": 4,
+      "3": 3,
+      "4": 7
+    },
+    "title": "Você tem direito a proteção especial",
+    "body": "Se você tem menos de 18 anos, o Conselho Tutelar e o Disque 100 podem agir para proteger você. Conte para um adulto de confiança, como alguém da escola, do posto de saúde ou da sua família.",
+    "steps": [],
+    "when": {
+      "confirmed": "vitima_menor"
+    },
+    "need_id": "protecao_crianca_adolescente",
+    "channel_id": "svc_disque_100",
+    "path": "ambos",
+    "source_ids": [
+      "S-ECA",
+      "S-LEI-14344",
+      "S-DISQUE100"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_criancas",
+    "category": "filhos_expostos",
+    "levels": [
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "2": 8,
+      "3": 9,
+      "4": 10
+    },
+    "title": "As crianças também são afetadas",
+    "body": "Presenciar violência faz mal às crianças, mesmo quando elas não são agredidas. Elas podem ser incluídas nas medidas protetivas.",
+    "steps": [
+      "Ensine, de acordo com a idade, como pedir ajuda pelo 190 e para onde ir.",
+      "Combine com elas uma palavra-código para situações de perigo.",
+      "Se for seguro, avise a escola sobre quem não pode buscá-las."
+    ],
+    "when": {
+      "any": [
+        {
+          "confirmed": "filhos_presenciaram"
+        },
+        {
+          "confirmed": "criancas_em_risco"
+        }
+      ]
+    },
+    "need_id": "protecao_filhos",
+    "channel_id": null,
+    "path": "ambos",
+    "source_ids": [
+      "S-LEI-13431",
+      "S-LEI-14344",
+      "S-WHO-LIVES"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_em_casa",
+    "category": "plano_em_casa",
+    "levels": [
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "2": 5,
+      "3": 6,
+      "4": 9
+    },
+    "title": "Se você mora com essa pessoa",
+    "body": "Alguns preparos ajudam a se proteger dentro de casa.",
+    "steps": [
+      "Saiba por onde sair rápido de casa e deixe a chave em um lugar fácil.",
+      "Combine com um vizinho de confiança um sinal para chamar a polícia.",
+      "Deixe uma bolsa com documentos, remédios e roupas na casa de alguém de confiança.",
+      "Em lugares que participam do programa Sinal Vermelho, um X vermelho desenhado na mão pede ajuda sem precisar falar."
+    ],
+    "when": {
+      "confirmed": "coabita"
+    },
+    "need_id": null,
+    "channel_id": null,
+    "path": "ficar",
+    "source_ids": [
+      "S-WHO-LIVES",
+      "S-MYPLAN",
+      "S-LEI-14188"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_sair",
+    "category": "plano_saida",
+    "levels": [
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "2": 6,
+      "3": 5,
+      "4": 8
+    },
+    "title": "Se decidir se afastar, planeje antes",
+    "body": "O momento de se afastar costuma ser o de mais risco. Com um plano, fica mais seguro.",
+    "steps": [
+      "Escolha um momento em que essa pessoa não esteja por perto.",
+      "Leve documentos (seus e dos filhos), remédios, carregador e algum dinheiro.",
+      "Avise alguém de confiança para onde vai.",
+      "Você pode pedir medida protetiva antes ou logo depois de sair."
+    ],
+    "when": {
+      "any": [
+        {
+          "confirmed": "obj_sair"
+        },
+        {
+          "confirmed": "quer_sair"
+        },
+        {
+          "confirmed": "tentou_sair_reagiu"
+        },
+        {
+          "confirmed": "separacao_recente"
+        }
+      ]
+    },
+    "need_id": null,
+    "channel_id": null,
+    "path": "sair",
+    "source_ids": [
+      "S-CAMPBELL2003",
+      "S-MYPLAN",
+      "S-CURITIBA"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_afastamento_lar",
+    "category": "direitos_moradia",
+    "levels": [
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "2": 10,
+      "3": 10,
+      "4": 11
+    },
+    "title": "Você não precisa sair de casa para se proteger",
+    "body": "A Justiça pode determinar que quem agride saia da casa e não se aproxime de você (Lei Maria da Penha, art. 22).",
+    "steps": [],
+    "when": {
+      "confirmed": "coabita"
+    },
+    "need_id": "medida_protetiva",
+    "channel_id": null,
+    "path": "ficar",
+    "source_ids": [
+      "S-LMP"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_auxilio_aluguel",
+    "category": "auxilio_aluguel",
+    "levels": [
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "2": 12,
+      "3": 11,
+      "4": 12
+    },
+    "title": "Se precisar de moradia, existe o auxílio-aluguel",
+    "body": "Com medida protetiva, a Justiça pode conceder auxílio-aluguel por até seis meses a quem está em situação de vulnerabilidade social e econômica (Lei Maria da Penha, art. 23).",
+    "steps": [],
+    "when": {
+      "any": [
+        {
+          "confirmed": "casa_do_agressor"
+        },
+        {
+          "confirmed": "sem_renda"
+        },
+        {
+          "confirmed": "dependencia_financeira"
+        }
+      ]
+    },
+    "need_id": "apoio_social",
+    "channel_id": null,
+    "path": "sair",
+    "source_ids": [
+      "S-LMP",
+      "S-LEI-14674"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_documentos",
+    "category": "documentos",
+    "levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "1": 7,
+      "2": 13,
+      "3": 14,
+      "4": 14
+    },
+    "title": "Recupere seus documentos com segurança",
+    "body": "Você pode pedir segunda via dos documentos. Na medida protetiva, também é possível pedir a devolução de documentos e objetos que essa pessoa pegou.",
+    "steps": [],
+    "when": {
+      "any": [
+        {
+          "confirmed": "documentos_retidos"
+        },
+        {
+          "confirmed": "pat_destruir"
+        }
+      ]
+    },
+    "need_id": null,
+    "channel_id": null,
+    "path": "ambos",
+    "source_ids": [
+      "S-LMP"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_trabalho",
+    "category": "direitos_trabalho",
+    "levels": [
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "2": 14,
+      "3": 15,
+      "4": 15
+    },
+    "title": "Seu emprego também é protegido",
+    "body": "Se precisar se afastar do trabalho para se proteger, a Justiça pode manter seu vínculo de emprego por até seis meses (Lei Maria da Penha, art. 9º).",
+    "steps": [],
+    "when": {
+      "confirmed": "trabalha_fora"
+    },
+    "need_id": "orientacao_juridica",
+    "channel_id": null,
+    "path": "ambos",
+    "source_ids": [
+      "S-LMP"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_imagens",
+    "category": "imagens_intimas",
+    "levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "1": 3,
+      "2": 7,
+      "3": 8,
+      "4": 9
+    },
+    "title": "Imagens íntimas expostas ou ameaçadas: isso é crime",
+    "body": "Divulgar ou ameaçar divulgar fotos e vídeos íntimos sem consentimento é crime. Você pode pedir a remoção às plataformas e registrar ocorrência.",
+    "steps": [
+      "Guarde provas: capturas de tela com data, links e perfis.",
+      "Peça a remoção pelo canal de denúncia da plataforma.",
+      "Registre ocorrência; a Defensoria pode orientar você."
+    ],
+    "when": {
+      "confirmed": "dig_imagens"
+    },
+    "need_id": "orientacao_juridica",
+    "channel_id": null,
+    "path": "ambos",
+    "source_ids": [
+      "S-CP",
+      "S-LEI-13718"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_libras",
+    "category": "acessibilidade",
+    "levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "1": 4,
+      "2": 9,
+      "3": 9,
+      "4": 10
+    },
+    "title": "Atendimento em Libras",
+    "body": "O Ligue 180 atende mulheres surdas por videochamada em Libras.",
+    "steps": [],
+    "when": {
+      "confirmed": "precisa_libras"
+    },
+    "need_id": null,
+    "channel_id": "svc_180_libras",
+    "path": "ambos",
+    "source_ids": [
+      "S-LIGUE180"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_saude_emocional",
+    "category": "saude",
+    "levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "1": 5,
+      "2": 10,
+      "3": 10,
+      "4": 10
+    },
+    "title": "Cuide também de como você está se sentindo",
+    "body": "Medo, insônia, tristeza e ansiedade são reações comuns à violência. As Unidades Básicas de Saúde e os CAPS oferecem cuidado, e o CVV (188) escuta 24 horas.",
+    "steps": [],
+    "when": {
+      "any": [
+        {
+          "confirmed": "medo_constante"
+        },
+        {
+          "confirmed": "sono_dificil"
+        },
+        {
+          "confirmed": "tristeza"
+        },
+        {
+          "confirmed": "ansiedade"
+        },
+        {
+          "confirmed": "culpa_vergonha"
+        }
+      ]
+    },
+    "need_id": "apoio_emocional",
+    "channel_id": "svc_cvv_188",
+    "path": "ambos",
+    "source_ids": [
+      "S-WHO-LIVES",
+      "S-CVV"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_fora_casa",
+    "category": "direitos_fora_casa",
+    "levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "1": 3,
+      "2": 5,
+      "3": 7,
+      "4": 9
+    },
+    "title": "A lei também protege fora de casa",
+    "body": "Mesmo sem relação familiar ou afetiva, ameaça, perseguição, violência psicológica e assédio são crimes. Você pode registrar ocorrência em qualquer delegacia.",
+    "steps": [],
+    "when": {
+      "confirmed": "vinculo_externo"
+    },
+    "need_id": null,
+    "channel_id": null,
+    "path": "ambos",
+    "source_ids": [
+      "S-CP"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_mais_pessoas",
+    "category": "varias_pessoas",
+    "levels": [
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "2": 11,
+      "3": 12,
+      "4": 12
+    },
+    "title": "Conte no atendimento quem mais participa",
+    "body": "Se mais de uma pessoa causa mal ou pressiona você, conte isso na delegacia ou na Defensoria: o pedido de proteção pode incluir cada uma delas.",
+    "steps": [],
+    "when": {
+      "any": [
+        {
+          "confirmed": "outras_pessoas_agressoras"
+        },
+        {
+          "confirmed": "familia_agressor_pressiona"
+        }
+      ]
+    },
+    "need_id": null,
+    "channel_id": null,
+    "path": "ambos",
+    "source_ids": [
+      "S-LMP"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_rotina",
+    "category": "rotina",
+    "levels": [
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "2": 13,
+      "3": 13,
+      "4": 13
+    },
+    "title": "Mude a rotina quando puder",
+    "body": "Se essa pessoa conhece sua rotina, pequenas mudanças dificultam encontros indesejados.",
+    "steps": [
+      "Varie horários e caminhos quando for possível.",
+      "Avise no trabalho ou na escola quem não pode procurar você ou buscar seus filhos."
+    ],
+    "when": {
+      "confirmed": "rotina_conhecida"
+    },
+    "need_id": null,
+    "channel_id": null,
+    "path": "ambos",
+    "source_ids": [
+      "S-MYPLAN"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_celular_alternativo",
+    "category": "celular_alternativo",
+    "levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "1": 6,
+      "2": 12,
+      "3": 12,
+      "4": 12
+    },
+    "title": "Tenha um jeito seguro de pedir ajuda",
+    "body": "Se essa pessoa mexe no seu celular, ou se você não tem um, combine de usar o aparelho de alguém de confiança e guarde de memória os números 190 e 180.",
+    "steps": [],
+    "when": {
+      "confirmed": "sem_celular_seguro"
+    },
+    "need_id": null,
+    "channel_id": null,
+    "path": "ambos",
+    "source_ids": [
+      "S-TECHSAFETY"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_distancia",
+    "category": "distancia",
+    "levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "1": 5,
+      "2": 12,
+      "3": 12,
+      "4": 12
+    },
+    "title": "Se os serviços ficam longe",
+    "body": "O Ligue 180 atende por telefone e por WhatsApp, 24 horas, de qualquer lugar do país.",
+    "steps": [],
+    "when": {
+      "confirmed": "territorio_afastado"
+    },
+    "need_id": null,
+    "channel_id": "svc_180",
+    "path": "ambos",
+    "source_ids": [
+      "S-LIGUE180"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_reconhecer",
+    "category": "reconhecer",
+    "levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "1": 2,
+      "2": 8,
+      "3": 13,
+      "4": 13
+    },
+    "title": "Você não precisa ter certeza para buscar apoio",
+    "body": "Muitas mulheres levam tempo para perceber que vivem violência. O que você contou tem nome na lei, e você pode conversar com o Ligue 180 sem compromisso.",
+    "steps": [],
+    "when": {
+      "all": [
+        {
+          "confirmed": "nao_reconhece"
+        },
+        {
+          "level_gte": 2
+        }
+      ]
+    },
+    "need_id": null,
+    "channel_id": "svc_180",
+    "path": "ambos",
+    "source_ids": [
+      "S-LMP",
+      "S-WHO-LIVES"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_gestante",
+    "category": "saude",
+    "levels": [
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "2": 9,
+      "3": 9,
+      "4": 9
+    },
+    "title": "Na gravidez, conte no pré-natal",
+    "body": "A equipe do pré-natal ou da Unidade Básica de Saúde pode cuidar de você e do bebê e ajudar a buscar proteção, com sigilo.",
+    "steps": [],
+    "when": {
+      "confirmed": "gestante_ou_puerpera"
+    },
+    "need_id": null,
+    "channel_id": null,
+    "path": "ambos",
+    "source_ids": [
+      "S-WHO-LIVES",
+      "S-CAMPBELL2003"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  },
+  {
+    "id": "a_ctx_reprodutivo",
+    "category": "saude",
+    "levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "priority": {
+      "1": 6,
+      "2": 11,
+      "3": 11,
+      "4": 11
+    },
+    "title": "Seu corpo, suas decisões",
+    "body": "Serviços de saúde podem orientar, com sigilo, sobre métodos para não engravidar que você mesma controla.",
+    "steps": [],
+    "when": {
+      "any": [
+        {
+          "confirmed": "sex_contracepcao"
+        },
+        {
+          "confirmed": "sex_gravidez_aborto"
+        }
+      ]
+    },
+    "need_id": null,
+    "channel_id": null,
+    "path": "ambos",
+    "source_ids": [
+      "S-LMP",
+      "S-MILLER2010"
+    ],
+    "review_status": "rascunho_revisao_especializada_pendente"
+  }
+]

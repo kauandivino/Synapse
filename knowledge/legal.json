@@ -1,0 +1,723 @@
+{
+  "legal_version": "1.0.0",
+  "review_status": "rascunho_revisao_juridica_pendente",
+  "semantics": "Enquadramento legal por contexto. 'applies' e 'when' usam a gramática positiva das regras sobre fatos e átomos de contexto, em lógica de três valores: verdadeiro = 'vale para você'; desconhecido = 'pode valer' (falta informação, como o vínculo); falso = não aparece. Textos em linguagem simples; a referência legal acompanha cada direito. Não é aconselhamento jurídico: a Defensoria Pública e o Ligue 180 orientam cada caso.",
+  "frames": [
+    {
+      "id": "lmp",
+      "order": 1,
+      "title": "Lei Maria da Penha",
+      "law": "Lei nº 11.340/2006",
+      "summary": "Protege mulheres contra violência na família, em casa ou em uma relação afetiva, atual ou passada.",
+      "applies": "vinculo_domestico",
+      "source_ids": [
+        "S-LMP"
+      ],
+      "rights": [
+        {
+          "id": "lmp_mpu",
+          "text": "Você pode pedir medidas protetivas de urgência na delegacia, na Defensoria, no Ministério Público ou diretamente à Justiça. Elas podem ser concedidas mesmo sem boletim de ocorrência ou processo.",
+          "short": "Medida protetiva de urgência",
+          "icon": "protecao",
+          "kind": "pedir",
+          "ref": "Lei Maria da Penha, arts. 12, 18 e 19, § 5º",
+          "source_ids": [
+            "S-LMP",
+            "S-LEI-14550"
+          ]
+        },
+        {
+          "id": "lmp_afastamento",
+          "text": "A Justiça pode afastar essa pessoa da casa e proibir que ela se aproxime de você ou entre em contato.",
+          "short": "Afastar essa pessoa de você e da casa",
+          "icon": "casa",
+          "kind": "pedir",
+          "ref": "Lei Maria da Penha, art. 22, II e III",
+          "source_ids": [
+            "S-LMP"
+          ]
+        },
+        {
+          "id": "lmp_monitoramento",
+          "text": "Também pode ser determinado monitoramento eletrônico, com um aplicativo ou dispositivo que avisa você se essa pessoa se aproximar.",
+          "short": "Monitoramento eletrônico",
+          "icon": "celular",
+          "kind": "pedir",
+          "ref": "Lei Maria da Penha, art. 22, VIII",
+          "source_ids": [
+            "S-LMP"
+          ],
+          "when": {
+            "any": [
+              "perseguicao",
+              "descumpriu_mpu",
+              "separacao_recente",
+              "dig_localizacao"
+            ]
+          }
+        },
+        {
+          "id": "lmp_arma",
+          "text": "Se essa pessoa tem arma, a Justiça pode suspender a posse ou restringir o porte.",
+          "short": "Suspender a arma dessa pessoa",
+          "icon": "alerta",
+          "kind": "pedir",
+          "ref": "Lei Maria da Penha, art. 22, I",
+          "source_ids": [
+            "S-LMP"
+          ],
+          "when": "acesso_arma"
+        },
+        {
+          "id": "lmp_filhos",
+          "text": "As visitas aos filhos podem ser restringidas ou suspensas, e pode ser fixada pensão provisória.",
+          "short": "Limitar visitas e pedir pensão",
+          "icon": "filhos",
+          "kind": "pedir",
+          "ref": "Lei Maria da Penha, art. 22, IV e V",
+          "source_ids": [
+            "S-LMP"
+          ],
+          "when": {
+            "any": [
+              "filhos_menores",
+              "filhos_com_agressor"
+            ]
+          }
+        },
+        {
+          "id": "lmp_vicaria",
+          "text": "Atingir seus filhos, seus parentes ou pessoas que ajudam você para machucar você também é violência: violência vicária.",
+          "short": "Atingir seus filhos para ferir você é violência",
+          "icon": "filhos",
+          "kind": "saber",
+          "ref": "Lei Maria da Penha, art. 7º, VI",
+          "source_ids": [
+            "S-LMP"
+          ],
+          "when": {
+            "any": [
+              "agressao_terceiros",
+              "psi_ameaca_filhos",
+              "criancas_em_risco"
+            ]
+          }
+        },
+        {
+          "id": "lmp_escola",
+          "text": "Seus filhos têm prioridade para matrícula ou transferência para uma escola perto de onde você for morar.",
+          "short": "Vaga na escola perto da nova casa",
+          "icon": "escola",
+          "kind": "pedir",
+          "ref": "Lei Maria da Penha, art. 9º, § 7º",
+          "source_ids": [
+            "S-LMP",
+            "S-LEI-13882"
+          ],
+          "when": "filhos_menores"
+        },
+        {
+          "id": "lmp_trabalho",
+          "text": "Se você precisar se afastar do trabalho para se proteger, o vínculo de emprego pode ser mantido por até seis meses.",
+          "short": "Manter o emprego por até 6 meses",
+          "icon": "trabalho",
+          "kind": "pedir",
+          "ref": "Lei Maria da Penha, art. 9º, § 2º, II",
+          "source_ids": [
+            "S-LMP"
+          ],
+          "when": "trabalha_fora"
+        },
+        {
+          "id": "lmp_aluguel",
+          "text": "Com medida protetiva, pode ser concedido auxílio-aluguel por até seis meses, se você estiver em situação de vulnerabilidade social e econômica.",
+          "short": "Auxílio-aluguel por até 6 meses",
+          "icon": "casa",
+          "kind": "pedir",
+          "ref": "Lei Maria da Penha, art. 23, VI",
+          "source_ids": [
+            "S-LMP",
+            "S-LEI-14674"
+          ],
+          "when": {
+            "any": [
+              "casa_do_agressor",
+              "sem_renda",
+              "dependencia_financeira"
+            ]
+          }
+        },
+        {
+          "id": "lmp_bens",
+          "text": "A Justiça pode determinar a devolução de bens e documentos que essa pessoa pegou de você.",
+          "short": "Devolução de bens e documentos",
+          "icon": "documento",
+          "kind": "pedir",
+          "ref": "Lei Maria da Penha, art. 24, I",
+          "source_ids": [
+            "S-LMP"
+          ],
+          "when": {
+            "any": [
+              "controle_financeiro",
+              "pat_destruir",
+              "pat_renda",
+              "documentos_retidos"
+            ]
+          }
+        },
+        {
+          "id": "lmp_divorcio",
+          "text": "Se vocês são casados ou vivem em união estável, você pode pedir o divórcio ou o fim da união no próprio Juizado de Violência Doméstica.",
+          "short": "Divórcio no próprio juizado",
+          "icon": "justica",
+          "kind": "pedir",
+          "ref": "Lei Maria da Penha, art. 14-A",
+          "source_ids": [
+            "S-LMP"
+          ],
+          "when": {
+            "all": [
+              "vinculo_intimo",
+              "ja_coabitou"
+            ]
+          }
+        },
+        {
+          "id": "lmp_defensoria",
+          "text": "Você tem direito a assistência jurídica gratuita, pela Defensoria Pública.",
+          "short": "Defensoria gratuita",
+          "icon": "justica",
+          "kind": "pedir",
+          "ref": "Lei Maria da Penha, arts. 27 e 28",
+          "source_ids": [
+            "S-LMP"
+          ]
+        },
+        {
+          "id": "lmp_sem_morar",
+          "text": "A lei vale para namoro e para ex, mesmo sem morar junto.",
+          "short": "Vale para namoro e ex, sem morar junto",
+          "icon": "pessoa",
+          "kind": "saber",
+          "ref": "Lei Maria da Penha, art. 5º, III, e Súmula 600 do STJ",
+          "source_ids": [
+            "S-LMP",
+            "S-STJ-SUM600"
+          ],
+          "when": "vinculo_intimo"
+        },
+        {
+          "id": "lmp_qualquer_condicao",
+          "text": "A lei vale qualquer que seja o motivo da violência e qualquer que seja a condição de quem agride, inclusive dentro da família.",
+          "short": "Vale também dentro da família",
+          "icon": "pessoa",
+          "kind": "saber",
+          "ref": "Lei Maria da Penha, art. 40-A",
+          "source_ids": [
+            "S-LMP",
+            "S-LEI-14550"
+          ],
+          "when": {
+            "any": [
+              "vinculo_familiar",
+              "vinculo_casa",
+              "agressora_mulher"
+            ]
+          }
+        },
+        {
+          "id": "lmp_orientacao",
+          "text": "A lei vale independentemente de orientação sexual, inclusive em relações entre mulheres.",
+          "short": "Vale em relações entre mulheres",
+          "icon": "pessoa",
+          "kind": "saber",
+          "ref": "Lei Maria da Penha, art. 5º, parágrafo único",
+          "source_ids": [
+            "S-LMP"
+          ],
+          "when": "agressora_mulher"
+        },
+        {
+          "id": "lmp_descumprimento",
+          "text": "Descumprir medida protetiva é crime, com pena de reclusão de 2 a 5 anos.",
+          "short": "Descumprir a medida é crime",
+          "icon": "alerta",
+          "kind": "saber",
+          "ref": "Lei Maria da Penha, art. 24-A",
+          "source_ids": [
+            "S-LMP"
+          ],
+          "when": "registro_anterior"
+        },
+        {
+          "id": "lmp_toda_mulher",
+          "text": "A lei protege toda mulher, independentemente de classe, raça, etnia, orientação sexual, renda, cultura, nível educacional, idade e religião.",
+          "short": "A lei protege toda mulher",
+          "icon": "pessoa",
+          "kind": "saber",
+          "ref": "Lei Maria da Penha, art. 2º",
+          "source_ids": [
+            "S-LMP"
+          ],
+          "when": "vitima_migrante"
+        }
+      ],
+      "open_world": true
+    },
+    {
+      "id": "crimes_gerais",
+      "order": 2,
+      "title": "Crimes em qualquer relação",
+      "law": "Código Penal",
+      "summary": "Mesmo fora da família ou de uma relação afetiva, estes atos são crimes.",
+      "applies": {
+        "any": [
+          "ameaca",
+          "perseguicao",
+          "psi_humilhar",
+          "psi_duvidar",
+          "isolamento",
+          "ciume_controle",
+          "psi_trancar",
+          "psi_ameaca_filhos",
+          "dig_localizacao",
+          "monitoramento_digital",
+          "dig_perfis",
+          "dig_imagens"
+        ]
+      },
+      "source_ids": [
+        "S-CP"
+      ],
+      "rights": [
+        {
+          "id": "cp_147b",
+          "text": "Causar dano emocional à mulher, humilhando, controlando, isolando ou manipulando, é crime.",
+          "short": "Violência psicológica é crime",
+          "icon": "alerta",
+          "kind": "saber",
+          "ref": "Código Penal, art. 147-B",
+          "source_ids": [
+            "S-CP",
+            "S-LEI-14188"
+          ],
+          "when": {
+            "any": [
+              "psi_humilhar",
+              "psi_duvidar",
+              "isolamento",
+              "ciume_controle",
+              "psi_trancar",
+              "psi_ameaca_filhos"
+            ]
+          }
+        },
+        {
+          "id": "cp_147b_imagem",
+          "text": "Montagens com a sua imagem ou a sua voz, inclusive feitas com inteligência artificial, aumentam a pena da violência psicológica.",
+          "short": "Montagem com sua imagem agrava a pena",
+          "icon": "celular",
+          "kind": "saber",
+          "ref": "Código Penal, art. 147-B, parágrafo único",
+          "source_ids": [
+            "S-CP"
+          ],
+          "when": {
+            "any": [
+              "dig_imagens",
+              "dig_perfis"
+            ]
+          }
+        },
+        {
+          "id": "cp_147a",
+          "text": "Perseguir alguém de forma repetida, inclusive pela internet, é crime, com pena maior quando a vítima é mulher.",
+          "short": "Perseguição é crime",
+          "icon": "alerta",
+          "kind": "saber",
+          "ref": "Código Penal, art. 147-A",
+          "source_ids": [
+            "S-CP",
+            "S-LEI-14132"
+          ],
+          "when": {
+            "any": [
+              "perseguicao",
+              "dig_localizacao",
+              "monitoramento_digital",
+              "dig_perfis"
+            ]
+          }
+        },
+        {
+          "id": "cp_147",
+          "text": "Ameaçar causar mal grave é crime, e a pena dobra quando a ameaça é contra a mulher por ela ser mulher.",
+          "short": "Ameaça é crime",
+          "icon": "alerta",
+          "kind": "saber",
+          "ref": "Código Penal, art. 147",
+          "source_ids": [
+            "S-CP"
+          ],
+          "when": "ameaca"
+        },
+        {
+          "id": "cp_148",
+          "text": "Impedir alguém de sair, trancando ou prendendo, é crime (cárcere privado).",
+          "short": "Prender você em casa é crime",
+          "icon": "alerta",
+          "kind": "saber",
+          "ref": "Código Penal, art. 148",
+          "source_ids": [
+            "S-CP"
+          ],
+          "when": "psi_trancar"
+        },
+        {
+          "id": "cp_218c",
+          "text": "Divulgar fotos ou vídeos íntimos sem consentimento é crime, com pena maior quando quem divulga é ou foi parceiro.",
+          "short": "Divulgar fotos íntimas é crime",
+          "icon": "celular",
+          "kind": "saber",
+          "ref": "Código Penal, art. 218-C",
+          "source_ids": [
+            "S-CP",
+            "S-LEI-13718"
+          ],
+          "when": "dig_imagens"
+        }
+      ]
+    },
+    {
+      "id": "trabalho_escola",
+      "order": 3,
+      "title": "No trabalho ou na escola",
+      "law": "Código Penal",
+      "summary": "Assédio e importunação também são crimes fora de casa.",
+      "applies": "contexto_trabalho_escola",
+      "source_ids": [
+        "S-CP"
+      ],
+      "rights": [
+        {
+          "id": "cp_216a",
+          "text": "Assédio sexual por chefe ou superior é crime.",
+          "short": "Assédio de chefe é crime",
+          "icon": "trabalho",
+          "kind": "saber",
+          "ref": "Código Penal, art. 216-A",
+          "when": "assedio_hierarquico",
+          "source_ids": [
+            "S-CP"
+          ]
+        },
+        {
+          "id": "cp_215a",
+          "text": "Tocar ou praticar ato sexual contra você sem o seu consentimento é crime.",
+          "short": "Ato sexual sem consentimento é crime",
+          "icon": "alerta",
+          "kind": "saber",
+          "ref": "Código Penal, art. 215-A",
+          "source_ids": [
+            "S-CP",
+            "S-LEI-13718"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estatuto_idosa",
+      "order": 4,
+      "title": "Estatuto da Pessoa Idosa",
+      "law": "Lei nº 10.741/2003",
+      "summary": "Pessoas com 60 anos ou mais têm proteção especial contra violência, inclusive de familiares.",
+      "applies": "vitima_idosa",
+      "source_ids": [
+        "S-ESTATUTO-IDOSA"
+      ],
+      "rights": [
+        {
+          "id": "idosa_protecao",
+          "text": "Nenhuma pessoa idosa pode sofrer negligência, discriminação, violência, crueldade ou opressão.",
+          "short": "Proteção da pessoa idosa",
+          "icon": "protecao",
+          "kind": "saber",
+          "ref": "Estatuto da Pessoa Idosa, art. 4º",
+          "source_ids": [
+            "S-ESTATUTO-IDOSA"
+          ]
+        },
+        {
+          "id": "idosa_dever",
+          "text": "Quem testemunhar ou souber de violação dos direitos da pessoa idosa tem o dever de comunicar às autoridades.",
+          "short": "Quem sabe deve comunicar",
+          "icon": "pessoa",
+          "kind": "saber",
+          "ref": "Estatuto da Pessoa Idosa, art. 6º",
+          "source_ids": [
+            "S-ESTATUTO-IDOSA"
+          ]
+        },
+        {
+          "id": "idosa_saude",
+          "text": "Serviços de saúde devem notificar casos de violência contra pessoa idosa e comunicá-los à polícia, ao Ministério Público ou aos conselhos da pessoa idosa.",
+          "short": "A saúde notifica a violência",
+          "icon": "saude",
+          "kind": "saber",
+          "ref": "Estatuto da Pessoa Idosa, art. 19",
+          "source_ids": [
+            "S-ESTATUTO-IDOSA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eca",
+      "order": 5,
+      "title": "Estatuto da Criança e do Adolescente",
+      "law": "Lei nº 8.069/1990",
+      "summary": "Se você tem menos de 18 anos, tem direito a proteção integral e prioridade.",
+      "applies": "vitima_menor",
+      "source_ids": [
+        "S-ECA"
+      ],
+      "rights": [
+        {
+          "id": "eca_prioridade",
+          "text": "Crianças e adolescentes têm direito a proteção integral, com prioridade absoluta.",
+          "short": "Prioridade absoluta para crianças",
+          "icon": "filhos",
+          "kind": "saber",
+          "ref": "ECA, arts. 1º e 4º",
+          "source_ids": [
+            "S-ECA"
+          ]
+        },
+        {
+          "id": "eca_conselho",
+          "text": "Casos de violência contra criança ou adolescente devem ser comunicados ao Conselho Tutelar.",
+          "short": "Comunicar ao Conselho Tutelar",
+          "icon": "filhos",
+          "kind": "saber",
+          "ref": "ECA, art. 13",
+          "source_ids": [
+            "S-ECA"
+          ]
+        },
+        {
+          "id": "eca_escuta",
+          "text": "Se você precisar contar o que aconteceu, existe a escuta especializada, com profissionais preparados e sem contato com quem agride.",
+          "short": "Escuta especializada e protegida",
+          "icon": "pessoa",
+          "kind": "pedir",
+          "ref": "Lei nº 13.431/2017, arts. 7º a 9º",
+          "source_ids": [
+            "S-LEI-13431"
+          ]
+        },
+        {
+          "id": "eca_mpu",
+          "text": "Também é possível pedir medidas protetivas para crianças e adolescentes.",
+          "short": "Medida protetiva para crianças e adolescentes",
+          "icon": "protecao",
+          "kind": "pedir",
+          "ref": "Lei nº 14.344/2022",
+          "source_ids": [
+            "S-LEI-14344"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "filhos_protecao",
+      "order": 6,
+      "title": "Proteção dos seus filhos",
+      "law": "Lei nº 13.431/2017 e Lei nº 14.344/2022",
+      "summary": "Crianças que presenciam ou sofrem violência em casa também são protegidas por lei.",
+      "applies": {
+        "all": [
+          "filhos",
+          {
+            "any": [
+              "filhos_presenciaram",
+              "criancas_em_risco",
+              "psi_ameaca_filhos",
+              "agressao_terceiros"
+            ]
+          }
+        ]
+      },
+      "source_ids": [
+        "S-LEI-13431",
+        "S-LEI-14344",
+        "S-LMP"
+      ],
+      "rights": [
+        {
+          "id": "filhos_exposicao",
+          "text": "Expor a criança à violência contra a mãe é violência psicológica contra a criança.",
+          "short": "Expor a criança à violência é violência",
+          "icon": "filhos",
+          "kind": "saber",
+          "ref": "Lei nº 13.431/2017, art. 4º, II, c",
+          "source_ids": [
+            "S-LEI-13431"
+          ]
+        },
+        {
+          "id": "filhos_mpu",
+          "text": "As medidas protetivas podem proteger também seus filhos.",
+          "short": "Medida protetiva também para os filhos",
+          "icon": "protecao",
+          "kind": "pedir",
+          "ref": "Lei nº 14.344/2022",
+          "source_ids": [
+            "S-LEI-14344"
+          ]
+        },
+        {
+          "id": "filhos_visitas",
+          "text": "As visitas de quem agride podem ser restringidas ou suspensas.",
+          "short": "Limitar as visitas de quem agride",
+          "icon": "filhos",
+          "kind": "pedir",
+          "ref": "Lei Maria da Penha, art. 22, IV",
+          "source_ids": [
+            "S-LMP"
+          ],
+          "when": "vinculo_intimo"
+        }
+      ]
+    },
+    {
+      "id": "pcd",
+      "order": 7,
+      "title": "Estatuto da Pessoa com Deficiência",
+      "law": "Lei nº 13.146/2015",
+      "summary": "Pessoas com deficiência têm proteção contra toda forma de violência e negligência.",
+      "applies": "deficiencia_vitima",
+      "source_ids": [
+        "S-LBI"
+      ],
+      "rights": [
+        {
+          "id": "pcd_protecao",
+          "text": "A pessoa com deficiência deve ser protegida de toda forma de negligência, discriminação, exploração, violência e tratamento desumano.",
+          "short": "Proteção da pessoa com deficiência",
+          "icon": "protecao",
+          "kind": "saber",
+          "ref": "Lei nº 13.146/2015, art. 5º",
+          "source_ids": [
+            "S-LBI"
+          ]
+        },
+        {
+          "id": "pcd_dever",
+          "text": "É dever de todos comunicar às autoridades qualquer ameaça ou violação dos direitos da pessoa com deficiência.",
+          "short": "Quem sabe deve comunicar",
+          "icon": "pessoa",
+          "kind": "saber",
+          "ref": "Lei nº 13.146/2015, art. 7º",
+          "source_ids": [
+            "S-LBI"
+          ]
+        },
+        {
+          "id": "pcd_saude",
+          "text": "Serviços de saúde devem notificar casos de violência contra pessoa com deficiência à polícia e ao Ministério Público.",
+          "short": "A saúde notifica a violência",
+          "icon": "saude",
+          "kind": "saber",
+          "ref": "Lei nº 13.146/2015, art. 26",
+          "source_ids": [
+            "S-LBI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "saude_violencia_sexual",
+      "order": 8,
+      "title": "Atendimento após violência sexual",
+      "law": "Lei nº 12.845/2013",
+      "summary": "Todo hospital do SUS deve atender de imediato quem sofreu violência sexual.",
+      "applies": "violencia_sexual",
+      "source_ids": [
+        "S-LEI-12845"
+      ],
+      "rights": [
+        {
+          "id": "vs_imediato",
+          "text": "O atendimento é obrigatório, imediato, integral e gratuito nos hospitais do SUS.",
+          "short": "Atendimento imediato e gratuito no SUS",
+          "icon": "saude",
+          "kind": "pedir",
+          "ref": "Lei nº 12.845/2013, arts. 1º e 3º",
+          "source_ids": [
+            "S-LEI-12845"
+          ]
+        },
+        {
+          "id": "vs_profilaxia",
+          "text": "Inclui prevenção da gravidez e de infecções sexualmente transmissíveis.",
+          "short": "Prevenção de gravidez e infecções",
+          "icon": "saude",
+          "kind": "pedir",
+          "ref": "Lei nº 12.845/2013, art. 3º, IV e V",
+          "source_ids": [
+            "S-LEI-12845"
+          ]
+        },
+        {
+          "id": "vs_72h",
+          "text": "Para prevenir o HIV, o remédio precisa começar em até 72 horas, de preferência o quanto antes.",
+          "short": "Prevenção do HIV em até 72 horas",
+          "icon": "saude",
+          "kind": "pedir",
+          "ref": "Ministério da Saúde",
+          "source_ids": [
+            "S-MS-PEP",
+            "S-MS-VS"
+          ],
+          "when": "violencia_ultimos_3_dias"
+        },
+        {
+          "id": "vs_comunicacao",
+          "text": "Pela lei, o hospital comunica à polícia, em até 24 horas, os casos com indícios de violência sexual.",
+          "short": "O hospital avisa a polícia em 24 horas",
+          "icon": "alerta",
+          "kind": "saber",
+          "ref": "Lei nº 12.845/2013, art. 3º, IX",
+          "source_ids": [
+            "S-LEI-12845"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trans",
+      "order": 9,
+      "title": "Mulheres trans e travestis",
+      "law": "Superior Tribunal de Justiça",
+      "summary": "A Lei Maria da Penha também protege mulheres trans e travestis.",
+      "applies": "vitima_trans",
+      "source_ids": [
+        "S-STJ-TRANS"
+      ],
+      "rights": [
+        {
+          "id": "trans_lmp",
+          "text": "A Lei Maria da Penha se aplica à violência doméstica ou familiar contra mulheres trans.",
+          "short": "A lei vale para mulheres trans",
+          "icon": "pessoa",
+          "kind": "saber",
+          "ref": "STJ, Sexta Turma, REsp 1.977.124/SP (2022)",
+          "source_ids": [
+            "S-STJ-TRANS"
+          ]
+        }
+      ]
+    }
+  ]
+}

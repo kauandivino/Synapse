@@ -1,0 +1,611 @@
+[
+  {
+    "id": "S-PROTEGE",
+    "kind": "documento_oficial",
+    "title": "1º IA Med Challenge 2026 — Documento do Desafio, Trilha 2: Desafio PROTEGE",
+    "citation": "IA Med Challenge 2026. Documento do Desafio — Trilha 2 (Desafio PROTEGE). Revelação oficial em 02/12/2026.",
+    "url": null,
+    "verification": "verificado",
+    "verification_note": "Documento oficial fornecido à equipe (hackathon/Desafio 2.pdf). Fonte primária dos quatro níveis, das respostas mínimas e dos canais 180/190.",
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "S-EDITAL",
+    "kind": "documento_oficial",
+    "title": "Edital nº 01/2026 — 1º IA Med Challenge",
+    "citation": "1º IA Med Challenge. Edital nº 01/2026, atualizado.",
+    "url": "https://hubgoias.org/wp-content/uploads/2026/11/Edital_Final_IA_Med_Hackathon_2026.pdf",
+    "verification": "verificado",
+    "verification_note": "Arquivo local hackathon/Edital_Final_IA_Med_Hackathon_2026.pdf.",
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "S-FONAR-CNJ",
+    "kind": "instrumento",
+    "title": "CNJ — Formulário Nacional de Avaliação de Risco (FONAR)",
+    "citation": "Conselho Nacional de Justiça. Formulário Nacional de Avaliação de Risco (FONAR).",
+    "url": "https://www.cnj.jus.br/programas-e-acoes/violencia-contra-a-mulher/formulario-nacional-de-avaliacao-de-risco-fonar/",
+    "verification": "referencia_pre_projeto",
+    "verification_note": "Fonte [3] do pré-projeto. Os itens usados aqui seguem a estrutura da Parte I (Blocos I–IV); conferir a redação da versão vigente (alteração de 2025) antes de qualquer uso real.",
+    "verified_at": null
+  },
+  {
+    "id": "S-FONAR-RES",
+    "kind": "norma",
+    "title": "CNJ/CNMP — Resolução Conjunta nº 5/2020 (institui o FONAR) e alteração do modelo de 2025",
+    "citation": "Conselho Nacional de Justiça; Conselho Nacional do Ministério Público. Resolução Conjunta nº 5, de 3 de março de 2020.",
+    "url": "https://atos.cnj.jus.br/atos/detalhar/6242",
+    "verification": "referencia_pre_projeto",
+    "verification_note": "Fonte [4] do pré-projeto. Conferir texto e versão vigente do instrumento.",
+    "verified_at": null
+  },
+  {
+    "id": "S-FONAR-LEI",
+    "kind": "norma",
+    "title": "Lei nº 14.149/2021 — institui o Formulário Nacional de Avaliação de Risco",
+    "citation": "Brasil. Lei nº 14.149, de 5 de maio de 2021.",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14149.htm",
+    "verification": "verificado",
+    "verification_note": "Art. 1º institui o FONAR para a mulher vítima de violência doméstica e familiar; art. 2º, § 3º: 'É facultada a utilização do modelo de Formulário Nacional de Avaliação de Risco por outros órgãos e entidades públicas ou privadas que atuem na área de prevenção e de enfrentamento da violência doméstica e familiar contra a mulher.'",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-FONAR-GUIA",
+    "kind": "instrumento",
+    "title": "CNJ — Guia interinstitucional de avaliação de risco para aplicação do FONAR (2025)",
+    "citation": "Conselho Nacional de Justiça. Guia interinstitucional de avaliação de risco para aplicação do FONAR. 2025.",
+    "url": "https://bibliotecadigital.cnj.jus.br/jspui/handle/123456789/1112",
+    "verification": "pendente",
+    "verification_note": "Fonte [5] do pré-projeto. Descreve três categorias (moderado, grave, extremo); a íntegra precisa ser reaberta para validar a adaptação aos quatro níveis do PROTEGE.",
+    "verified_at": null
+  },
+  {
+    "id": "S-LMP",
+    "kind": "norma",
+    "title": "Lei nº 11.340/2006 — Lei Maria da Penha (texto consolidado)",
+    "citation": null,
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm",
+    "verification": "verificado",
+    "verification_note": "Conferido no texto consolidado do Planalto: arts. 2º, 5º (e parágrafo único), 7º I–VI (VI, violência vicária, Lei 15.384/2026), 9º § 2º II e § 7º, 12-C, 14-A, 19 § 5º, 22 I–V e VIII, 23 VI, 24 I, 24-A (reclusão de 2 a 5 anos, Lei 14.994/2024), 27, 28 e 40-A.",
+    "verified_at": "2026-12-04",
+    "identifiers": {}
+  },
+  {
+    "id": "S-LEI-12845",
+    "kind": "norma",
+    "title": "Lei nº 12.845/2013 — atendimento obrigatório e integral às vítimas de violência sexual",
+    "citation": null,
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12845.htm",
+    "verification": "verificado",
+    "verification_note": "Conferidos arts. 1º e 3º (III facilitação do registro; IV profilaxia da gravidez; V profilaxia de ISTs; IX, Lei 15.516/2026: comunicação obrigatória à polícia em até 24 horas).",
+    "verified_at": "2026-12-04",
+    "identifiers": {}
+  },
+  {
+    "id": "S-LGPD",
+    "kind": "norma",
+    "title": "Lei nº 13.709/2018 — Lei Geral de Proteção de Dados Pessoais",
+    "citation": "Brasil. Lei nº 13.709, de 14 de agosto de 2018.",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+    "verification": "referencia_pre_projeto",
+    "verification_note": "Fonte [12] do pré-projeto.",
+    "verified_at": null
+  },
+  {
+    "id": "S-LIGUE180",
+    "kind": "servico",
+    "title": "Ministério das Mulheres — Ligue 180, Central de Atendimento à Mulher",
+    "citation": "Brasil. Ministério das Mulheres. Ligue 180.",
+    "url": "https://www.gov.br/mulheres/pt-br/ligue180",
+    "verification": "verificado",
+    "verification_note": "Página oficial consultada em 2026-12-03: 'A ligação é gratuita e o serviço funciona 24 horas por dia, todos os dias da semana', com WhatsApp (61) 9610-0180. O documento do desafio confirma: o 180 orienta e encaminha à rede; o 190 atende emergências.",
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "S-WHO-LIVES",
+    "kind": "literatura",
+    "title": "WHO — Caring for women subjected to violence: a WHO curriculum for training health-care providers (revised edition, 2021)",
+    "citation": "World Health Organization. Caring for women subjected to violence. Geneva: WHO; 2021.",
+    "url": "https://www.who.int/publications/i/item/9789240039803",
+    "verification": "referencia_pre_projeto",
+    "verification_note": "Fonte [6] do pré-projeto. Referência para o acolhimento LIVES (ouvir, perguntar sobre necessidades, validar, aumentar a segurança, apoiar).",
+    "verified_at": null
+  },
+  {
+    "id": "S-CAMPBELL2003",
+    "kind": "literatura",
+    "title": "Risk factors for femicide in abusive relationships: results from a multisite case control study",
+    "citation": "Campbell JC, Webster D, Koziol-McLain J, et al. Am J Public Health. 2003;93(7):1089-97.",
+    "url": "https://doi.org/10.2105/ajph.93.7.1089",
+    "identifiers": {
+      "pmid": "12835191",
+      "pmc": "PMC1447915",
+      "doi": "10.2105/ajph.93.7.1089"
+    },
+    "verification": "verificado",
+    "verification_note": "Metadados e resumo conferidos no PubMed em 2026-12-03. Fatores multivariados: acesso do agressor a arma de fogo, ameaça prévia com arma, enteado do agressor na casa, separação (sobretudo de parceiro controlador). Bivariados: perseguição, sexo forçado, violência na gravidez. Fatores de incidente: vítima ter saído para outro parceiro.",
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "S-GLASS2008",
+    "kind": "literatura",
+    "title": "Non-fatal strangulation is an important risk factor for homicide of women",
+    "citation": "Glass N, Laughon K, Campbell J, et al. J Emerg Med. 2008;35(3):329-35.",
+    "url": "https://doi.org/10.1016/j.jemermed.2007.02.065",
+    "identifiers": {
+      "pmid": "17961956",
+      "pmc": "PMC2573025",
+      "doi": "10.1016/j.jemermed.2007.02.065"
+    },
+    "verification": "verificado",
+    "verification_note": "Metadados e resumo conferidos no PubMed em 2026-12-03. Estrangulamento não fatal prévio associado a chances mais de seis vezes maiores de tentativa de homicídio e mais de sete vezes maiores de homicídio consumado (caso-controle).",
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "S-SPENCER2020",
+    "kind": "literatura",
+    "title": "Risk Factors for Male Perpetration and Female Victimization of Intimate Partner Homicide: A Meta-Analysis",
+    "citation": "Spencer CM, Stith SM. Trauma Violence Abuse. 2020;21(3):527-540.",
+    "url": "https://doi.org/10.1177/1524838018781101",
+    "identifiers": {
+      "pmid": "29888652",
+      "doi": "10.1177/1524838018781101"
+    },
+    "verification": "verificado",
+    "verification_note": "Metadados e resumo conferidos no PubMed em 2026-12-03. Fatores mais fortes: acesso direto a arma de fogo, estrangulamento não fatal prévio, estupro prévio da vítima, ameaça prévia com arma, comportamento controlador e ameaças prévias de ferir a vítima.",
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "S-CAMPBELL2009",
+    "kind": "literatura",
+    "title": "The danger assessment: validation of a lethality risk assessment instrument for intimate partner femicide",
+    "citation": "Campbell JC, Webster DW, Glass N. J Interpers Violence. 2009;24(4):653-74.",
+    "url": "https://doi.org/10.1177/0886260508317180",
+    "identifiers": {
+      "pmid": "18667689",
+      "pmc": "PMC7878014",
+      "doi": "10.1177/0886260508317180"
+    },
+    "verification": "verificado",
+    "verification_note": "Metadados e resumo conferidos no PubMed em 2026-12-03. Usado apenas como referência conceitual de itens e de níveis de risco; os pesos do Danger Assessment NÃO são usados no AEGIS.",
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "S-REV-2022",
+    "kind": "literatura",
+    "title": "Risk Assessment Instruments for Intimate Partner Femicide: A Systematic Review",
+    "citation": "Garcia-Vergara E, Almeda N, Fernández-Navarro F, Becerra-Alonso D. Front Psychol. 2022;13:896901.",
+    "url": "https://doi.org/10.3389/fpsyg.2022.896901",
+    "identifiers": {
+      "pmid": "35712218",
+      "pmc": "PMC9195003",
+      "doi": "10.3389/fpsyg.2022.896901"
+    },
+    "verification": "verificado",
+    "verification_note": "Fonte [7] do pré-projeto; conferida no PubMed em 2026-12-03. Não valida a adaptação AEGIS.",
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "S-REV-2019",
+    "kind": "literatura",
+    "title": "The Validity and Reliability of Available Intimate Partner Homicide and Reassault Risk Assessment Tools: A Systematic Review",
+    "citation": "Graham LM, Sahay KM, Rizo CF, Messing JT, Macy RJ. Trauma Violence Abuse. 2021;22(1):18-40.",
+    "url": "https://doi.org/10.1177/1524838018821952",
+    "identifiers": {
+      "pmid": "30669956",
+      "doi": "10.1177/1524838018821952"
+    },
+    "verification": "verificado",
+    "verification_note": "Fonte [8] do pré-projeto; conferida no PubMed em 2026-12-03.",
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "S-CURITIBA",
+    "kind": "literatura",
+    "title": "Feasibility of an Online-Based Safety Decision Aid for Brazilian Women Living with Intimate Partner Violence",
+    "citation": "Estudo de pesquisa-ação participativa em centro de atendimento integrado (Curitiba). PMCID PMC9113623.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9113623/",
+    "verification": "referencia_pre_projeto",
+    "verification_note": "Fonte [9] do pré-projeto. Estudo de viabilidade no Brasil; não demonstra eficácia do AEGIS.",
+    "verified_at": null
+  },
+  {
+    "id": "S-TECHSAFETY",
+    "kind": "literatura",
+    "title": "NNEDV Safety Net Project — Technology Safety",
+    "citation": "National Network to End Domestic Violence. Safety Net Project.",
+    "url": "https://www.techsafety.org/",
+    "verification": "referencia_pre_projeto",
+    "verification_note": "Fonte [18] do pré-projeto. Base das orientações sobre celular e registros de ligação.",
+    "verified_at": null
+  },
+  {
+    "id": "S-SAMU",
+    "kind": "servico",
+    "title": "SAMU 192 — Serviço de Atendimento Móvel de Urgência",
+    "citation": "Brasil. Ministério da Saúde. SAMU 192.",
+    "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192",
+    "verification": "verificado",
+    "verification_note": "Página oficial consultada em 2026-12-03: 'O serviço é gratuito, acessado pelo número 192, funciona 24 horas por dia e 07 dias por semana'.",
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "S-CVV",
+    "kind": "servico",
+    "title": "CVV — Centro de Valorização da Vida",
+    "citation": "Centro de Valorização da Vida. Ligue 188.",
+    "url": "https://cvv.org.br/",
+    "verification": "verificado",
+    "verification_note": "Página oficial consultada em 2026-12-03: apoio emocional gratuito, 24 horas, pelo 188.",
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "S-CP",
+    "kind": "norma",
+    "title": "Código Penal — Decreto-Lei nº 2.848/1940 (texto compilado)",
+    "citation": null,
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "Conferido: arts. 147 (pena em dobro contra a mulher, § 1º), 147-A (Lei 14.132/2021), 147-B (Lei 14.188/2021; parágrafo único, Lei 15.123/2025), 148, 215-A e 218-C (Lei 13.718/2018; pena atual pela Lei 15.280/2025), 216-A e 121-A (Lei 14.994/2024). O § 1º, II do art. 147-A ainda remete ao § 2º-A do art. 121, revogado; a definição está no art. 121-A, § 1º.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-LEI-14188",
+    "kind": "norma",
+    "title": "Lei nº 14.188/2021 — define o programa Sinal Vermelho e cria o crime de violência psicológica contra a mulher",
+    "citation": null,
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14188.htm",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "Art. 1º: 'define o programa de cooperação Sinal Vermelho contra a Violência Doméstica'; código: 'sinal em formato de X, preferencialmente feito na mão e na cor vermelha'.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-LEI-14132",
+    "kind": "norma",
+    "title": "Lei nº 14.132/2021 — crime de perseguição (Código Penal, art. 147-A)",
+    "citation": null,
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14132.htm",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "Conferida no Planalto e no texto compilado do Código Penal.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-LEI-13718",
+    "kind": "norma",
+    "title": "Lei nº 13.718/2018 — importunação sexual e divulgação de cena de sexo ou nudez",
+    "citation": null,
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13718.htm",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "Conferida pelas anotações do texto compilado do Código Penal (arts. 215-A e 218-C).",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-LEI-14550",
+    "kind": "norma",
+    "title": "Lei nº 14.550/2023 — medidas protetivas independem de tipificação penal, inquérito ou boletim de ocorrência",
+    "citation": null,
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14550.htm",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "Lei Maria da Penha, art. 19, § 5º, e art. 40-A, incluídos por esta lei.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-LEI-14674",
+    "kind": "norma",
+    "title": "Lei nº 14.674/2023 — auxílio-aluguel como medida protetiva",
+    "citation": null,
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14674.htm",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "Lei Maria da Penha, art. 23, VI: auxílio-aluguel 'por período não superior a 6 (seis) meses'.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-LEI-13882",
+    "kind": "norma",
+    "title": "Lei nº 13.882/2019 — prioridade de matrícula dos dependentes",
+    "citation": null,
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13882.htm",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "Lei Maria da Penha, art. 9º, § 7º, e art. 23, V.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-ESTATUTO-IDOSA",
+    "kind": "norma",
+    "title": "Lei nº 10.741/2003 — Estatuto da Pessoa Idosa (texto compilado)",
+    "citation": null,
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741compilado.htm",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "Conferidos arts. 1º (60 anos), 4º, 6º e 19 (notificação compulsória; § 1º define violência contra a pessoa idosa).",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-ECA",
+    "kind": "norma",
+    "title": "Lei nº 8.069/1990 — Estatuto da Criança e do Adolescente (texto compilado)",
+    "citation": null,
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "Conferidos arts. 1º (proteção integral), 2º, 4º (absoluta prioridade) e 13 (comunicação ao Conselho Tutelar).",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-LEI-13431",
+    "kind": "norma",
+    "title": "Lei nº 13.431/2017 — criança e adolescente vítima ou testemunha de violência",
+    "citation": null,
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13431.htm",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "Conferidos art. 4º, II, c (exposição à violência contra a família é violência psicológica) e arts. 7º a 9º (escuta especializada e depoimento especial).",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-LEI-14344",
+    "kind": "norma",
+    "title": "Lei nº 14.344/2022 (Lei Henry Borel) — violência doméstica e familiar contra criança e adolescente",
+    "citation": null,
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14344.htm",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "Conferidos arts. 1º, 2º, 16, 20 (medidas protetivas) e 23 (dever de comunicar, inclusive ao Disque 100).",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-LBI",
+    "kind": "norma",
+    "title": "Lei nº 13.146/2015 — Estatuto da Pessoa com Deficiência",
+    "citation": null,
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "Conferidos arts. 5º, 7º e 26 (notificação compulsória).",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-STJ-SUM600",
+    "kind": "norma",
+    "title": "STJ — Súmula 600 (Lei Maria da Penha não exige coabitação)",
+    "citation": null,
+    "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2017/2017-11-27_12-10_Corte-Especial-e-Terceira-Secao-aprovam-duas-novas-sumulas.aspx",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "Texto: 'Para a configuração da violência doméstica e familiar prevista no artigo 5º da Lei n. 11.340/2006 (Lei Maria da Penha) não se exige a coabitação entre autor e vítima.' Terceira Seção, 22/11/2017.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-STJ-TRANS",
+    "kind": "norma",
+    "title": "STJ — Sexta Turma: Lei Maria da Penha aplica-se à violência contra mulher trans (REsp 1.977.124/SP, 2022)",
+    "citation": null,
+    "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/05042022-Lei-Maria-da-Penha-e-aplicavel-a-violencia-contra-mulher-trans--decide-Sexta-Turma.aspx",
+    "identifiers": {
+      "processo": "REsp 1.977.124/SP"
+    },
+    "verification": "verificado",
+    "verification_note": "Notícia do STJ de 06/04/2022 (número omitido por segredo de justiça); número confirmado em Jurisprudência em Teses nº 205: REsp 1977124/SP, julgado em 05/04/2022.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-LACHS2015",
+    "kind": "literatura",
+    "title": "Lachs MS, Pillemer KA. Elder Abuse. N Engl J Med. 2015;373(20):1947-56",
+    "citation": null,
+    "url": "https://doi.org/10.1056/NEJMra1404688",
+    "identifiers": {
+      "doi": "10.1056/NEJMra1404688",
+      "pmid": "26559573"
+    },
+    "verification": "verificado",
+    "verification_note": "Citação conferida (PubMed 26559573). O texto integral não pôde ser lido (acesso bloqueado); os fatores usados na regra R-CTX-IDOSA-01 estão conferidos na nota da OMS (S-WHO-ELDER).",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-MYHILL2019",
+    "kind": "literatura",
+    "title": "Myhill A, Hohl K. The 'Golden Thread': Coercive Control and Risk Assessment for Domestic Violence. J Interpers Violence. 2019;34(21-22):4477-4497",
+    "citation": null,
+    "url": "https://doi.org/10.1177/0886260516675464",
+    "identifiers": {
+      "doi": "10.1177/0886260516675464",
+      "pmid": "27807208"
+    },
+    "verification": "verificado",
+    "verification_note": "Conclui que o controle coercitivo é o 'fio condutor' da identificação e da avaliação de risco.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-MILLER2010",
+    "kind": "literatura",
+    "title": "Miller E et al. Pregnancy coercion, intimate partner violence and unintended pregnancy. Contraception. 2010;81(4):316-22",
+    "citation": null,
+    "url": "https://doi.org/10.1016/j.contraception.2009.12.004",
+    "identifiers": {
+      "doi": "10.1016/j.contraception.2009.12.004",
+      "pmid": "20227548"
+    },
+    "verification": "verificado",
+    "verification_note": "1.278 mulheres de 16 a 29 anos: 19% relataram coerção para engravidar e 15% sabotagem do método contraceptivo.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-HELPSEEKING",
+    "kind": "literatura",
+    "title": "Robinson SR, Ravi K, Voth Schrag RJ. A Systematic Review of Barriers to Formal Help Seeking for Adult Survivors of IPV in the United States, 2005-2019. Trauma Violence Abuse. 2021;22(5):1279-1295",
+    "citation": null,
+    "url": "https://doi.org/10.1177/1524838020916254",
+    "identifiers": {
+      "doi": "10.1177/1524838020916254",
+      "pmid": "32266870"
+    },
+    "verification": "verificado",
+    "verification_note": "Seis barreiras: falta de informação, dificuldade de acesso, consequências de revelar, falta de recursos materiais, barreiras pessoais e falhas do sistema. Estudos dos EUA.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-WALKER1979",
+    "kind": "literatura",
+    "title": "Walker LE. The Battered Woman. New York: Harper & Row, 1979",
+    "citation": null,
+    "url": "https://lccn.loc.gov/77011538",
+    "identifiers": {
+      "isbn": "006014582X"
+    },
+    "verification": "verificado",
+    "verification_note": "Registro da Biblioteca do Congresso dos EUA (sem DOI). Origem do 'ciclo da violência'.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-IMP-CICLO",
+    "kind": "documento_oficial",
+    "title": "Instituto Maria da Penha — Ciclo da violência",
+    "citation": null,
+    "url": "https://www.institutomariadapenha.org.br/violencia-domestica/ciclo-da-violencia.html",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "Fases: aumento da tensão, ato de violência, arrependimento ('lua de mel').",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-WHO-ELDER",
+    "kind": "documento_oficial",
+    "title": "OMS — Abuse of older people (nota descritiva, 15 jun. 2024)",
+    "citation": null,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/abuse-of-older-people",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "'Individual level characteristics which increase the risk of becoming a perpetrator of abuse include mental illness, substance abuse and dependency – often financial – of the abuser on the victim.' Apoio social reduz o risco.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-MYPLAN",
+    "kind": "literatura",
+    "title": "Glass NE et al. Longitudinal Impact of the myPlan App on Health and Safety Among College Women Experiencing Partner Violence. J Interpers Violence. 2022;37(13-14):NP11436-NP11459",
+    "citation": null,
+    "url": "https://doi.org/10.1177/0886260521991880",
+    "identifiers": {
+      "doi": "10.1177/0886260521991880",
+      "pmid": "33576291"
+    },
+    "verification": "verificado",
+    "verification_note": "Ensaio randomizado (n = 346): comportamentos de segurança que ajudaram reduziram a violência ao longo do tempo no grupo myPlan.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-MS-VS",
+    "kind": "documento_oficial",
+    "title": "Ministério da Saúde — Prevenção e tratamento dos agravos resultantes da violência sexual contra mulheres e adolescentes: norma técnica (3ª ed., 2012)",
+    "citation": null,
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/prevencao_agravo_violencia_sexual_mulheres_3ed.pdf",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "'A profilaxia ARV do HIV deve ser iniciada até, no máximo, 72 horas da violência sexual'. Esquemas de medicamentos atualizados no protocolo clínico de PEP vigente.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-HARTMAN1978",
+    "kind": "literatura",
+    "title": "Hartman A. Diagrammatic Assessment of Family Relationships. Social Casework. 1978;59(8):465-476",
+    "citation": null,
+    "url": "https://doi.org/10.1177/104438947805900803",
+    "identifiers": {
+      "doi": "10.1177/104438947805900803"
+    },
+    "verification": "verificado",
+    "verification_note": "Origem do ecomapa no serviço social (reimpresso em Families in Society, 1995).",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-SAMHSA2014",
+    "kind": "documento_oficial",
+    "title": "SAMHSA — Concept of Trauma and Guidance for a Trauma-Informed Approach. HHS Publication No. (SMA) 14-4884, 2014",
+    "citation": null,
+    "url": "https://library.samhsa.gov/sites/default/files/sma14-4884.pdf",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "Seis princípios: segurança; confiabilidade e transparência; apoio de pares; colaboração; empoderamento, voz e escolha; questões culturais, históricas e de gênero.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-MS-PEP",
+    "kind": "documento_oficial",
+    "title": "Ministério da Saúde — PEP (profilaxia pós-exposição ao HIV)",
+    "citation": null,
+    "url": "https://www.gov.br/aids/pt-br/assuntos/prevencao-combinada/pep-profilaxia-pos-exposicao-ao-hiv",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "'A PEP deve ser iniciada no máximo em até 72 horas após a exposição, sendo recomendado seu início o quanto antes.'",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-DISQUE100",
+    "kind": "servico",
+    "title": "Ministério dos Direitos Humanos e da Cidadania — Disque 100 (Disque Direitos Humanos)",
+    "citation": null,
+    "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/defeso-eleitoral/julho/saiba-quando-e-como-acionar-o-disque-100",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "'Disque 100 de qualquer telefone ou celular: atendimento gratuito, 24 horas por dia, todos os dias da semana. WhatsApp: (61) 99611-0100'. Recebe violência contra crianças e adolescentes e maus-tratos contra pessoas idosas ou com deficiência.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-PCGO-ESP",
+    "kind": "servico",
+    "title": "Polícia Civil de Goiás — Delegacias especializadas de Goiânia",
+    "citation": null,
+    "url": "https://goias.gov.br/policiacivil/delegacias-especializadas",
+    "identifiers": {},
+    "verification": "verificado",
+    "verification_note": "Página atualizada em 01/07/2026, conferida com a Lista Telefônica 2026 da PCGO. Atendimento das especializadas (exceto DIH e DEAM Central): 8h–12h e 14h–18h, segunda a sexta.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-MARCO-CIVIL",
+    "kind": "norma",
+    "title": "Lei nº 12.965/2014 — Marco Civil da Internet",
+    "citation": "Art. 15, caput: o provedor de aplicações de internet constituído como pessoa jurídica, com fins econômicos, deve manter os registros de acesso a aplicações, sob sigilo, pelo prazo de 6 meses; § 3º: a entrega ao requerente depende de autorização judicial.",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+    "verification": "verificado",
+    "verification_note": "Texto oficial (Planalto) conferido em 2026-12-04; sem marcação de alteração no art. 15. Justifica por que a fase 1 da rede de apoio não hospeda conversa.",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "id": "S-CNES",
+    "kind": "documento_oficial",
+    "title": "Ministério da Saúde — CNES, Cadastro Nacional de Estabelecimentos de Saúde (API de Dados Abertos e arquivos DATASUS)",
+    "citation": "Estabelecimentos ativos de Goiás: tipo 73 (pronto atendimento), 20 e 21 (pronto-socorro), 05 (hospital geral com vínculo SUS e urgência SUS, arquivo ST) e serviço especializado 165 (atenção às pessoas em situação de violência sexual, arquivo SR de outubro de 2026).",
+    "url": "https://apidadosabertos.saude.gov.br/cnes/estabelecimentos",
+    "verification": "verificado",
+    "verification_note": "Consulta em 2026-12-05. Coordenadas como publicadas no CNES; 8 pontos fora do próprio município foram levados ao centro da cidade e marcados como aproximados.",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "id": "S-CENSO-SUAS",
+    "kind": "documento_oficial",
+    "title": "Ministério do Desenvolvimento e Assistência Social — Censo SUAS 2023, microdados CREAS",
+    "citation": "Endereço, telefone, dias e horas de funcionamento e coordenadas declarados pelos CREAS de Goiás no Censo SUAS 2023.",
+    "url": "https://aplicacoes.mds.gov.br/sagi/snas/vigilancia/index2.php",
+    "verification": "verificado",
+    "verification_note": "Em 2026-12-05 o portal do MDS estava em manutenção; o arquivo oficial de 2023 foi obtido de cópia arquivada (Internet Archive) do mesmo endereço do MDS. Dados de 2023: telefones e horários podem ter mudado.",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "id": "S-IBGE-MALHAS",
+    "kind": "documento_oficial",
+    "title": "IBGE — API de malhas territoriais e de localidades (UFs do Brasil e municípios de Goiás)",
+    "citation": "Malhas (UFs em qualidade mínima, municípios de Goiás em intermediária), usadas como mapa-base servido pelo próprio AEGIS.",
+    "url": "https://servicodados.ibge.gov.br/api/docs/malhas?versao=3",
+    "verification": "verificado",
+    "verification_note": "Consulta em 2026-12-05.",
+    "verified_at": "2026-12-05"
+  }
+]

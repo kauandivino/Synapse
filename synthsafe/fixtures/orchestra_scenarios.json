@@ -1,0 +1,51 @@
+{
+  "demo_only": true,
+  "aviso": "Instituições e parâmetros fictícios para demonstração de gargalos. Não representam serviços reais.",
+  "institutions": [
+    {"id": "saude", "label": "Serviço de saúde (fictício)", "capacity": 3, "mean_service_hours": 2.0},
+    {"id": "assistencia", "label": "Assistência especializada (fictícia)", "capacity": 2, "mean_service_hours": 4.0},
+    {"id": "justica", "label": "Segurança e justiça (fictícia)", "capacity": 2, "mean_service_hours": 5.0}
+  ],
+  "scenarios": [
+    {
+      "id": "fifo",
+      "label": "Ordem de chegada",
+      "description": "Todos os encaminhamentos atendidos por ordem de chegada, sem considerar o nível de risco.",
+      "discipline": "fifo",
+      "arrivals_per_day": 12,
+      "horizon_days": 60,
+      "level_mix": {"1": 0.35, "2": 0.35, "3": 0.2, "4": 0.1},
+      "routes": {"1": ["assistencia"], "2": ["assistencia", "justica"], "3": ["justica", "assistencia"], "4": ["justica", "saude"]},
+      "sla_hours": {"1": 240, "2": 120, "3": 48, "4": 24},
+      "authorization_probability": {"1": 0.6, "2": 0.75, "3": 0.85, "4": 0.9},
+      "mean_authorization_hours": 6
+    },
+    {
+      "id": "prioridade",
+      "label": "Prioridade por nível de risco",
+      "description": "Mesma demanda e capacidade; filas priorizam níveis 4 e 3 (estratificação do AEGIS).",
+      "discipline": "prioridade",
+      "arrivals_per_day": 12,
+      "horizon_days": 60,
+      "level_mix": {"1": 0.35, "2": 0.35, "3": 0.2, "4": 0.1},
+      "routes": {"1": ["assistencia"], "2": ["assistencia", "justica"], "3": ["justica", "assistencia"], "4": ["justica", "saude"]},
+      "sla_hours": {"1": 240, "2": 120, "3": 48, "4": 24},
+      "authorization_probability": {"1": 0.6, "2": 0.75, "3": 0.85, "4": 0.9},
+      "mean_authorization_hours": 6
+    },
+    {
+      "id": "prioridade_mais_capacidade",
+      "label": "Prioridade + 1 equipe na assistência",
+      "description": "Priorização por nível e uma equipe adicional na assistência especializada.",
+      "discipline": "prioridade",
+      "arrivals_per_day": 12,
+      "horizon_days": 60,
+      "level_mix": {"1": 0.35, "2": 0.35, "3": 0.2, "4": 0.1},
+      "routes": {"1": ["assistencia"], "2": ["assistencia", "justica"], "3": ["justica", "assistencia"], "4": ["justica", "saude"]},
+      "sla_hours": {"1": 240, "2": 120, "3": 48, "4": 24},
+      "authorization_probability": {"1": 0.6, "2": 0.75, "3": 0.85, "4": 0.9},
+      "mean_authorization_hours": 6,
+      "capacity_overrides": {"assistencia": 3}
+    }
+  ]
+}

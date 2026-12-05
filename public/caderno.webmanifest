@@ -1,0 +1,11 @@
+{
+  "name": "Caderno de Receitas",
+  "short_name": "Receitas",
+  "description": "Receitas de família.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4efe6",
+  "theme_color": "#f4efe6",
+  "lang": "pt-BR",
+  "icons": [{ "src": "/caderno.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

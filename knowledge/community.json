@@ -1,0 +1,170 @@
+{
+  "community_version": "0.1.0",
+  "title": "Você não está sozinha",
+  "intro": "Muitas mulheres já passaram por algo parecido e encontraram apoio. Aqui você vê quem pode estar do seu lado, histórias de quem atravessou situações assim e lugares que acompanham você de perto.",
+  "promises": [
+    "Não pedimos seu nome nem nenhum dado seu.",
+    "Nada do que você escolhe aqui é guardado ou enviado.",
+    "Ninguém vê que você está usando esta página.",
+    "Nunca mandamos mensagem em seu nome."
+  ],
+  "own_network": {
+    "title": "Minha rede",
+    "intro": "Uma ou duas pessoas de confiança fazem diferença. Pense em quem pode ajudar em cada coisa abaixo. Não precisa ser alguém da família.",
+    "from_map": "No seu mapa, você marcou quem te ajuda:",
+    "empty_map": "Se quiser, monte seu mapa de pessoas na aba Entender. Isso ajuda a pensar em quem chamar.",
+    "roles": [
+      { "id": "guardar_documentos", "label": "Guardar cópias de documentos", "ask": "Posso deixar com você uma cópia dos meus documentos? É só por precaução." },
+      { "id": "receber_filhos", "label": "Receber os filhos se precisar", "ask": "Se um dia eu precisar, as crianças podem ficar com você por algumas horas?" },
+      { "id": "guardar_mala", "label": "Guardar uma bolsa com o essencial", "ask": "Posso deixar uma bolsa com algumas coisas minhas na sua casa?" },
+      { "id": "dar_noticia", "label": "Esperar notícia e agir se não vier", "ask": "Se eu não der notícia até tal hora, você pode me ligar e, se eu não atender, pedir ajuda?" },
+      { "id": "acompanhar", "label": "Acompanhar você a um atendimento", "ask": "Você iria comigo a um atendimento? Fico mais tranquila com companhia." }
+    ],
+    "messages": [
+      { "id": "conversar", "title": "Pedir para conversar", "text": "Oi, posso te ligar hoje? Queria conversar com calma, só nós duas." },
+      { "id": "sinal", "title": "Combinar um sinal", "text": "Vamos combinar uma coisa: se eu te mandar a palavra que a gente escolher, me liga na hora, tá?" },
+      { "id": "companhia", "title": "Pedir companhia", "text": "Você teria um tempo esta semana para ir comigo resolver uma coisa? Te explico pessoalmente." }
+    ],
+    "clipboard_note": "Ao copiar, o texto fica guardado na área de transferência do aparelho. Se alguém mexe no seu celular, copie outra coisa depois.",
+    "code_word": {
+      "title": "Palavra-código",
+      "intro": "Combine com alguém de confiança uma palavra comum que, quando você mandar, quer dizer “preciso de ajuda agora”. Escolha algo que não chame atenção numa conversa.",
+      "examples": ["Comprou o fermento?", "A planta morreu", "Lembra da receita de bolo?"],
+      "tip": "Combine também o que a pessoa deve fazer: ligar para você, ir até você ou ligar 190."
+    },
+    "backup": {
+      "label": "Se essa pessoa não puder",
+      "note": "Para cada coisa importante, vale pensar em uma segunda pessoa. Às vezes a primeira não atende ou está longe."
+    },
+    "alert": {
+      "title": "Mandar pelo seu celular",
+      "intro": "Os botões abrem o SMS ou o WhatsApp do seu próprio celular com a mensagem já escrita. Você escolhe para quem enviar. O AEGIS não envia nada e não vê o seu contato.",
+      "history_note": "A mensagem fica no histórico do aplicativo de mensagens. Se alguém mexe no seu celular, apague a conversa depois."
+    },
+    "checkin": {
+      "title": "Combinar um horário",
+      "intro": "Se você vai a um lugar ou vai ter uma conversa difícil, combine com alguém de confiança um horário para dar notícia.",
+      "template": "Oi! Combinado: vou te mandar mensagem até {hora}. Se eu não mandar, me liga. Se eu não atender, chama ajuda e liga 190.",
+      "times": ["em 1 hora", "em 2 horas", "hoje às 18h", "hoje às 21h", "amanhã de manhã"],
+      "note": "O AEGIS não marca alarme nem guarda o horário: o combinado fica entre você e a pessoa."
+    },
+    "scripts": {
+      "title": "Como contar para alguém",
+      "intro": "Começar a conversa costuma ser a parte mais difícil. Algumas ideias, conforme a pessoa:",
+      "items": [
+        {
+          "id": "familia",
+          "kinds": ["familia"],
+          "label": "Alguém da família",
+          "opener": "Preciso te contar uma coisa que está difícil para mim. Pode me ouvir sem contar para ninguém por enquanto?",
+          "ask": "Não precisa resolver nada. Só queria que você soubesse e que eu pudesse te chamar se precisar.",
+          "if_hard": "Se a pessoa não entender de primeira, tudo bem. Você pode tentar outra pessoa ou ligar 180 para conversar com quem é preparada para ouvir."
+        },
+        {
+          "id": "amizade",
+          "kinds": ["amizade"],
+          "label": "Uma amiga ou um amigo",
+          "opener": "Posso te contar uma coisa em confiança? Faz tempo que eu queria falar com alguém.",
+          "ask": "Você toparia ser a pessoa que eu chamo se um dia eu precisar? A gente pode combinar uma palavra.",
+          "if_hard": "Nem todo mundo sabe reagir bem na hora. Isso fala sobre a pessoa, não sobre você."
+        },
+        {
+          "id": "vizinhanca",
+          "kinds": ["vizinhanca"],
+          "label": "Alguém da vizinhança",
+          "opener": "Posso te pedir uma ajuda? É uma coisa séria, e confio em você.",
+          "ask": "Se um dia você ouvir barulho de briga lá em casa, pode ligar 190? E se eu bater na sua porta, posso entrar?",
+          "if_hard": "Se não for possível contar tudo, peça só o combinado do 190. Já é muito."
+        },
+        {
+          "id": "trabalho",
+          "kinds": ["trabalho"],
+          "label": "Colega de trabalho ou de escola",
+          "opener": "Estou passando por uma situação difícil em casa e às vezes isso aparece aqui. Posso contar com a sua discrição?",
+          "ask": "Se alguém aparecer aqui me procurando, você pode me avisar antes de dizer onde estou?",
+          "if_hard": "No trabalho, você decide o quanto contar. Pode pedir só um combinado, sem detalhes."
+        },
+        {
+          "id": "profissional",
+          "kinds": ["profissional"],
+          "label": "Profissional de algum serviço",
+          "opener": "Quero falar sobre uma situação que estou vivendo em casa. É sigiloso aqui?",
+          "ask": "Quais são os próximos passos possíveis, e o que eu posso fazer no meu tempo?",
+          "if_hard": "Você pode levar o resumo do AEGIS para não precisar repetir tudo. Se não se sentir bem atendida, procure outro serviço da rede."
+        }
+      ]
+    }
+  },
+  "voices": {
+    "title": "Vozes",
+    "intro": "Histórias curtas inspiradas em situações comuns. Não são pessoas reais: foram escritas para mostrar caminhos possíveis.",
+    "items": [
+      {
+        "id": "perceber",
+        "theme": "Perceber",
+        "relations": ["parceiro_atual", "ex_parceiro"],
+        "text": "Eu achava que era ciúme, que era jeito dele. Quando li sobre controle do celular e do dinheiro, entendi que aquilo tinha nome. Não mudei nada no primeiro dia. Só parei de achar que a culpa era minha.",
+        "helped": "Entender que o que eu vivia tinha nome."
+      },
+      {
+        "id": "contar",
+        "theme": "Contar para alguém",
+        "relations": [],
+        "text": "Levei meses para contar para minha vizinha. Ela não me julgou. Combinamos uma palavra: se eu mandasse, ela ligava. Só saber que alguém sabia já me deixou menos sozinha.",
+        "helped": "Uma pessoa de confiança e um sinal combinado."
+      },
+      {
+        "id": "ficar",
+        "theme": "Ficar com mais segurança",
+        "relations": ["parceiro_atual", "casa"],
+        "text": "Eu não estava pronta para sair. No centro de referência, ninguém me obrigou a nada. Fizemos juntas um plano para os dias ruins: onde ficam os documentos, para quem ligar, por qual porta sair.",
+        "helped": "Um plano feito no meu tempo."
+      },
+      {
+        "id": "sair",
+        "theme": "Sair com segurança",
+        "relations": ["parceiro_atual", "ex_parceiro"],
+        "text": "Quando decidi sair, a defensora me explicou a medida protetiva. Saí num dia combinado, com minha irmã esperando. Os primeiros meses foram difíceis, e tive apoio em cada etapa.",
+        "helped": "Orientação jurídica e alguém me esperando."
+      },
+      {
+        "id": "familia",
+        "theme": "Quando é alguém da família",
+        "relations": ["familia", "casa"],
+        "text": "Era difícil admitir que vinha de alguém da minha família. Eu sentia que estava traindo todo mundo. Uma atendente me disse que me proteger não era traição. Hoje recebo visita de quem eu escolho.",
+        "helped": "Ouvir que me proteger não era traição."
+      },
+      {
+        "id": "filhos",
+        "theme": "Cuidar dos filhos",
+        "relations": [],
+        "text": "Meu medo maior eram as crianças. Descobri que a escola pode manter o endereço em sigilo e que existem medidas para proteger elas também. Isso me deu coragem para dar o próximo passo.",
+        "helped": "Saber que a lei protege as crianças também."
+      },
+      {
+        "id": "recomecar",
+        "theme": "Recomeçar",
+        "relations": [],
+        "text": "Recomeçar não foi linear. Teve dia em que pensei em voltar atrás. O grupo do centro de referência me lembrava que eu não era a única. Aos poucos, a casa nova virou minha casa.",
+        "helped": "Um grupo de mulheres e acompanhamento."
+      }
+    ]
+  },
+  "groups": {
+    "title": "Grupos e acompanhamento",
+    "intro": "Estes lugares acompanham mulheres de perto, com profissionais. Alguns têm grupos de apoio. Procure quando e se quiser.",
+    "capabilities": ["rede_especializada", "apoio_social", "apoio_emocional", "orientacao_juridica"],
+    "what_they_offer": [
+      { "capability": "rede_especializada", "text": "Centros de referência: acolhimento, acompanhamento psicológico e social, grupos de mulheres." },
+      { "capability": "apoio_social", "text": "Assistência social: benefícios, moradia e apoio para se reorganizar." },
+      { "capability": "orientacao_juridica", "text": "Defensoria: orientação sobre medida protetiva, guarda, pensão e divórcio, sem custo." },
+      { "capability": "apoio_emocional", "text": "Escuta por telefone, a qualquer hora, quando estiver difícil." }
+    ],
+    "empty": "Ainda não temos lugares verificados para indicar aqui. Ligue 180 para saber o que existe perto de você."
+  },
+  "future": {
+    "title": "O que vem depois",
+    "text": "Estamos desenhando, com organizações da rede de proteção, grupos fechados com mediadoras treinadas e entrada só por convite de um serviço. Enquanto isso não existir com segurança, não abrimos conversa entre usuárias."
+  },
+  "source_ids": ["S-SAMHSA2014", "S-HELPSEEKING", "S-MYPLAN", "S-LGPD", "S-MARCO-CIVIL"]
+}
