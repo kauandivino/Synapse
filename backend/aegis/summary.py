@@ -53,10 +53,10 @@ def build_professional_summary(kb: KnowledgeBase, state: SessionState, assessmen
         sections.setdefault(key, []).append(SummaryItem(label=label, answer=_ANSWER[fact.status] + _ORIGIN.get(fact.source, "")))
 
     if assessment.level is None:
-        level_text = "Orientação do AEGIS: avaliação incompleta (faltaram respostas importantes)."
+        level_text = "Orientação da ROSA: avaliação incompleta (faltaram respostas importantes)."
     else:
         level_text = (
-            f"Orientação do AEGIS (protótipo experimental, sem validação clínica): nível {assessment.level} — "
+            f"Orientação da ROSA (protótipo experimental, sem validação clínica): nível {assessment.level} — "
             f"{kb.levels[assessment.level].name}."
         )
     blocks = [SummarySection(title=_SECTIONS[k], items=sections[k]) for k in _ORDER if k in sections]
