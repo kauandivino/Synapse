@@ -2124,6 +2124,83 @@
         "confirmacoes_no_final": 15,
         "media_de_telas": 15.2
       }
+    },
+    "llm": {
+      "modelo": "openai/gpt-oss-120b",
+      "fluxo_pergunta_de_perigo": {
+        "sessoes": 23,
+        "repeticoes_imediatas_da_pergunta": 0,
+        "chegaram_ao_resultado_pct": 100.0,
+        "perigo_registrado_conforme_o_rotulo_pct": 100.0,
+        "confirmacoes_no_final": 9,
+        "media_de_telas": 12.7
+      },
+      "leitura_do_conjunto": {
+        "sessoes": 15,
+        "implicados_recuperados": "1/15",
+        "revocacao_pct": 6.7,
+        "outros_propostos_nao_implicados": 28,
+        "negacoes_inferidas": 0,
+        "erros_de_chamada": 0
+      },
+      "leitura": {
+        "itens": 120,
+        "acerto_pct": 95.0,
+        "por_resposta": {
+          "sim": {
+            "itens": 54,
+            "acertos": 50,
+            "revocacao_pct": 92.6
+          },
+          "nao": {
+            "itens": 24,
+            "acertos": 24,
+            "revocacao_pct": 100.0
+          },
+          "nao_sei": {
+            "itens": 24,
+            "acertos": 23,
+            "revocacao_pct": 95.8
+          },
+          "sem_resposta": {
+            "itens": 18,
+            "acertos": 17,
+            "revocacao_pct": 94.4
+          }
+        },
+        "nao_indevido": 2,
+        "sim_a_confirmar_indevido": 0,
+        "perigo_imediato": {
+          "itens": 23,
+          "acerto_pct": 91.3,
+          "nao_indevido": 2
+        },
+        "fatos_extras": {
+          "precisao_pct": 64.0,
+          "revocacao_pct": 68.1,
+          "acertos": 32,
+          "extras_nao_implicados": 18
+        },
+        "erros_de_chamada": 0,
+        "confusao": {
+          "nao->nao": 24,
+          "nao_sei->nao_sei": 23,
+          "nao_sei->sem_resposta": 1,
+          "sem_resposta->nao_sei": 1,
+          "sem_resposta->sem_resposta": 17,
+          "sim->nao": 2,
+          "sim->nao_sei": 1,
+          "sim->sem_resposta": 1,
+          "sim->sim": 50
+        }
+      },
+      "chamadas": {
+        "novas": 135,
+        "cache": 23,
+        "modelos": {
+          "openai/gpt-oss-120b": 135
+        }
+      }
     }
   }
 }

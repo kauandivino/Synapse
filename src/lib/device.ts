@@ -2,7 +2,7 @@
 
 /**
  * Preferências deste aparelho (D22), todas opcionais e desligadas por padrão:
- *  - disfarce: o endereço abre como “Caderno de Receitas”; a senha do cofre, digitada na busca, abre o AEGIS;
+ *  - disfarce: o endereço abre como “Caderno de Receitas”; a senha do cofre, digitada na busca, abre o ROSA;
  *  - sem internet: um service worker guarda os arquivos do site (nunca respostas da conversa).
  * As chaves no navegador têm nomes neutros. “Apagar tudo deste aparelho” remove cofre, chaves, caches e o worker.
  */
@@ -58,7 +58,7 @@ export function setDisguise(on: boolean): void {
 export function applyChrome(disguised: boolean): void {
   document.documentElement.classList.toggle("dz", disguised);
   if (disguised) document.title = DISGUISE_TITLE;
-  else if (document.title === DISGUISE_TITLE) document.title = "AEGIS";
+  else if (document.title === DISGUISE_TITLE) document.title = "ROSA";
   const icon = disguised ? "/caderno.svg" : "/icon.svg";
   document.querySelectorAll<HTMLLinkElement>('link[rel~="icon"]').forEach((l) => (l.href = icon));
   document.querySelectorAll<HTMLLinkElement>('link[rel="manifest"]').forEach((l) => (l.href = disguised ? "/caderno.webmanifest" : "/manifest.webmanifest"));
@@ -100,7 +100,7 @@ async function removeOffline(): Promise<void> {
   }
 }
 
-/** Apaga tudo o que o AEGIS deixou neste navegador: cofre, fotos, preferências, cópia sem internet. */
+/** Apaga tudo o que o ROSA deixou neste navegador: cofre, fotos, preferências, cópia sem internet. */
 export async function wipeDevice(): Promise<void> {
   await wipeVault();
   await removeOffline();

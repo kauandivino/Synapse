@@ -13,7 +13,7 @@ export function SafeFallback({ title, text, onRetry }: { title: string; text: st
     <main className="shell safe-fallback" role="alert">
       <div className="stack">
         <div className="row between" style={{ alignItems: "center" }}>
-          <strong className="brand-word">AEGIS</strong>
+          <strong className="brand-word">ROSA</strong>
           <button type="button" className="btn exit" onClick={() => quickExit()}>
             Sair rápido
           </button>

@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "AEGIS",
-    short_name: "AEGIS",
+    name: "ROSA",
+    short_name: "ROSA",
     description: "Apoio e orientação — protótipo de pesquisa.",
     start_url: "/",
     display: "standalone",

@@ -36,7 +36,7 @@ export function ManagerPanel({ demoKey }: { demoKey: string | null }) {
         <h2>Gêmeo digital demonstrativo da rede (ORCHESTRA)</h2>
         <p className="muted">
           Simulação de eventos discretos (SimPy) com três instituições fictícias, filas e tempos de atendimento. Compara atender por ordem
-          de chegada com priorizar pela estratificação do AEGIS. Somente indicadores agregados; nenhum dado individual.
+          de chegada com priorizar pela estratificação do ROSA. Somente indicadores agregados; nenhum dado individual.
         </p>
         <button type="button" className="btn primary" onClick={run} disabled={busy}>
           {busy ? "Simulando 3 cenários × 20 replicações…" : "Simular cenários"}

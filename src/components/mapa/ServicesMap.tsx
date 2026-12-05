@@ -3,7 +3,7 @@
 /**
  * Serviços no mapa (D22). Brasil inteiro como base; unidades públicas só de Goiás por enquanto.
  *
- * Privacidade: o mapa-base é desenhado com as malhas do IBGE servidas pelo próprio AEGIS. Nenhum
+ * Privacidade: o mapa-base é desenhado com as malhas do IBGE servidas pelo próprio ROSA. Nenhum
  * pedido sai para terceiros, a menos que ela ligue “Mostrar ruas” (OpenFreeMap), com aviso. A cidade
  * escolhida e a localização (“Perto de mim”) ficam só na memória desta página.
  *
@@ -418,7 +418,7 @@ function UnitDetail({ unit, kind }: { unit: GeoUnit; kind: GeoKind | undefined }
         onConfirm={() => window.open(directionsHref(unit), "_blank", "noopener,noreferrer")}
       >
         <p>
-          O caminho abre no aplicativo de mapas (Google Maps), fora do AEGIS. Ele pode guardar o destino no histórico da sua conta. Se alguém olha seu
+          O caminho abre no aplicativo de mapas (Google Maps), fora do ROSA. Ele pode guardar o destino no histórico da sua conta. Se alguém olha seu
           celular, apague depois.
         </p>
       </ConfirmDialog>

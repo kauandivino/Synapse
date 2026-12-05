@@ -1,7 +1,7 @@
 "use client";
 
 /**
- * Diálogos (Radix) e painéis que sobem de baixo (Vaul) com as regras de segurança do AEGIS:
+ * Diálogos (Radix) e painéis que sobem de baixo (Vaul) com as regras de segurança do ROSA:
  * todo diálogo tem “Sair rápido” dentro (fora dele a página fica inerte enquanto está aberto),
  * e a tecla Esc continua sendo a saída rápida global (o ouvinte da janela não é interrompido).
  */

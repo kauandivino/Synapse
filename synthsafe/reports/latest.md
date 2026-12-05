@@ -121,10 +121,14 @@ Gerado em 2026-12-03 07:44 UTC · semente 20261203 · AEGIS 0.1.0 · conheciment
 | Leitura | Acerto | Sim | Não | Não sei | Sem resposta | "Não" indevido | Perigo imediato |
 |---|---|---|---|---|---|---|---|
 | Regras + modelo próprio (sem LLM) | 66.7% | 42.6% | 79.2% | 83.3% | 100.0% | 2 | 65.2% (23 itens) |
+| LLM (produção) `openai/gpt-oss-120b` | 95.0% | 92.6% | 100.0% | 95.8% | 94.4% | 2 | 91.3% (23 itens) |
 
 | Fluxo real na pergunta de perigo | Sessões | Repetição imediata | Chegou ao resultado | Perigo registrado conforme o rótulo | Confirmações no final |
 |---|---|---|---|---|---|
 | Sem LLM | 23 | 0 | 100.0% | 100.0% | 15 |
+| Com LLM | 23 | 0 | 100.0% | 100.0% | 9 |
+
+- Leitura do conjunto (15 sessões em que só a soma das respostas revela o fato): 1/15 recuperados, 28 outros propostos, 0 negações inferidas.
 
 ## E7 — Sensibilidade dos limiares experimentais
 

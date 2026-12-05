@@ -6,7 +6,7 @@
  *  B. Vozes: histórias ilustrativas (não são pessoas reais), uma por vez.
  *  C. Grupos e acompanhamento: só serviços verificados do catálogo.
  * Ninguém conversa com ninguém pela plataforma (ver docs/rede_apoio.md).
- * D22: pessoa de reserva, combinado de horário, envio pelo SMS/WhatsApp do próprio aparelho (o AEGIS não envia),
+ * D22: pessoa de reserva, combinado de horário, envio pelo SMS/WhatsApp do próprio aparelho (o ROSA não envia),
  * roteiros para contar a alguém e, se ela tiver criado o cofre, guardar o plano cifrado no aparelho.
  */
 
@@ -75,7 +75,7 @@ function CopyButton({ text, onCopied }: { text: string; onCopied: () => void }) 
   );
 }
 
-/** Abre o SMS ou o WhatsApp do próprio aparelho com o texto pronto. Ela escolhe o contato; o AEGIS não envia nada. */
+/** Abre o SMS ou o WhatsApp do próprio aparelho com o texto pronto. Ela escolhe o contato; o ROSA não envia nada. */
 export function SendButtons({ text }: { text: string }) {
   const body = encodeURIComponent(text);
   return (

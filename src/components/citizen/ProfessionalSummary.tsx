@@ -7,7 +7,7 @@ import { FocusHeading } from "./Views";
 
 /**
  * "Levar para o atendimento": as respostas organizadas pelos blocos do FONAR, para mostrar a tela à
- * profissional. O AEGIS não baixa, salva nem envia nada. Imprimir (ou salvar em PDF pelo navegador) é
+ * profissional. O ROSA não baixa, salva nem envia nada. Imprimir (ou salvar em PDF pelo navegador) é
  * escolha dela, depois de um aviso: uma cópia impressa pode ser encontrada. A folha sai marcada como
  * protótipo com dados fictícios, para nunca passar por documento oficial.
  */

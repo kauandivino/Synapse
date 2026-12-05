@@ -1,5 +1,5 @@
 /*
- * AEGIS — cópia sem internet (D22). Só é instalado se ela ligar “Funcionar sem internet” no cofre.
+ * ROSA — cópia sem internet (D22). Só é instalado se ela ligar “Funcionar sem internet” no cofre.
  * Guarda apenas os arquivos do site e conteúdos públicos (rede, mitos, catálogo, mapa).
  * Nunca guarda a conversa (/api/session/*), o console da banca (/api/demo/*) nem nada do cofre.
  */

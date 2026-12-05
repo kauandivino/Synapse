@@ -38,7 +38,7 @@
     },
     "alert": {
       "title": "Mandar pelo seu celular",
-      "intro": "Os botões abrem o SMS ou o WhatsApp do seu próprio celular com a mensagem já escrita. Você escolhe para quem enviar. O AEGIS não envia nada e não vê o seu contato.",
+      "intro": "Os botões abrem o SMS ou o WhatsApp do seu próprio celular com a mensagem já escrita. Você escolhe para quem enviar. O ROSA não envia nada e não vê o seu contato.",
       "history_note": "A mensagem fica no histórico do aplicativo de mensagens. Se alguém mexe no seu celular, apague a conversa depois."
     },
     "checkin": {
@@ -46,7 +46,7 @@
       "intro": "Se você vai a um lugar ou vai ter uma conversa difícil, combine com alguém de confiança um horário para dar notícia.",
       "template": "Oi! Combinado: vou te mandar mensagem até {hora}. Se eu não mandar, me liga. Se eu não atender, chama ajuda e liga 190.",
       "times": ["em 1 hora", "em 2 horas", "hoje às 18h", "hoje às 21h", "amanhã de manhã"],
-      "note": "O AEGIS não marca alarme nem guarda o horário: o combinado fica entre você e a pessoa."
+      "note": "O ROSA não marca alarme nem guarda o horário: o combinado fica entre você e a pessoa."
     },
     "scripts": {
       "title": "Como contar para alguém",
@@ -90,7 +90,7 @@
           "label": "Profissional de algum serviço",
           "opener": "Quero falar sobre uma situação que estou vivendo em casa. É sigiloso aqui?",
           "ask": "Quais são os próximos passos possíveis, e o que eu posso fazer no meu tempo?",
-          "if_hard": "Você pode levar o resumo do AEGIS para não precisar repetir tudo. Se não se sentir bem atendida, procure outro serviço da rede."
+          "if_hard": "Você pode levar o resumo do ROSA para não precisar repetir tudo. Se não se sentir bem atendida, procure outro serviço da rede."
         }
       ]
     }

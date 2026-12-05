@@ -13,7 +13,7 @@ const display = Barlow_Condensed({ subsets: ["latin"], weight: ["600", "700", "8
 const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-mono", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "AEGIS",
+  title: "ROSA",
   description: "Apoio e orientação. Protótipo de pesquisa com dados fictícios.",
   robots: { index: false, follow: false },
   referrer: "no-referrer",

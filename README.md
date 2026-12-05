@@ -1,4 +1,8 @@
-# AEGIS — Desafio PROTEGE (1º IA Med Challenge 2026)
+# ROSA — Rede de Orientação e Suporte Antiviolência · Desafio PROTEGE (1º IA Med Challenge 2026)
+
+> **ROSA** é o nome do produto (antes AEGIS). Um nome comum e discreto no celular dela; o significado diz o que é:
+> **R**ede de **O**rientação e **S**uporte **A**ntiviolência à mulher. No código, o pacote e os módulos técnicos
+> continuam com os nomes internos (`backend/aegis`, CORE, PRISM, SHIELD…).
 
 Ecossistema de **apoio** à avaliação e à resposta ao risco de violência grave e feminicídio. Entrevista acolhedora e adaptativa,
 inferência neuro-simbólica sobre o **FONAR**, exatamente **quatro níveis**, ações específicas por nível, rede de proteção de

@@ -24,14 +24,14 @@ export function TopBar({ onExit, onEmergency }: { onExit: () => void; onEmergenc
   return (
     <header className="topbar">
       <div className={`topbar-inner ${scaleIndex >= 2 ? "two-rows" : ""}`}>
-        <Link className="brand" href="/" aria-label="AEGIS, início">
+        <Link className="brand" href="/" aria-label="ROSA, início">
           <span className="brand-mark" aria-hidden="true">
             <span />
             <span />
             <span />
             <span />
           </span>
-          AEGIS
+          ROSA
         </Link>
         <div className="topbar-tools">
           <button

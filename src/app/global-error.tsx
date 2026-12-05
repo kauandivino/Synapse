@@ -6,7 +6,7 @@ export default function GlobalError({ retry }: { error: unknown; retry: () => vo
   return (
     <html lang="pt-BR">
       <body style={{ fontFamily: "system-ui, sans-serif", background: "#f6f1f8", color: "#23132f", margin: 0 }}>
-        <title>AEGIS</title>
+        <title>ROSA</title>
         <main style={{ maxWidth: 520, margin: "0 auto", padding: "2rem 1.2rem" }} role="alert">
           <h1 style={{ marginTop: 0 }}>Algo não funcionou</h1>
           <p>Os canais de ajuda continuam disponíveis. Nada do que você respondeu foi salvo.</p>

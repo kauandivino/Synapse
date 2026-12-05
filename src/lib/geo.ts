@@ -83,7 +83,7 @@ export function fold(text: string): string {
   return text.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
 }
 
-/** Link “Como chegar”: abre o aplicativo de mapas do aparelho (fora do AEGIS). */
+/** Link “Como chegar”: abre o aplicativo de mapas do aparelho (fora do ROSA). */
 export function directionsHref(u: GeoUnit): string {
   const q = u.precise ? `${u.lat},${u.lon}` : `${u.name}, ${u.address ?? ""}, ${u.municipality} - GO`;
   return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(q)}`;

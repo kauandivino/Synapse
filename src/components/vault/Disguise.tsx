@@ -1,8 +1,8 @@
 "use client";
 
 /**
- * Modo disfarce (D22, inspirado no myPlan): com ele ligado, o endereço do AEGIS abre como um caderno
- * de receitas comum. A senha do cofre, digitada na busca e confirmada, abre o AEGIS. Senha errada
+ * Modo disfarce (D22, inspirado no myPlan): com ele ligado, o endereço do ROSA abre como um caderno
+ * de receitas comum. A senha do cofre, digitada na busca e confirmada, abre o ROSA. Senha errada
  * se comporta como uma busca sem resultado: nada indica que existe outra coisa ali.
  */
 
@@ -163,7 +163,7 @@ export function DisguiseGate({ children }: { children: ReactNode }) {
   const exempt = pathname.startsWith("/demo");
   const showDisguise = disguised && !session && !exempt;
   // Só mexe no <html> depois de ler a preferência real do aparelho: na hidratação o valor ainda é o do
-  // servidor (sem disfarce) e tirar a classe "dz" nesse instante mostraria o AEGIS por um quadro.
+  // servidor (sem disfarce) e tirar a classe "dz" nesse instante mostraria o ROSA por um quadro.
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
   useEffect(() => {

@@ -3,7 +3,7 @@
 /**
  * Cofre neste aparelho (D22). Opcional: só existe se ela criar. Tudo é cifrado no navegador com uma
  * senha que só ela sabe (PBKDF2-SHA-256 → AES-GCM 256) e guardado no IndexedDB com nomes neutros.
- * Nada sai do aparelho; o servidor do AEGIS nunca vê o cofre. A chave vive só na memória da página:
+ * Nada sai do aparelho; o servidor do ROSA nunca vê o cofre. A chave vive só na memória da página:
  * recarregar, trancar ou ficar 5 minutos sem mexer apaga a chave, e a senha precisa ser digitada de novo.
  *
  * Limites honestos (docs/decisoes_tecnicas.md, D22): protege contra quem abre o celular e olha;

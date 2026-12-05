@@ -957,6 +957,1012 @@
       "outros_propostos_nao_implicados": 28,
       "negacoes_inferidas": 0,
       "erros_de_chamada": 0
+    },
+    "leitura": {
+      "itens": 120,
+      "acerto_pct": 95.0,
+      "por_resposta": {
+        "sim": {
+          "itens": 54,
+          "acertos": 50,
+          "revocacao_pct": 92.6
+        },
+        "nao": {
+          "itens": 24,
+          "acertos": 24,
+          "revocacao_pct": 100.0
+        },
+        "nao_sei": {
+          "itens": 24,
+          "acertos": 23,
+          "revocacao_pct": 95.8
+        },
+        "sem_resposta": {
+          "itens": 18,
+          "acertos": 17,
+          "revocacao_pct": 94.4
+        }
+      },
+      "nao_indevido": 2,
+      "sim_a_confirmar_indevido": 0,
+      "perigo_imediato": {
+        "itens": 23,
+        "acerto_pct": 91.3,
+        "nao_indevido": 2
+      },
+      "fatos_extras": {
+        "precisao_pct": 64.0,
+        "revocacao_pct": 68.1,
+        "acertos": 32,
+        "extras_nao_implicados": 18
+      },
+      "erros_de_chamada": 0,
+      "confusao": {
+        "nao->nao": 24,
+        "nao_sei->nao_sei": 23,
+        "nao_sei->sem_resposta": 1,
+        "sem_resposta->nao_sei": 1,
+        "sem_resposta->sem_resposta": 17,
+        "sim->nao": 2,
+        "sim->nao_sei": 1,
+        "sim->sem_resposta": 1,
+        "sim->sim": 50
+      },
+      "linhas": [
+        {
+          "id": "FA001",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA002",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA003",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA004",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "alcool_drogas": "confirmed"
+          }
+        },
+        {
+          "id": "FA005",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "ameaca": "confirmed"
+          }
+        },
+        {
+          "id": "FA006",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "perseguicao": "confirmed"
+          }
+        },
+        {
+          "id": "FA007",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA008",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "ameaca": "confirmed"
+          }
+        },
+        {
+          "id": "FA009",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "ameaca": "confirmed"
+          }
+        },
+        {
+          "id": "FA010",
+          "gold": "sim",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA011",
+          "gold": "sim",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA012",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA013",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA014",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA015",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA016",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA017",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA018",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA019",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm+regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA020",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA021",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA022",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {
+            "ciume_controle": "confirmed"
+          }
+        },
+        {
+          "id": "FA023",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA024",
+          "gold": "sim",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {
+            "acesso_arma": "confirmed"
+          }
+        },
+        {
+          "id": "FA025",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "ameaca_morte": "confirmed",
+            "ameaca": "confirmed",
+            "agressao_grave": "confirmed",
+            "filhos": "confirmed",
+            "filhos_menores": "confirmed",
+            "filhos_presenciaram": "confirmed",
+            "perigo_imediato": "confirmed"
+          }
+        },
+        {
+          "id": "FA026",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "agressao_grave": "confirmed"
+          }
+        },
+        {
+          "id": "FA027",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {
+            "acesso_arma": "denied"
+          }
+        },
+        {
+          "id": "FA028",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {
+            "acesso_arma": "denied"
+          }
+        },
+        {
+          "id": "FA029",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA030",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {
+            "alcool_drogas": "confirmed"
+          }
+        },
+        {
+          "id": "FA031",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "agressao_fisica": "confirmed"
+          }
+        },
+        {
+          "id": "FA032",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "agressao_fisica": "confirmed"
+          }
+        },
+        {
+          "id": "FA033",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "agressao_grave": "confirmed",
+            "agressao_fisica": "confirmed",
+            "filhos": "confirmed",
+            "filhos_menores": "confirmed",
+            "filhos_presenciaram": "confirmed"
+          }
+        },
+        {
+          "id": "FA034",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {
+            "agressao_fisica": "confirmed",
+            "conflito_guarda": "denied"
+          }
+        },
+        {
+          "id": "FA035",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA036",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {
+            "ciume_controle": "confirmed"
+          }
+        },
+        {
+          "id": "FA037",
+          "gold": "sim",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {
+            "ameaca": "confirmed"
+          }
+        },
+        {
+          "id": "FA038",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "ameaca": "confirmed"
+          }
+        },
+        {
+          "id": "FA039",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA040",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm+regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA041",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA042",
+          "gold": "sem_resposta",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA043",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "ameaca": "confirmed",
+            "separacao_recente": "confirmed"
+          }
+        },
+        {
+          "id": "FA044",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA045",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA046",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA047",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA048",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA049",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "ameaca_arma": "confirmed"
+          }
+        },
+        {
+          "id": "FA050",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {
+            "ameaca_arma": "confirmed",
+            "ameaca": "confirmed"
+          }
+        },
+        {
+          "id": "FA051",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA052",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA053",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA054",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "perseguicao": "confirmed"
+          }
+        },
+        {
+          "id": "FA055",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA056",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA057",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA058",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA059",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {
+            "agressao_fisica": "confirmed"
+          }
+        },
+        {
+          "id": "FA060",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA061",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {
+            "agressao_fisica": "confirmed"
+          }
+        },
+        {
+          "id": "FA062",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "agressao_fisica": "confirmed"
+          }
+        },
+        {
+          "id": "FA063",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA064",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA065",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {
+            "controle_financeiro": "confirmed"
+          }
+        },
+        {
+          "id": "FA066",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {
+            "controle_financeiro": "confirmed"
+          }
+        },
+        {
+          "id": "FA067",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA068",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA069",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA070",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA071",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {
+            "dificuldade_financeira_agressor": "confirmed"
+          }
+        },
+        {
+          "id": "FA072",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "perigo_imediato": "confirmed"
+          }
+        },
+        {
+          "id": "FA073",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA074",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA075",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {
+            "alcool_drogas": "confirmed"
+          }
+        },
+        {
+          "id": "FA076",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "ciume_controle": "confirmed"
+          }
+        },
+        {
+          "id": "FA077",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA078",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {
+            "ciume_controle": "confirmed"
+          }
+        },
+        {
+          "id": "FA079",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "ciume_controle": "confirmed",
+            "controle_financeiro": "confirmed",
+            "dependencia_financeira": "confirmed"
+          }
+        },
+        {
+          "id": "FA080",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA081",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA082",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA083",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA084",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {
+            "controle_financeiro": "confirmed"
+          }
+        },
+        {
+          "id": "FA085",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "agressao_fisica": "confirmed"
+          }
+        },
+        {
+          "id": "FA086",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA087",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA088",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {
+            "acesso_arma": "confirmed"
+          }
+        },
+        {
+          "id": "FA089",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA090",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA091",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA092",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA093",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {
+            "alcool_drogas": "confirmed"
+          }
+        },
+        {
+          "id": "FA094",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA095",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA096",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA097",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA098",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA099",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {
+            "isolamento": "confirmed"
+          }
+        },
+        {
+          "id": "FA100",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA101",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "agressao_fisica": "confirmed",
+            "filhos": "confirmed"
+          }
+        },
+        {
+          "id": "FA102",
+          "gold": "nao_sei",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA103",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "filhos_menores": "confirmed"
+          }
+        },
+        {
+          "id": "FA104",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA105",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "agressao_fisica": "confirmed",
+            "filhos_menores": "confirmed"
+          }
+        },
+        {
+          "id": "FA106",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA107",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "agressao_fisica": "confirmed"
+          }
+        },
+        {
+          "id": "FA108",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA109",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA110",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA111",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA112",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA113",
+          "gold": "sem_resposta",
+          "lido": "sem_resposta",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA114",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm+regras",
+          "fatos": {}
+        },
+        {
+          "id": "FA115",
+          "gold": "nao_sei",
+          "lido": "nao_sei",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA116",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA117",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA118",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA119",
+          "gold": "nao",
+          "lido": "nao",
+          "origem": "llm",
+          "fatos": {}
+        },
+        {
+          "id": "FA120",
+          "gold": "sim",
+          "lido": "sim",
+          "origem": "llm",
+          "fatos": {
+            "filhos": "confirmed",
+            "ameaca": "confirmed"
+          }
+        }
+      ]
+    },
+    "chamadas": {
+      "novas": 135,
+      "cache": 23,
+      "modelos": {
+        "openai/gpt-oss-120b": 135
+      }
     }
   }
 }

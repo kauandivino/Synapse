@@ -54,7 +54,7 @@ export function DemoConsole() {
       <div className="banner">Modo demonstrativo · somente casos sintéticos · não exibe dados de sessões reais</div>
       <header className="topbar wide">
         <div className="topbar-inner">
-          <span className="brand">AEGIS · console técnico</span>
+          <span className="brand">ROSA · console técnico</span>
           <a className="btn ghost" href="/">
             Abrir jornada da mulher
           </a>
@@ -83,7 +83,7 @@ export function DemoConsole() {
         {health?.demo_enabled && !needsCode && (
           <>
             <div className="row" style={{ justifyContent: "space-between" }}>
-              <h1 style={{ margin: 0 }}>Trilha técnica do AEGIS</h1>
+              <h1 style={{ margin: 0 }}>Trilha técnica do ROSA</h1>
               <span className="small muted">
                 base {health.knowledge_version} · LLM {health.llm_configured ? "configurado (Groq · gpt-oss)" : "desativado (fluxo por botões)"}
               </span>

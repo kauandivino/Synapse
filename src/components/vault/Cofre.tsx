@@ -2,7 +2,7 @@
 
 /**
  * Meu cofre (D22): diário de acontecimentos com fotos, plano de rede salvo e proteção do aparelho.
- * Tudo cifrado no próprio celular (src/lib/vault.ts); o servidor do AEGIS nunca recebe nada daqui.
+ * Tudo cifrado no próprio celular (src/lib/vault.ts); o servidor do ROSA nunca recebe nada daqui.
  */
 
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -89,7 +89,7 @@ function CreateVault({ onCreated }: { onCreated: (s: VaultSession) => void }) {
         <span className="kicker">Opcional · só neste aparelho</span>
         <h1 style={{ margin: 0 }}>Meu cofre</h1>
         <p style={{ margin: 0 }}>
-          Um lugar protegido por senha para anotar o que acontece, guardar fotos e salvar seu plano de rede. Tudo fica cifrado neste celular. O AEGIS
+          Um lugar protegido por senha para anotar o que acontece, guardar fotos e salvar seu plano de rede. Tudo fica cifrado neste celular. O ROSA
           não recebe nem vê nada.
         </p>
         <ul className="vault-facts">
@@ -221,7 +221,7 @@ function UnlockVault({ onOpen, onWiped }: { onOpen: (s: VaultSession) => void; o
           toast("Tudo apagado deste aparelho.");
         }}
       >
-        <p>Sem a senha, ninguém consegue abrir o cofre, nem o AEGIS. A única saída é apagar tudo e criar um novo, se quiser.</p>
+        <p>Sem a senha, ninguém consegue abrir o cofre, nem o ROSA. A única saída é apagar tudo e criar um novo, se quiser.</p>
       </ConfirmDialog>
     </section>
   );
@@ -401,7 +401,7 @@ function DiaryPrint({ session, entries }: { session: VaultSession; entries: Diar
       <h1>Registro pessoal de acontecimentos</h1>
       <p>
         Anotações feitas pela própria pessoa, para ajudar a lembrar datas e detalhes no atendimento. Não é boletim de ocorrência nem documento
-        oficial. AEGIS · protótipo de pesquisa.
+        oficial. ROSA · protótipo de pesquisa.
       </p>
       {entries.map((e) => (
         <section key={e.id}>
@@ -668,7 +668,7 @@ function Protection({ onWiped }: { onWiped: () => void }) {
       <div className="stack">
         <div className="notice neutral">
           No cofre de verdade, aqui ficam: o <strong>disfarce “Caderno de Receitas”</strong> (o site abre como receitas e a senha digitada na
-          busca abre o AEGIS), a <strong>cópia sem internet</strong> e o botão <strong>Apagar tudo deste aparelho</strong>. No exemplo eles
+          busca abre o ROSA), a <strong>cópia sem internet</strong> e o botão <strong>Apagar tudo deste aparelho</strong>. No exemplo eles
           ficam desligados, porque não há senha nem nada guardado.
         </div>
         <button type="button" className="btn secondary" onClick={lock}>
