@@ -25,12 +25,8 @@ export function TopBar({ onExit, onEmergency }: { onExit: () => void; onEmergenc
     <header className="topbar">
       <div className={`topbar-inner ${scaleIndex >= 2 ? "two-rows" : ""}`}>
         <Link className="brand" href="/" aria-label="ROSA, início">
-          <span className="brand-mark" aria-hidden="true">
-            <span />
-            <span />
-            <span />
-            <span />
-          </span>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="brand-logo" src="/icon.svg" alt="" aria-hidden="true" width={30} height={30} />
           ROSA
         </Link>
         <div className="topbar-tools">

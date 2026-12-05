@@ -3914,3 +3914,5 @@ html.dz .dz-root, html.dz [data-sonner-toaster] { visibility: visible; }
 .impact-strip strong { font-family: var(--font-head); font-size: 1.9rem; line-height: 1; color: var(--pink-300); }
 .impact-strip span { font-size: 0.88rem; color: var(--lilac-200); }
 .demo-steps { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.35rem; font-size: 0.95rem; }
+/* Logo ROSA (rosa-rede) no topo */
+.brand-logo { width: 30px; height: 30px; flex: none; display: block; }
